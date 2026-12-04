@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:18:02+00:00",
+ "updated": "2026-12-04T09:40:07+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,78 @@
   }
  },
  "items": [
+  {
+   "id": "d182601b9ae68179",
+   "source": "bsi-news",
+   "title": "Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland",
+   "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+   "summary": "Am 6. Dezember 2025 ist das Gesetz zur Umsetzung der europäischen NIS-2-Richtlinie in Kraft getreten. Das BSI nimmt seither als Aufsichtsbehörde für NIS-2-betroffene Einrichtungen sowie als CISO für die Bundesverwaltung eine Schlüsselposition ein.",
+   "published": "2026-12-04T09:00:00+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
+  {
+   "id": "940d2a280f7806c7",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Laravel: Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4523",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Laravel ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-04T08:56:51+00:00",
+   "first_seen": "2026-11-12T17:35:42+00:00",
+   "cves": []
+  },
+  {
+   "id": "f269ee05caea0b22",
+   "source": "csirt-it",
+   "title": "Acronis: rilevato sfruttamento in rete della CVE-2026-87887",
+   "link": "https://www.acn.gov.it/portale/w/acronis-rilevato-sfruttamento-in-rete-della-cve-2026-87887",
+   "summary": "Rilevato lo sfruttamento in rete della CVE-2026-87887 - già sanata dal vendor - presente nei prodotti Acronis Backup plugin for cPanel & WHM e Acronis Backup Extension for Plesk. Tale vulnerabilità potrebbe consentire a un attaccante remoto non autenticato di accedere a informazioni sensibili sui sistemi interessati.",
+   "published": "2026-12-04T08:40:37+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": [
+    "CVE-2026-87887"
+   ]
+  },
+  {
+   "id": "1e3d9b7ccdb4ee2c",
+   "source": "cccs-news",
+   "title": "Update on Canada’s Cyber Security Environment",
+   "link": "https://cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+   "summary": "",
+   "published": "2026-12-03T21:32:16+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
+  {
+   "id": "b30f7430b1deb6e8",
+   "source": "cccs-alerts",
+   "title": "TeamViewer security advisory (AV26-1229)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
+   "summary": "",
+   "published": "2026-12-03T20:20:50+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
+  {
+   "id": "c8f4885d93c87845",
+   "source": "cccs-alerts",
+   "title": "Fortra security advisory (AV26-1228)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+   "summary": "",
+   "published": "2026-12-03T20:09:41+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
+  {
+   "id": "f11187f2681ac872",
+   "source": "cccs-alerts",
+   "title": "Mitel security advisory (AV26-1227)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+   "summary": "",
+   "published": "2026-12-03T18:43:38+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
   {
    "id": "3ae6e8d02ea15609",
    "source": "csirt-it",
@@ -463,6 +535,18 @@
    "published": "2026-12-03T12:16:51+00:00",
    "first_seen": "2026-12-03T17:18:02+00:00",
    "cves": []
+  },
+  {
+   "id": "b9ca924de283a645",
+   "source": "cisa",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Secu…",
+   "published": "2026-12-03T12:00:00+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": [
+    "CVE-2026-87887"
+   ]
   },
   {
    "id": "7dc6634a643243a1",
@@ -19626,16 +19710,6 @@
    "cves": []
   },
   {
-   "id": "940d2a280f7806c7",
-   "source": "cert-bund",
-   "title": "[NEU] [mittel] Laravel: Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4523",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Laravel ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-11-12T11:57:01+00:00",
-   "first_seen": "2026-11-12T17:35:42+00:00",
-   "cves": []
-  },
-  {
    "id": "2f5ea94d4e229773",
    "source": "cert-bund",
    "title": "[NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Offenlegung von Informationen",
@@ -27256,7 +27330,7 @@
    "source": "csirt-it",
    "title": "Aggiornamenti di sicurezza per prodotti Veeam",
    "link": "https://www.acn.gov.it/portale/w/aggiornamenti-di-sicurezza-per-prodotti-veeam-2",
-   "summary": "Veeam ha rilasciato aggiornamenti di sicurezza per risolvere 9 vulnerabilità, di cui 2 con gravità “critica” e 3 con gravità “alta”, nei prodotti Backup and Replication, ONE, Agent per Linux e Backup per Microsoft 365.",
+   "summary": "Veeam ha rilasciato aggiornamenti di sicurezza per risolvere numerose vulnerabilità, di cui 10 con gravità “critica” e 19 con gravità “alta”, nei prodotti Backup and Replication, ONE, Agent per Linux e Backup per Microsoft 365.",
    "published": "2026-10-28T09:59:07+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []

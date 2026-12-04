@@ -3,12 +3,68 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-03T17:18:02+00:00</updated>
+  <updated>2026-12-04T09:40:07+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[DE] Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland</title>
+    <link href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html" />
+    <id>urn:allcert:d182601b9ae68179</id>
+    <updated>2026-12-04T09:00:00+00:00</updated>
+    <category term="BSI - Stampa e notizie" />
+    <summary>Fonte: BSI - Stampa e notizie. Am 6. Dezember 2025 ist das Gesetz zur Umsetzung der europäischen NIS-2-Richtlinie in Kraft getreten. Das BSI nimmt seither als Aufsichtsbehörde für NIS-2-betroffene Einrichtungen sowie als CISO für die Bundesverwaltung eine Schlüsselposition ein.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Laravel: Mehrere Schwachstellen ermöglichen Umgehen von Sicherheitsvorkehrungen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4523" />
+    <id>urn:allcert:940d2a280f7806c7</id>
+    <updated>2026-12-04T08:56:51+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Laravel ausnutzen, um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Acronis: rilevato sfruttamento in rete della CVE-2026-87887</title>
+    <link href="https://www.acn.gov.it/portale/w/acronis-rilevato-sfruttamento-in-rete-della-cve-2026-87887" />
+    <id>urn:allcert:f269ee05caea0b22</id>
+    <updated>2026-12-04T08:40:37+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilevato lo sfruttamento in rete della CVE-2026-87887 - già sanata dal vendor - presente nei prodotti Acronis Backup plugin for cPanel &amp; WHM e Acronis Backup Extension for Plesk. Tale vulnerabilità potrebbe consentire a un attaccante remoto non autenticato di accedere a informazioni sensibili sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Update on Canada’s Cyber Security Environment</title>
+    <link href="https://cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment" />
+    <id>urn:allcert:1e3d9b7ccdb4ee2c</id>
+    <updated>2026-12-03T21:32:16+00:00</updated>
+    <category term="Cyber Centre Canada - Notizie e guide" />
+    <summary>Fonte: Cyber Centre Canada - Notizie e guide.</summary>
+  </entry>
+  <entry>
+    <title>[CA] TeamViewer security advisory (AV26-1229)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229" />
+    <id>urn:allcert:b30f7430b1deb6e8</id>
+    <updated>2026-12-03T20:20:50+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Fortra security advisory (AV26-1228)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228" />
+    <id>urn:allcert:c8f4885d93c87845</id>
+    <updated>2026-12-03T20:09:41+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Mitel security advisory (AV26-1227)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227" />
+    <id>urn:allcert:f11187f2681ac872</id>
+    <updated>2026-12-03T18:43:38+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
   <entry>
     <title>[IT] Risolte vulnerabilità in IBM Langflow OSS</title>
     <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-ibm-langflow-oss" />
@@ -216,6 +272,14 @@
     <updated>2026-12-03T12:16:51+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in OpenProject ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen, Benutzerrechte zu erlangen, Dateien zu manipulieren oder einen Denial-of-Service-Zustand herzustellen.</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog" />
+    <id>urn:allcert:b9ca924de283a645</id>
+    <updated>2026-12-03T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Secu…</summary>
   </entry>
   <entry>
     <title>[DE] [UPDATE] [hoch] MongoDB Treiber, Bibliotheken und Integrationen: Mehrere Schwachstellen</title>
@@ -744,69 +808,5 @@
     <updated>2026-12-03T11:50:13+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in util-linux ausnutzen, um seine Privilegien zu erhöhen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] RPM: Schwachstelle ermöglicht Codeausführung</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3159" />
-    <id>urn:allcert:635b2f52bf529291</id>
-    <updated>2026-12-03T11:49:52+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in RPM ausnutzen, um beliebigen Programmcode auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Grafana: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Manipulation von Dateien</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3039" />
-    <id>urn:allcert:a9c5c18155dd1e33</id>
-    <updated>2026-12-03T11:49:52+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Grafana ausnutzen, um Sicherheitsvorkehrungen zu umgehen, und um Dateien zu manipulieren.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] rsyslog: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3094" />
-    <id>urn:allcert:e4697a4e874e144f</id>
-    <updated>2026-12-03T11:49:52+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in rsyslog ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] IBM Java SDK: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3044" />
-    <id>urn:allcert:9369b9150513e307</id>
-    <updated>2026-12-03T11:49:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in IBM Java SDK ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] RPM: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Benutzerrechten</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2980" />
-    <id>urn:allcert:9b9c00c9d404fe08</id>
-    <updated>2026-12-03T11:49:50+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in RPM ausnutzen, um beliebigen Programmcode mit Benutzerrechten auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Atlassian Produkte (Bamboo, Bitbucket, Confluence, Crucible, Fisheye, und Jira): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2923" />
-    <id>urn:allcert:6b673e90ce8d0fe3</id>
-    <updated>2026-12-03T11:49:50+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Atlassian Bamboo, Atlassian Bitbucket, Atlassian Confluence, Atlassian Crucible, Atlassian Fisheye und Atlassian Jira ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Dateien zu manipulieren, um einen Cross-Site Scripting Angriff durchzuführen, um einen SQL-Injection…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] OpenSSL: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3005" />
-    <id>urn:allcert:6453e36e0003f346</id>
-    <updated>2026-12-03T11:49:50+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in OpenSSL ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Golang Go: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2850" />
-    <id>urn:allcert:6f8dc6d5e49b1f68</id>
-    <updated>2026-12-03T11:49:48+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Golang Go ausnutzen, um einen Denial of Service zu verursachen, ein Cross Site Scripting durchzuführen, Sicherheitsmaßnahmen zu umgehen oder Daten zu manipulieren.</summary>
   </entry>
 </feed>
