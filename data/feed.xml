@@ -3,12 +3,92 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-07T13:21:53+00:00</updated>
+  <updated>2026-12-08T04:22:35+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[CA] Microsoft security advisory (AV26-1236)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236" />
+    <id>urn:allcert:0f437847751ab93e</id>
+    <updated>2026-12-07T19:12:19+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Red Hat security advisory (AV26-1235)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235" />
+    <id>urn:allcert:25a94719824982c2</id>
+    <updated>2026-12-07T17:01:46+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Apache security advisory (AV26-1234)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234" />
+    <id>urn:allcert:e5a0fcfd2db3cf34</id>
+    <updated>2026-12-07T16:52:56+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Dell security advisory (AV26-1233)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233" />
+    <id>urn:allcert:cbc61e4401e8c1e0</id>
+    <updated>2026-12-07T16:45:48+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Atlassian security advisory (AV26-1166) – Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166" />
+    <id>urn:allcert:5bf97d40df32f1e1</id>
+    <updated>2026-12-07T16:28:37+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolta vulnerabilità in Mattermost</title>
+    <link href="https://www.acn.gov.it/portale/w/risolta-vulnerabilita-in-mattermost-2" />
+    <id>urn:allcert:7cc8cf0fa4da5a67</id>
+    <updated>2026-12-07T15:39:55+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza sanano una vulnerabilità con gravità "alta", in Mattermost, piattaforma di collaborazione open source progettata per la comunicazione interna di organizzazioni e aziende. Tale vulnerabilità, qualora sfruttata da un utente malintenzionato autenticato in possesso di specifici privilegi amministrativi, potrebbe consentire la scrittura di file arbitrari e la conseguente ese…</summary>
+  </entry>
+  <entry>
+    <title>[IT] Rilevata vulnerabilità in TeamViewer</title>
+    <link href="https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-teamviewer" />
+    <id>urn:allcert:9042b758cbc75064</id>
+    <updated>2026-12-07T15:37:21+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza sanano una vulnerabilità con gravità "critica" che interessa diversi client dei prodotti TeamViewer Remote, Tensor e ONE. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a un attaccante remoto non autenticato di eseguire codice arbitrario sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[EU] 2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server</title>
+    <link href="https://cert.europa.eu/publications/security-advisories/2026-023/" />
+    <id>urn:allcert:27b9884e3b471a75</id>
+    <updated>2026-12-07T15:16:17+00:00</updated>
+    <category term="CERT-EU - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-EU - Avvisi di sicurezza. On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU stro…</summary>
+  </entry>
+  <entry>
+    <title>[DE] Version 1.0: Microsoft Exchange - Zero-Day Schwachstelle in Outlook Web Access aktiv ausgenutzt</title>
+    <link href="https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315204-1032_bits.html" />
+    <id>urn:allcert:52ecd56801e58770</id>
+    <updated>2026-12-07T15:10:00+00:00</updated>
+    <category term="BSI - Comunicazioni di sicurezza IT" />
+    <summary>Fonte: BSI - Comunicazioni di sicurezza IT.</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0535 [1.00] [M/H] Kwetsbaarheden verholpen in TeamViewer Remote, Tensor en ONE clients</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0535" />
+    <id>urn:allcert:d377c191d2e75bba</id>
+    <updated>2026-12-07T13:25:56+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. TeamViewer heeft kwetsbaarheden verholpen in de TeamViewer Remote, Tensor en ONE clients. Er zijn meerdere kwetsbaarheden ontdekt die ongeauthenticeerde remote code execution mogelijk maken. Deze kwetsbaarheden vormen samen een keten die op afstand kan worden misbruikt zonder voorafgaande authenticatie. De kwetsbaarheden zijn aanwezig in verschillende TeamViewer producten die gebruikt worden voor…</summary>
+  </entry>
   <entry>
     <title>[IT] FreeRDP: disponibili PoC per lo sfruttamento delle CVE-2026-145059 e CVE-2026-145068</title>
     <link href="https://www.acn.gov.it/portale/w/freerdp-disponibili-poc-per-lo-sfruttamento-delle-cve-2026-145059-e-cve-2026-145068" />
@@ -224,6 +304,14 @@
     <updated>2026-12-07T12:06:58+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in MIT Kerberos ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen auszulesen, Daten zu manipulieren, beliebigen Programmcode auszuführen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" />
+    <id>urn:allcert:cf5cc3234d62a223</id>
+    <updated>2026-12-07T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal e…</summary>
   </entry>
   <entry>
     <title>[DE] [NEU] [hoch] Microsoft Exchange Server SE: Schwachstelle ermöglicht Cross-Site Scripting</title>
@@ -720,93 +808,5 @@
     <updated>2026-12-07T11:32:05+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Graylog ausnutzen, um seine Privilegien zu erhöhen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Red Hat Enterprise Linux (glib2, zstd): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5020" />
-    <id>urn:allcert:b7079bbd8b1250d5</id>
-    <updated>2026-12-07T11:32:05+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen und beliebige Dateien zu erstellen oder zu überschreiben.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] ffmpeg: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5019" />
-    <id>urn:allcert:016103792b052b62</id>
-    <updated>2026-12-07T11:32:04+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] Octopus Deploy Server: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5018" />
-    <id>urn:allcert:edbe6d58218b5f9d</id>
-    <updated>2026-12-07T11:32:04+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Octopus Deploy Server ausnutzen, um Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] avahi: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5017" />
-    <id>urn:allcert:f79688e97e1cee14</id>
-    <updated>2026-12-07T11:32:04+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen in avahi ausnutzen, um einen Denial of Service Angriff durchzuführen oder Dateien zu manipulieren.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] LiteLLM: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5016" />
-    <id>urn:allcert:1fa043ef87a24337</id>
-    <updated>2026-12-07T11:32:03+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in LiteLLM ausnutzen, um Berechtigungen zu erweitern, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder Cross-Site-Scripting-Angriffe durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1326" />
-    <id>urn:allcert:50ae8cc42854cb8b</id>
-    <updated>2026-12-07T11:31:33+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsvorkehrungen zu umgehen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Apache Solr: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5015" />
-    <id>urn:allcert:346bb2a4620f01b3</id>
-    <updated>2026-12-07T11:31:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Apache Solr ausnutzen, um Sicherheitsvorkehrungen zu umgehen und Dateien zu manipulieren.</summary>
-  </entry>
-  <entry>
-    <title>[IT] Microsoft: rilevato sfruttamento in rete della CVE-2026-145693</title>
-    <link href="https://www.acn.gov.it/portale/w/microsoft-rilevato-sfruttamento-in-rete-della-cve-2026-145693" />
-    <id>urn:allcert:05b07b1b6863ac68</id>
-    <updated>2026-12-07T11:22:21+00:00</updated>
-    <category term="CSIRT Italia (ACN)" />
-    <summary>Fonte: CSIRT Italia (ACN). Rilevato lo sfruttamento attivo in rete della vulnerabilità CVE-2026-145693 relativa a Microsoft Exchange Server. Tale vulnerabilità potrebbe permettere a un attaccante non autenticato di accedere a informazioni sensibili, impersonare un account legittimo ed eseguire codice JavaScript arbitrario nel contesto della sessione web della vittima.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Android Patchday November 2026 (Google Android, Automotive OS and XR): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4288" />
-    <id>urn:allcert:99af6505fd56f04b</id>
-    <updated>2026-12-07T11:21:36+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Google Android ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Auswirkungen zu erreichen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (insights-core, dnsmasq, HTTP::Date for Perl, perl-Text-CSV_XS): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5004" />
-    <id>urn:allcert:924c8084ea0d6af6</id>
-    <updated>2026-12-07T11:17:09+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen oder um einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] ProFTPD: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4995" />
-    <id>urn:allcert:3dd9cfdccc4d1005</id>
-    <updated>2026-12-07T11:17:09+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in ProFTPD ausnutzen, um Sicherheitsvorkehrungen zu umgehen.</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:21:53+00:00",
+ "updated": "2026-12-08T04:22:35+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,108 @@
   }
  },
  "items": [
+  {
+   "id": "0f437847751ab93e",
+   "source": "cccs-alerts",
+   "title": "Microsoft security advisory (AV26-1236)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
+   "summary": "",
+   "published": "2026-12-07T19:12:19+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "25a94719824982c2",
+   "source": "cccs-alerts",
+   "title": "Red Hat security advisory (AV26-1235)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+   "summary": "",
+   "published": "2026-12-07T17:01:46+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "e5a0fcfd2db3cf34",
+   "source": "cccs-alerts",
+   "title": "Apache security advisory (AV26-1234)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
+   "summary": "",
+   "published": "2026-12-07T16:52:56+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "cbc61e4401e8c1e0",
+   "source": "cccs-alerts",
+   "title": "Dell security advisory (AV26-1233)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
+   "summary": "",
+   "published": "2026-12-07T16:45:48+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "5bf97d40df32f1e1",
+   "source": "cccs-alerts",
+   "title": "Atlassian security advisory (AV26-1166) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166",
+   "summary": "",
+   "published": "2026-12-07T16:28:37+00:00",
+   "first_seen": "2026-11-17T15:58:57+00:00",
+   "cves": []
+  },
+  {
+   "id": "7cc8cf0fa4da5a67",
+   "source": "csirt-it",
+   "title": "Risolta vulnerabilità in Mattermost",
+   "link": "https://www.acn.gov.it/portale/w/risolta-vulnerabilita-in-mattermost-2",
+   "summary": "Aggiornamenti di sicurezza sanano una vulnerabilità con gravità \"alta\", in Mattermost, piattaforma di collaborazione open source progettata per la comunicazione interna di organizzazioni e aziende. Tale vulnerabilità, qualora sfruttata da un utente malintenzionato autenticato in possesso di specifici privilegi amministrativi, potrebbe consentire la scrittura di file arbitrari e la conseguente ese…",
+   "published": "2026-12-07T15:39:55+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "9042b758cbc75064",
+   "source": "csirt-it",
+   "title": "Rilevata vulnerabilità in TeamViewer",
+   "link": "https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-teamviewer",
+   "summary": "Aggiornamenti di sicurezza sanano una vulnerabilità con gravità \"critica\" che interessa diversi client dei prodotti TeamViewer Remote, Tensor e ONE. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a un attaccante remoto non autenticato di eseguire codice arbitrario sui sistemi interessati.",
+   "published": "2026-12-07T15:37:21+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "27b9884e3b471a75",
+   "source": "cert-eu",
+   "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+   "summary": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU stro…",
+   "published": "2026-12-07T15:16:17+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "id": "52ecd56801e58770",
+   "source": "bsi-bits",
+   "title": "Version 1.0: Microsoft Exchange - Zero-Day Schwachstelle in Outlook Web Access aktiv ausgenutzt",
+   "link": "https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315204-1032_bits.html",
+   "summary": "",
+   "published": "2026-12-07T15:10:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "d377c191d2e75bba",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0535 [1.00] [M/H] Kwetsbaarheden verholpen in TeamViewer Remote, Tensor en ONE clients",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0535",
+   "summary": "TeamViewer heeft kwetsbaarheden verholpen in de TeamViewer Remote, Tensor en ONE clients. Er zijn meerdere kwetsbaarheden ontdekt die ongeauthenticeerde remote code execution mogelijk maken. Deze kwetsbaarheden vormen samen een keten die op afstand kan worden misbruikt zonder voorafgaande authenticatie. De kwetsbaarheden zijn aanwezig in verschillende TeamViewer producten die gebruikt worden voor…",
+   "published": "2026-12-07T13:25:56+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
   {
    "id": "c33503839888cee3",
    "source": "csirt-it",
@@ -1036,6 +1138,18 @@
    "published": "2026-12-07T12:06:25+00:00",
    "first_seen": "2026-11-26T16:53:17+00:00",
    "cves": []
+  },
+  {
+   "id": "cf5cc3234d62a223",
+   "source": "cisa",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal e…",
+   "published": "2026-12-07T12:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": [
+    "CVE-2026-145693"
+   ]
   },
   {
    "id": "80a61db3615af4ac",
@@ -2634,7 +2748,7 @@
    "source": "bsi-news",
    "title": "BSI und re:publica arbeiten für mehr Cybersicherheit zusammen",
    "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261207_republica-2027_cybernation.html",
-   "summary": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) und die re:publica machen bei der Cybersicherheit gemeinsame Sache. Das BSI wird 2027 auf der größten Digitalkonferenz Europas das Thema \"Cybernation: Wie machen wir die digitale Welt sicherer?\" umsetzen.",
+   "summary": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) und die re:publica machen bei der Cybersicherheit gemeinsame Sache. Das BSI wird 2027 auf der größten Digitalkonferenz Europas das Thema „Cybernation: Wie machen wir die digitale Welt sicherer?“ umsetzen.",
    "published": "2026-12-07T10:00:00+00:00",
    "first_seen": "2026-12-07T13:21:53+00:00",
    "cves": []
@@ -2688,6 +2802,70 @@
    "published": "2026-12-07T08:27:12+00:00",
    "first_seen": "2026-12-07T13:21:53+00:00",
    "cves": []
+  },
+  {
+   "id": "a997aaf9dce4a20d",
+   "source": "cert-fr",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "e10c9f658ad12bbd",
+   "source": "cert-fr",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+   "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "id": "53ba4008fb569762",
+   "source": "cert-fr",
+   "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "2532dfb0e843e69f",
+   "source": "cert-fr",
+   "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "496310d5832724b3",
+   "source": "cert-fr",
+   "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "84d6b2beb36bc7bb",
+   "source": "cert-fr",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": [
+    "CVE-2026-145693"
+   ]
   },
   {
    "id": "67c0cae5aca0a5b9",
@@ -18475,16 +18653,6 @@
    "cves": []
   },
   {
-   "id": "5bf97d40df32f1e1",
-   "source": "cccs-alerts",
-   "title": "Atlassian security advisory (AV26-1166)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166",
-   "summary": "",
-   "published": "2026-11-17T15:22:04+00:00",
-   "first_seen": "2026-11-17T15:58:57+00:00",
-   "cves": []
-  },
-  {
    "id": "33b378108b6fd54d",
    "source": "csirt-it",
    "title": "Risolte vulnerabilità in prodotti N-able",
@@ -29767,6 +29935,18 @@
    "published": "2026-10-21T07:24:32+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
+  },
+  {
+   "id": "f7fcb40e6c954487",
+   "source": "cert-fr",
+   "title": "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+   "summary": "**[Mise à jour du 26 octobre 2026]** Le 23 octobre 2026, PHP a publié un avis de sécurité concernant la vulnérabilité CVE-2026-115560. Celle-ci permet une exécution de code arbitraire à distance. L'éditeur estime que les conditions d'exploitation exigent une combinaison d'options de configuration...",
+   "published": "2026-10-21T00:00:00+00:00",
+   "first_seen": "2026-12-08T04:22:35+00:00",
+   "cves": [
+    "CVE-2026-115560"
+   ]
   },
   {
    "id": "66c7b7de196aa7bd",
