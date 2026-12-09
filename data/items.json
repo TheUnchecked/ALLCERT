@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:22:52+00:00",
+ "updated": "2026-12-09T05:43:01+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,160 @@
   }
  },
  "items": [
+  {
+   "id": "81526be77f938400",
+   "source": "csirt-it",
+   "title": "Vulnerabilità in Microsoft .NET Framework",
+   "link": "https://www.acn.gov.it/portale/w/vulnerabilita-in-microsoft-.net-framework",
+   "summary": "Rilevata vulnerabilità critica di Code Injection in Microsoft .NET Framework che potrebbe consentire a un attaccante remoto non autenticato di eseguire codice arbitrario sul server interessato.",
+   "published": "2026-12-08T21:21:27+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "2eac59168050a45c",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545",
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in System Center. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel: ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-------------------------------------| | CVE-2026-135332…",
+   "published": "2026-12-08T20:20:20+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": [
+    "CVE-2026-135332"
+   ]
+  },
+  {
+   "id": "288fe91abbec3d35",
+   "source": "cccs-alerts",
+   "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+   "summary": "",
+   "published": "2026-12-08T19:58:54+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "19f369310a1895c8",
+   "source": "cert-bund",
+   "title": "[UPDATE] [kritisch] Atlassian Produkte (Bamboo, Bitbucket, Confluence, Crucible, Fisheye und Jira): Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4634",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Atlassian Bamboo, Atlassian Bitbucket, Atlassian Confluence, Atlassian Crucible, Atlassian Fisheye und Atlassian Jira ausnutzen, um beliebigen Programmcode auszuführen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Dateien zu manipulieren, um einen Cross-Site Scripting Angriff durch…",
+   "published": "2026-12-08T19:56:25+00:00",
+   "first_seen": "2026-11-18T11:40:30+00:00",
+   "cves": []
+  },
+  {
+   "id": "80a61db3615af4ac",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+   "published": "2026-12-08T19:36:25+00:00",
+   "first_seen": "2026-12-07T13:21:53+00:00",
+   "cves": []
+  },
+  {
+   "id": "e2a35fdc17cd31fb",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544",
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in diverse Developer Tools. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel. De vereiste voorwaarden voor succesvol misbruik verschillen per kwetsbaarheid. Afhankelijk van de kwetsbaarheid kan misbruik gebruikersinteractie vereisen, zoals het opene…",
+   "published": "2026-12-08T19:28:26+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "adf0dcab59667328",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543",
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in diverse componenten van SQL Server. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|------------------------------------…",
+   "published": "2026-12-08T19:24:09+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "aee9d55783d5976e",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542",
+   "summary": "Microsoft heeft meerdere kwetsbaarheden verholpen in diverse Azure componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-----------------------------------…",
+   "published": "2026-12-08T19:22:25+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "f270755d6b44e322",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541",
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in diverse Office producten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-------------------------------------| | CVE-…",
+   "published": "2026-12-08T19:17:22+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "3b13c8dc9158a111",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4008",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder Root-Rechte zu erlangen.",
+   "published": "2026-12-08T19:16:26+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "0b28bacaca82a43d",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540",
+   "summary": "Microsoft heeft 14 kwetsbaarheden verholpen in Exchange Server. Een kwaadwillende kan de kwetsbaarheden misbruiken om zich voor te doen als een andere gebruiker en willekeurige code uit te voeren met rechten van het proces. De kwetsbaarheid met kenmerk CVE-2026-145693 wordt al actief misbruikt. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |-----…",
+   "published": "2026-12-08T19:16:02+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "id": "5487b3152a871c25",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539",
+   "summary": "Microsoft heeft kwetsbaarheden verholpen in Windows. Microsoft heeft 1307 kwetsbaarheden verholpen in Windows. Het voert te ver om iedere kwetsbaarheid te benoemen. De 7 ernstigste kwetsbaarheden, met een CVSS score van 9 en hoger zijn weergegeven in onderstaande lijst en geven een kwaadwillende de mogelijkheid zich verhoogde rechten toe te kennen en willekeurige code uit te voeren. Deze kwetsbaa…",
+   "published": "2026-12-08T19:09:52+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "6a9f940dabfdeb2e",
+   "source": "cccs-alerts",
+   "title": "Ivanti security advisory (AV26-1242)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242",
+   "summary": "",
+   "published": "2026-12-08T19:06:37+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "d60520beee627086",
+   "source": "cccs-alerts",
+   "title": "Qualcomm security advisory (AV26-1241)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
+   "summary": "",
+   "published": "2026-12-08T18:52:22+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
+  {
+   "id": "a3dcc0c3eb9357f7",
+   "source": "cccs-alerts",
+   "title": "Android security advisory – December 2026 monthly rollup (AV26-1240)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
+   "summary": "",
+   "published": "2026-12-08T18:22:55+00:00",
+   "first_seen": "2026-12-09T05:43:01+00:00",
+   "cves": []
+  },
   {
    "id": "4493827df6f92140",
    "source": "cccs-alerts",
@@ -473,16 +627,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um den Speicher zu beschädigen, Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand auszulösen, beliebigen Code auszuführen, Daten zu manipulieren oder offenzulegen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
    "published": "2026-12-08T11:31:43+00:00",
    "first_seen": "2026-11-04T10:54:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "3b13c8dc9158a111",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4008",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder Root-Rechte zu erlangen.",
-   "published": "2026-12-08T11:31:41+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
   {
@@ -1113,16 +1257,6 @@
    "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
    "published": "2026-12-08T10:17:51+00:00",
    "first_seen": "2026-11-30T22:32:30+00:00",
-   "cves": []
-  },
-  {
-   "id": "80a61db3615af4ac",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
-   "published": "2026-12-08T10:17:51+00:00",
-   "first_seen": "2026-12-07T13:21:53+00:00",
    "cves": []
   },
   {
@@ -4552,16 +4686,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in OpenSSL ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-07T11:16:23+00:00",
    "first_seen": "2026-11-17T15:58:57+00:00",
-   "cves": []
-  },
-  {
-   "id": "19f369310a1895c8",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Atlassian Produkte (Bamboo, Bitbucket, Confluence, Crucible, Fisheye und Jira): Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4634",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Atlassian Bamboo, Atlassian Bitbucket, Atlassian Confluence, Atlassian Crucible, Atlassian Fisheye und Atlassian Jira ausnutzen, um beliebigen Programmcode auszuführen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Dateien zu manipulieren, um einen Cross-Site Scripting Angriff durch…",
-   "published": "2026-12-07T11:16:23+00:00",
-   "first_seen": "2026-11-18T11:40:30+00:00",
    "cves": []
   },
   {
@@ -11468,7 +11592,7 @@
    "source": "cisa",
    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activiti…",
+   "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensi…",
    "published": "2026-11-30T12:00:00+00:00",
    "first_seen": "2026-11-30T22:32:30+00:00",
    "cves": []
