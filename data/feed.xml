@@ -3,810 +3,810 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-09T05:43:01+00:00</updated>
+  <updated>2026-12-09T20:55:37+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
   <entry>
-    <title>[IT] Vulnerabilità in Microsoft .NET Framework</title>
-    <link href="https://www.acn.gov.it/portale/w/vulnerabilita-in-microsoft-.net-framework" />
-    <id>urn:allcert:81526be77f938400</id>
-    <updated>2026-12-08T21:21:27+00:00</updated>
-    <category term="CSIRT Italia (ACN)" />
-    <summary>Fonte: CSIRT Italia (ACN). Rilevata vulnerabilità critica di Code Injection in Microsoft .NET Framework che potrebbe consentire a un attaccante remoto non autenticato di eseguire codice arbitrario sul server interessato.</summary>
-  </entry>
-  <entry>
-    <title>[NL] NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545" />
-    <id>urn:allcert:2eac59168050a45c</id>
-    <updated>2026-12-08T20:20:20+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft kwetsbaarheden verholpen in System Center. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel: ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-------------------------------------| | CVE-2026-135332…</summary>
-  </entry>
-  <entry>
-    <title>[CA] Microsoft security advisory – December 2026 monthly rollup (AV26-1243)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243" />
-    <id>urn:allcert:288fe91abbec3d35</id>
-    <updated>2026-12-08T19:58:54+00:00</updated>
+    <title>[CA] Grafana security advisory (AV26-1252)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252" />
+    <id>urn:allcert:7d47113abdf3d5e6</id>
+    <updated>2026-12-09T19:29:58+00:00</updated>
     <category term="Cyber Centre Canada - Avvisi" />
     <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [kritisch] Atlassian Produkte (Bamboo, Bitbucket, Confluence, Crucible, Fisheye und Jira): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4634" />
-    <id>urn:allcert:19f369310a1895c8</id>
-    <updated>2026-12-08T19:56:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Atlassian Bamboo, Atlassian Bitbucket, Atlassian Confluence, Atlassian Crucible, Atlassian Fisheye und Atlassian Jira ausnutzen, um beliebigen Programmcode auszuführen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Dateien zu manipulieren, um einen Cross-Site Scripting Angriff durch…</summary>
+    <title>[CA] Fortra security advisory (AV26-1251)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251" />
+    <id>urn:allcert:1aa9e0e981f4ce8a</id>
+    <updated>2026-12-09T19:24:36+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Cisco security advisory (AV26-1250)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250" />
+    <id>urn:allcert:e1fd5bc914468344</id>
+    <updated>2026-12-09T19:15:58+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] F5 security advisory (AV26-1249)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249" />
+    <id>urn:allcert:24062d69e1174722</id>
+    <updated>2026-12-09T19:06:39+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Adobe security advisory (AV26-1248)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248" />
+    <id>urn:allcert:7f930e09c395b097</id>
+    <updated>2026-12-09T18:59:20+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Erlang security advisory (AV26-1247)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247" />
+    <id>urn:allcert:69c5f1bf2eeedd65</id>
+    <updated>2026-12-09T18:51:24+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Google security advisory (AV26-1246)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246" />
+    <id>urn:allcert:08a5043175ff23c3</id>
+    <updated>2026-12-09T18:45:00+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] MongoDB security advisory (AV26-1245)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245" />
+    <id>urn:allcert:0dee0b28b8a84d50</id>
+    <updated>2026-12-09T18:39:48+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] WatchGuard security advisory (AV26-1244)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244" />
+    <id>urn:allcert:05325c1a6fc04f86</id>
+    <updated>2026-12-09T18:32:23+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243" />
+    <id>urn:allcert:288fe91abbec3d35</id>
+    <updated>2026-12-09T18:11:14+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Cisco: rilevato sfruttamento in rete della CVE-2026-131530</title>
+    <link href="https://www.acn.gov.it/portale/w/cisco-rilevato-sfruttamento-in-rete-della-cve-2026-131530" />
+    <id>urn:allcert:6b308a39f1df53f6</id>
+    <updated>2026-12-09T17:10:39+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Cisco ha rilevato lo sfruttamento in rete di una vulnerabilità, identificata tramite la CVE-2026-131530, presente in Secure Email Gateway. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a utenti malintenzionati remoti di eseguire codice arbitrario sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[IT] F5: rilevato sfruttamento in rete delle CVE-2026-145717 e CVE-2026-144435</title>
+    <link href="https://www.acn.gov.it/portale/w/f5-rilevato-sfruttamento-in-rete-delle-cve-2026-145717-e-cve-2026-144435" />
+    <id>urn:allcert:ca5af80418080eab</id>
+    <updated>2026-12-09T16:42:04+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). F5 ha rilasciato aggiornamenti di sicurezza per sanare molteplici vulnerabilità, di cui una con gravità “critica” e sei con gravità “alta” nei prodotti BIG-IP APM, NGINX Gateway Fabric, AI Guardrails e AI Red Team. Tra queste si evidenziano le CVE-2026-145717 e CVE-2026-144435, per le quali è stato rilevato lo sfruttamento attivo in rete.</summary>
+  </entry>
+  <entry>
+    <title>[DE] Version 1.0: F5 BIG-IP APM - Zero-Day Schwachstelle wird aktiv ausgenutzt</title>
+    <link href="https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315468-1032_bits.html" />
+    <id>urn:allcert:dbc3493657258b26</id>
+    <updated>2026-12-09T16:30:00+00:00</updated>
+    <category term="BSI - Comunicazioni di sicurezza IT" />
+    <summary>Fonte: BSI - Comunicazioni di sicurezza IT.</summary>
+  </entry>
+  <entry>
+    <title>[CA] AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748" />
+    <id>urn:allcert:609b9a645fa88d12</id>
+    <updated>2026-12-09T16:00:36+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolta vulnerabilità in Plesk</title>
+    <link href="https://www.acn.gov.it/portale/w/risolta-vulnerabilita-in-plesk-4" />
+    <id>urn:allcert:be03a24523b6b9b5</id>
+    <updated>2026-12-09T15:51:20+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza risolvono una vulnerabilità con gravità "critica" in Plesk, software per la gestione di server web. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a utenti malintenzionati di ottenere privilegi elevati sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolte vulnerabilità in Fortra DCS for Windows</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-fortra-dcs-for-windows" />
+    <id>urn:allcert:ac9c4b736c8c788a</id>
+    <updated>2026-12-09T15:47:55+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza risolvono alcune vulnerabilità, di cui 7 con gravità "alta", in Fortra DCS for Windows, soluzione per la protezione dei dati e la gestione sicura dei contenuti su sistemi Windows. Tali vulnerabilità, qualora sfruttate, potrebbero consentire a un attaccante di eseguire codice arbitrario, elevare i propri privilegi, scrivere file arbitrari, accedere ad informazioni sensib…</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0552 [1.00] [H/H] Kwetsbaarheid verholpen in F5 Networks BIG-IP Access Policy Manager</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0552" />
+    <id>urn:allcert:28e7a71ab77b995a</id>
+    <updated>2026-12-09T15:40:56+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. F5 Networks heeft een kwetsbaarheid verholpen in BIG-IP Access Policy Manager (APM). De kwetsbaarheid stelt een ongeauthenticeerde kwaadwillende in staat om malafide code uit te voeren. Hiertoe dient de kwaadwillende malafide netwerkverkeer naar het kwetsbare systeem te versturen en moet Virtual Desktop Infrastructure (VDI) geconfigureerd zijn. F5 Networks geeft aan dat de kwetsbaarheid actief wo…</summary>
+  </entry>
+  <entry>
+    <title>[IT] Rilevate vulnerabilità in prodotti Progress</title>
+    <link href="https://www.acn.gov.it/portale/w/rilevate-vulnerabilita-in-prodotti-progress" />
+    <id>urn:allcert:e3e6556f392dee73</id>
+    <updated>2026-12-09T14:49:23+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilevate molteplici vulnerabilità, di cui una con gravità “critica” e 12 con gravità “alta”, in WhatsUp Gold. Tali vulnerabilità potrebbero consentire a un attaccante remoto, in alcuni casi non autenticato, di eludere i meccanismi di sicurezza, eseguire codice arbitrario, accedere ad informazioni sensibili e manipolare i dati sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Node.js: rilevate vulnerabilità</title>
+    <link href="https://www.acn.gov.it/portale/w/node.js-rilevate-vulnerabilita-1" />
+    <id>urn:allcert:08508584c8687de1</id>
+    <updated>2026-12-09T14:42:29+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilevate 17 vulnerabilità, di cui 4 con gravità “alta”, in Node.js, noto software open source per l’esecuzione di codice JavaScript. Tali vulnerabilità, qualora sfruttate in presenza di specifiche condizioni, potrebbero consentire a un attaccante di compromettere la disponibilità del servizio, accedere a informazioni sensibili, eludere meccanismi di autenticazione e validazione dei certificati TL…</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolte vulnerabilità su GitLab CE/EE</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-su-gitlab-ce/ee-24" />
+    <id>urn:allcert:0b4a153d0de3a75b</id>
+    <updated>2026-12-09T14:38:05+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). GitLab ha rilasciato aggiornamenti di sicurezza che risolvono diverse nuove vulnerabilità, di cui 2 con gravità “alta”, in GitLab Community Edition (CE) ed Enterprise Edition (EE). Tali vulnerabilità, qualora sfruttate, potrebbero consentire ad un utente malevolo autenticato di eludere i meccanismi di sicurezza ed elevare i propri privilegi sui sistemi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolte vulnerabilità in Google Chrome</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-google-chrome-89" />
+    <id>urn:allcert:836bb2d6f343ed98</id>
+    <updated>2026-12-09T14:02:25+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Google ha rilasciato un aggiornamento per il browser Chrome al fine di correggere 273 nuove vulnerabilità di sicurezza, di cui 6 con gravità “critica” e 100 con gravità “alta”.</summary>
+  </entry>
+  <entry>
+    <title>[DE] Version 1.0: .NET Framework - Angriffe mittels NemesIIS-Schwachstelle beobachtet</title>
+    <link href="https://www.bsi.bund.de/SharedDocs/Cybersicherheitswarnungen/DE/2026/2026-315340-1032_bits.html" />
+    <id>urn:allcert:f2dde09b46d26e83</id>
+    <updated>2026-12-09T14:00:00+00:00</updated>
+    <category term="BSI - Comunicazioni di sicurezza IT" />
+    <summary>Fonte: BSI - Comunicazioni di sicurezza IT.</summary>
   </entry>
   <entry>
     <title>[DE] [UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040" />
-    <id>urn:allcert:80a61db3615af4ac</id>
-    <updated>2026-12-08T19:36:25+00:00</updated>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889" />
+    <id>urn:allcert:9175a4ef38bb2258</id>
+    <updated>2026-12-09T13:46:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.</summary>
   </entry>
   <entry>
-    <title>[NL] NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544" />
-    <id>urn:allcert:e2a35fdc17cd31fb</id>
-    <updated>2026-12-08T19:28:26+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft kwetsbaarheden verholpen in diverse Developer Tools. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel. De vereiste voorwaarden voor succesvol misbruik verschillen per kwetsbaarheid. Afhankelijk van de kwetsbaarheid kan misbruik gebruikersinteractie vereisen, zoals het opene…</summary>
+    <title>[IT] Risolte vulnerabilità in prodotti Mozilla</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-mozilla-17" />
+    <id>urn:allcert:c18d9051e1d1dc28</id>
+    <updated>2026-12-09T13:45:22+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza risolvono numerose vulnerabilità, di cui 5 con gravità “critica” e 62 con gravità “alta”, nei prodotti Firefox, Firefox ESR e Thunderbird.</summary>
   </entry>
   <entry>
-    <title>[NL] NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543" />
-    <id>urn:allcert:adf0dcab59667328</id>
-    <updated>2026-12-08T19:24:09+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft kwetsbaarheden verholpen in diverse componenten van SQL Server. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|------------------------------------…</summary>
+    <title>[IT] Risolte vulnerabilità in prodotti WatchGuard</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-watchguard-6" />
+    <id>urn:allcert:ddaab34e0cfb2cdc</id>
+    <updated>2026-12-09T13:23:21+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilasciati aggiornamenti di sicurezza per risolvere 46 vulnerabilità, di cui 9 con gravità “critica” e 20 con gravità “alta”, in WatchGuard System Manager (WSM), piattaforma di gestione dei dispositivi Firebox, e Fireware OS, sistema operativo dei firewall Firebox.</summary>
   </entry>
   <entry>
-    <title>[NL] NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542" />
-    <id>urn:allcert:aee9d55783d5976e</id>
-    <updated>2026-12-08T19:22:25+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft meerdere kwetsbaarheden verholpen in diverse Azure componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-----------------------------------…</summary>
+    <title>[IT] Adobe: aggiornamenti di sicurezza</title>
+    <link href="https://www.acn.gov.it/portale/w/adobe-aggiornamenti-di-sicurezza-30" />
+    <id>urn:allcert:663c2a855902717a</id>
+    <updated>2026-12-09T13:21:55+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Adobe ha rilasciato aggiornamenti di sicurezza per risolvere molteplici vulnerabilità, di cui 10 con gravità “critica” e 50 con gravità “alta”, nei prodotti Experience Manager, InCopy, Dreamweaver, Illustrator, InDesign, Acrobat e ColdFusion.</summary>
   </entry>
   <entry>
-    <title>[NL] NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541" />
-    <id>urn:allcert:f270755d6b44e322</id>
-    <updated>2026-12-08T19:17:22+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft kwetsbaarheden verholpen in diverse Office producten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-------------------------------------| | CVE-…</summary>
+    <title>[IT] Ivanti December Security Update</title>
+    <link href="https://www.acn.gov.it/portale/w/ivanti-december-security-update-1" />
+    <id>urn:allcert:4ac35ed39d936076</id>
+    <updated>2026-12-09T13:17:33+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilasciati gli aggiornamenti di sicurezza di dicembre che risolvono 6 vulnerabilità, di cui 2 con gravità “critica” e 4 con gravità “alta”, in alcuni prodotti. Tali vulnerabilità potrebbero consentire a un attaccante remoto di eseguire codice arbitrario o di eludere i meccanismi di autenticazione sui sistemi interessati.</summary>
   </entry>
   <entry>
-    <title>[NL] NCSC-2026-0540 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Exchange server</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0540" />
-    <id>urn:allcert:0b28bacaca82a43d</id>
-    <updated>2026-12-08T19:16:02+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft 14 kwetsbaarheden verholpen in Exchange Server. Een kwaadwillende kan de kwetsbaarheden misbruiken om zich voor te doen als een andere gebruiker en willekeurige code uit te voeren met rechten van het proces. De kwetsbaarheid met kenmerk CVE-2026-145693 wordt al actief misbruikt. ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |-----…</summary>
-  </entry>
-  <entry>
-    <title>[NL] NCSC-2026-0539 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539" />
-    <id>urn:allcert:5487b3152a871c25</id>
-    <updated>2026-12-08T19:09:52+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Microsoft heeft kwetsbaarheden verholpen in Windows. Microsoft heeft 1307 kwetsbaarheden verholpen in Windows. Het voert te ver om iedere kwetsbaarheid te benoemen. De 7 ernstigste kwetsbaarheden, met een CVSS score van 9 en hoger zijn weergegeven in onderstaande lijst en geven een kwaadwillende de mogelijkheid zich verhoogde rechten toe te kennen en willekeurige code uit te voeren. Deze kwetsbaa…</summary>
-  </entry>
-  <entry>
-    <title>[CA] Ivanti security advisory (AV26-1242)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242" />
-    <id>urn:allcert:6a9f940dabfdeb2e</id>
-    <updated>2026-12-08T19:06:37+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[CA] Qualcomm security advisory (AV26-1241)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241" />
-    <id>urn:allcert:d60520beee627086</id>
-    <updated>2026-12-08T18:52:22+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[CA] Android security advisory – December 2026 monthly rollup (AV26-1240)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240" />
-    <id>urn:allcert:a3dcc0c3eb9357f7</id>
-    <updated>2026-12-08T18:22:55+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[CA] SAP security advisory – December 2026 monthly rollup (AV26-1239)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239" />
-    <id>urn:allcert:4493827df6f92140</id>
-    <updated>2026-12-08T15:58:09+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[NL] NCSC-2026-0538 [1.00] [M/H] Kwetsbaarheden verholpen in SAP-producten door SAP</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0538" />
-    <id>urn:allcert:afe86d9edde8c5f6</id>
-    <updated>2026-12-08T14:44:37+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. SAP heeft meerdere kwetsbaarheden verholpen in diverse SAP-producten, waaronder SAP NetWeaver (Application Server ABAP, Internet Graphics Service, CommonCryptoLib, Message Server), SAP Cloud Connector, SAP Business One, SAP Gateway, SAP Extended Passport Processing, SAP Manufacturing Integration and Intelligence (MII), SAP BTP Kyma Runtime, SAP Commerce Cloud, SAP Human Capital Management (HCM),…</summary>
-  </entry>
-  <entry>
-    <title>[CA] [Control systems] Hitachi security advisory (AV26-1238)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238" />
-    <id>urn:allcert:395183c338cc745e</id>
-    <updated>2026-12-08T14:41:24+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[CA] TeamViewer security advisory (AV26-1237)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237" />
-    <id>urn:allcert:a3081d097b49e9e6</id>
-    <updated>2026-12-08T14:21:41+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[NL] NCSC-2026-0537 [1.00] [M/H] Kwetsbaarheden verholpen in Siemens producten</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0537" />
-    <id>urn:allcert:36f1b7b15add4a66</id>
-    <updated>2026-12-08T13:46:47+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. Siemens heeft kwetsbaarheden verholpen in diverse producten zoals SIMATIC en COMOS. De kwetsbaarheden stellen een kwaadwillende mogelijk in staat aanvallen uit te voeren die kunnen leiden tot de volgende categorieën schade: - Denial-of-Service (DoS) - Manipulatie, wijziging of verwijdering van gegevens - Omzeilen van beveiligingsmaatregelen - Omzeilen van authenticatie - Ongeautoriseerde toegang…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] PostgreSQL: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4571" />
-    <id>urn:allcert:6b63a6a1e431a097</id>
-    <updated>2026-12-08T12:31:26+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2175" />
+    <id>urn:allcert:295a2a8e941b03ba</id>
+    <updated>2026-12-09T12:41:30+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in PostgreSQL ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, SQL-Injection durchzuführen, Daten zu manipulieren und offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (lerc, librabbitmq, libgsf, xdg-desktop-portal, rapidjson): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4731" />
-    <id>urn:allcert:c252ffa6be3c3e2e</id>
-    <updated>2026-12-08T12:31:26+00:00</updated>
+    <title>[DE] [UPDATE] [hoch] PgBouncer: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3906" />
+    <id>urn:allcert:9279c29854f6012f</id>
+    <updated>2026-12-09T12:41:30+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen und einen Denial-of-Service-Zustand auszulösen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PgBouncer ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsvorkehrungen zu umgehen oder Adminrechte zu erlangen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] OpenBSD: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5083" />
-    <id>urn:allcert:5bd5cd30bf39c584</id>
-    <updated>2026-12-08T12:31:26+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] PgBouncer: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3529" />
+    <id>urn:allcert:b5c711a784ce10b4</id>
+    <updated>2026-12-09T12:41:30+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in OpenBSD ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um einen Denial of Service herbeizuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PgBouncer ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] MISP: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066" />
-    <id>urn:allcert:71028fd62a1e9698</id>
-    <updated>2026-12-08T12:31:25+00:00</updated>
+    <title>[DE] [UPDATE] [hoch] Google Chrome / Microsoft Edge: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4303" />
+    <id>urn:allcert:fbfafd1cf84bb923</id>
+    <updated>2026-12-09T12:41:28+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in MISP ausnutzen, um SQL-Injection durchzuführen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, Benutzerkonten zu übernehmen, beliebigen Code auszuführen, Cross-Site-Scripting-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Google Chrome / Microsoft Edge ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, einen Denial-of-Service-Zustand auszulösen, Spoofing-Angriffe durchzuführen oder andere, nicht näher spezifizierte Angriffe auszuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] Siemens Polarion: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5082" />
-    <id>urn:allcert:380b885e9475009a</id>
-    <updated>2026-12-08T12:26:25+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2591" />
+    <id>urn:allcert:93823dc4c62c21d8</id>
+    <updated>2026-12-09T12:41:28+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Siemens Polarion ausnutzen, um Informationen auszulesen, einen Denial-of-Service-Zustand herbeizuführen oder beliebigen Programmcode auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] Siemens Tecnomatix Plant Simulation: Mehrere Schwachstellen ermöglichen Codeausführung</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5081" />
-    <id>urn:allcert:b8a0ff5df12d683b</id>
-    <updated>2026-12-08T12:26:25+00:00</updated>
+    <title>[DE] [NEU] [hoch] Red Hat Enterprise Linux (resource-agents): Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Benutzerrechten</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5159" />
+    <id>urn:allcert:a15a5ffe2904ca5a</id>
+    <updated>2026-12-09T12:41:28+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Siemens Tecnomatix Plant Simulation ausnutzen, um beliebigen Programmcode auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux im resource-agents Paket ausnutzen, um beliebigen Programmcode mit Benutzerrechten auszuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] Budibase: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5080" />
-    <id>urn:allcert:92b127a3116e8496</id>
-    <updated>2026-12-08T12:26:25+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] Linux Kernel: Schwachstelle ermöglicht Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3090" />
+    <id>urn:allcert:5172ec0095095905</id>
+    <updated>2026-12-09T12:41:26+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Budibase ausnutzen, um seine Privilegien zu erhöhen, Code auszuführen, um Daten offenzulegen oder zu manipulieren und um einen Denial of Service herbeizuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] Siemens SCALANCE LPE9403 und LPE9423: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5079" />
-    <id>urn:allcert:f2dea545c338c7bd</id>
-    <updated>2026-12-08T12:26:25+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (open-iscsi): Mehrere Schwachstelle</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5061" />
+    <id>urn:allcert:a40433e20abc12bc</id>
+    <updated>2026-12-09T12:36:56+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer aus einem angrenzenden Netzwerk kann mehrere Schwachstellen in Siemens SCALANCE LPE9403 und LPE9423 ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer aus einem angrenzenden Netzwerk kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen und Daten zu manipulieren.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] Siemens SIMATIC und SIMATIC S7: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5078" />
-    <id>urn:allcert:8440ee39e14fb422</id>
-    <updated>2026-12-08T12:21:25+00:00</updated>
+    <title>[DE] [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403" />
+    <id>urn:allcert:864585872dc8883c</id>
+    <updated>2026-12-09T12:31:50+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Siemens SIMATIC und Siemens SIMATIC S7 ausnutzen, um seine Privilegien zu erhöhen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] xwiki: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5077" />
-    <id>urn:allcert:37482859feefb707</id>
-    <updated>2026-12-08T12:21:25+00:00</updated>
+    <title>[DE] [NEU] [hoch] Node.js: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5153" />
+    <id>urn:allcert:39d893c163036e13</id>
+    <updated>2026-12-09T12:31:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in xwiki ausnutzen, um Informationen offenzulegen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Node.js ausnutzen, um Sicherheitsvorkehrungen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, einen Denial-of-Service-Zustand zu verursachen oder möglicherweise Berechtigungen zu erweitern.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [UNGEPATCHT] [kritisch] Siemens SICAM FCM Configurator: Schwachstelle ermöglicht Codeausführung</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5076" />
-    <id>urn:allcert:0cbfb1fcea6dfe2d</id>
-    <updated>2026-12-08T12:21:25+00:00</updated>
+    <title>[DE] [NEU] [hoch] Unbound: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5154" />
+    <id>urn:allcert:188e6cc2c66f2848</id>
+    <updated>2026-12-09T12:31:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Siemens SICAM FCM Configurator ausnutzen, um beliebigen Programmcode auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Siemens SIMATIC S7: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5075" />
-    <id>urn:allcert:a333dc78decf80c0</id>
-    <updated>2026-12-08T12:11:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Siemens SIMATIC S7 ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen oder einen Denial of Service Zustand herzustellen.</summary>
-  </entry>
-  <entry>
-    <title>[US] Siemens Mendix OIDC Provider</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08" />
-    <id>urn:allcert:d9eb6ca0af18fdbd</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) M…</summary>
-  </entry>
-  <entry>
-    <title>[US] CISA Malcolm</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02" />
-    <id>urn:allcert:2ea0b4cd50aebf00</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134…</summary>
-  </entry>
-  <entry>
-    <title>[US] Hitachi Energy RTU500 series CMU</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03" />
-    <id>urn:allcert:d09bad0874870e6d</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are…</summary>
-  </entry>
-  <entry>
-    <title>[US] Siemens Desigo CC, Siveillance Control</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05" />
-    <id>urn:allcert:7466d9c965db76fb</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as "Java4Shell" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and po…</summary>
-  </entry>
-  <entry>
-    <title>[US] CEFALY Connected</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01" />
-    <id>urn:allcert:abebbec97cd1f36a</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sector…</summary>
-  </entry>
-  <entry>
-    <title>[US] Siemens Industrial Edge Management Pro/Virtual</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07" />
-    <id>urn:allcert:fe2eca4c4530eb00</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected…</summary>
-  </entry>
-  <entry>
-    <title>[US] Schneider Electric Oracle Java SE and OpenJDK</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04" />
-    <id>urn:allcert:dbbd50aa41f13ecf</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabil…</summary>
-  </entry>
-  <entry>
-    <title>[US] Siemens Mendix Runtime</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09" />
-    <id>urn:allcert:af5ac8153fa9bf4f</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends miti…</summary>
-  </entry>
-  <entry>
-    <title>[US] Siemens Industrial Edge</title>
-    <link href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06" />
-    <id>urn:allcert:58c8073a6c28ecd1</id>
-    <updated>2026-12-08T12:00:00+00:00</updated>
-    <category term="CISA - Avvisi" />
-    <summary>Fonte: CISA - Avvisi. View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) v…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] gcc: Schwachstelle ermöglicht Manipulation von Dateien und DoS</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3612" />
-    <id>urn:allcert:a03e186ef1850a83</id>
-    <updated>2026-12-08T11:46:27+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann eine Schwachstelle in gcc ausnutzen, um Dateien zu manipulieren und Denial-of-Service-Zustände zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Wibu-Systems CodeMeter Runtime: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3004" />
-    <id>urn:allcert:f6419f5775f06d8d</id>
-    <updated>2026-12-08T11:46:27+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Wibu-Systems CodeMeter Runtime ausnutzen, um Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, Berechtigungen zu erweitern und Administratorrechte zu erlangen oder Denial-of-Service-Zustände herbeizuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Google Chrome/Microsoft Edge: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1130" />
-    <id>urn:allcert:880df392b94e4ac1</id>
-    <updated>2026-12-08T11:46:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Google Chrome/Microsoft Edge ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, darunter möglicherweise Codeausführung, Umgehung von Sicherheitsmaßnahmen, Denial-of-Service Datenmanipulation oder -offenlegung.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] gcc: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2351" />
-    <id>urn:allcert:98f7b6b4c4ff052b</id>
-    <updated>2026-12-08T11:46:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in gcc ausnutzen, um Sicherheitsvorkehrungen zu umgehen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Valkey: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4798" />
-    <id>urn:allcert:3f574768adf20c97</id>
-    <updated>2026-12-08T11:31:44+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Valkey ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Code auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (dpdk, raptor2, dnspython): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4305" />
-    <id>urn:allcert:c5491a2c22a3b9bc</id>
-    <updated>2026-12-08T11:31:43+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um den Speicher zu beschädigen, Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand auszulösen, beliebigen Code auszuführen, Daten zu manipulieren oder offenzulegen oder andere, nicht näher spezifizierte Angriffe durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4472" />
-    <id>urn:allcert:e5d1f54f3cb309a7</id>
-    <updated>2026-12-08T11:31:31+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (python-jwcrypto, sos, hickory-resolver, libimobiledevice, gcc, python-oauthlib) ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebigen Code auszuführen, Berechtigungen zu erhöhen, Sicherheitsmaßnahmen zu umgehen oder Dateien zu manipulieren.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Unbound ausnutzen, um möglicherweise beliebigen Programmcode auszuführen, vertrauliche Informationen offenzulegen, einen Denial-of-Service-Zustand zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.</summary>
   </entry>
   <entry>
     <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (glib2, zstd): Mehrere Schwachstellen</title>
     <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5020" />
     <id>urn:allcert:b7079bbd8b1250d5</id>
-    <updated>2026-12-08T11:31:28+00:00</updated>
+    <updated>2026-12-09T12:22:02+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen und beliebige Dateien zu erstellen oder zu überschreiben.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] PJSIP: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5074" />
-    <id>urn:allcert:e93c7f98d476882d</id>
-    <updated>2026-12-08T11:31:25+00:00</updated>
+    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (cifs-utils,netpbm, gfs2-utils): Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4707" />
+    <id>urn:allcert:aa484fad105ac231</id>
+    <updated>2026-12-09T12:21:59+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Administratorrechte zu erlangen, beliebigen Code auszuführen oder einen Denial-of-Service-Zustand auszulösen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] strongSwan: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5073" />
-    <id>urn:allcert:b2b27b69af2cf34c</id>
-    <updated>2026-12-08T11:31:25+00:00</updated>
+    <title>[DE] [NEU] [hoch] Red Hat Enterprise Linux (flatpak): Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5125" />
+    <id>urn:allcert:d1f045b51b752c5a</id>
+    <updated>2026-12-09T12:21:32+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in strongSwan ausnutzen, um Sicherheitsvorkehrungen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um seine Berechtigungen auf Root zu erweitern und Sicherheitsmaßnahmen zu umgehen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] drawio: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5072" />
-    <id>urn:allcert:45443ba69726ad6c</id>
-    <updated>2026-12-08T11:11:28+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in drawio ausnutzen, um Informationen offenzulegen.</summary>
+    <title>[GB] Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
+    <link href="https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet" />
+    <id>urn:allcert:345b92a7108827fb</id>
+    <updated>2026-12-09T12:00:00+00:00</updated>
+    <category term="NCSC UK - Notizie" />
+    <summary>Fonte: NCSC UK - Notizie. The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] FreeRDP: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5071" />
-    <id>urn:allcert:9df70384815e5dc5</id>
-    <updated>2026-12-08T11:11:27+00:00</updated>
+    <title>[DE] [NEU] [hoch] xwiki: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5120" />
+    <id>urn:allcert:e60f327c4b925668</id>
+    <updated>2026-12-09T11:56:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in FreeRDP ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, einen Denial of Service Zustand herbeizuführen oder möglicherweise beliebigen Programmcode auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in xwiki ausnutzen, um Code auszuführen, um Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen, Dateien zu manipulieren oder einen Denial-of-Service-Angriff durchzuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] Samsung Android: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5070" />
-    <id>urn:allcert:8b1cb30eb5410291</id>
-    <updated>2026-12-08T11:11:27+00:00</updated>
+    <title>[DE] [NEU] [mittel] Laravel: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5158" />
+    <id>urn:allcert:16797f5cd4b6aed5</id>
+    <updated>2026-12-09T11:51:51+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Samsung Android ausnutzen, um beliebigen Code auszuführen, Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen, Daten zu manipulieren oder Systemfunktionen auszulösen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Laravel ausnutzen, um Sicherheitsvorkehrungen zu umgehen, generierte URLs zu manipulieren, vertrauliche Informationen offenzulegen, Benutzerkonten zu übernehmen, Cross-Site-Scripting-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [UNGEPATCHT] [mittel] GStreamer: Mehrere Schwachstellen ermöglichen DOS und die Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5069" />
-    <id>urn:allcert:d5939878af53111d</id>
-    <updated>2026-12-08T11:11:27+00:00</updated>
+    <title>[DE] [NEU] [hoch] Erlang/OTP: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5157" />
+    <id>urn:allcert:63a33c4fa344dd4f</id>
+    <updated>2026-12-09T11:51:51+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in GStreamer ausnutzen, um einen Denial of Service Angriff durchzuführen oder vertrauliche Informationen offenzulegen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Erlang/OTP ausnutzen, um einen Denial of Service Angriff durchzuführen oder Informationen offenzulegen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Red Hat OpenShift Console: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5156" />
+    <id>urn:allcert:4621537f99a23292</id>
+    <updated>2026-12-09T11:51:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Red Hat OpenShift Console ausnutzen, um Sicherheitsvorkehrungen zu umgehen und Befehle in Pods mit den Kubernetes-Berechtigungen des Opfers auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Wazuh: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5155" />
+    <id>urn:allcert:f7ecadcb43c5af39</id>
+    <updated>2026-12-09T11:51:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Wazuh ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, Dateien zu verändern oder zu löschen, Shell-Befehle auszuführen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Lenovo Computer (MediaTek WLAN): Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5152" />
+    <id>urn:allcert:b7a8c407b5bffd0f</id>
+    <updated>2026-12-09T11:46:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Lenovo Computern mit MediaTek WLAN Komponenten ausnutzen, um einen Denial-of-Service-Zustand herbeizuführen, beliebigen Code auszuführen oder seine Privilegien zu erhöhen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [mittel] cURL: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5151" />
+    <id>urn:allcert:033a368086f1d935</id>
+    <updated>2026-12-09T11:46:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in cURL ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen oder Dateien zu manipulieren.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Red Hat OpenStack: Schwachstelle ermöglicht Offenlegung von Informationen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5150" />
+    <id>urn:allcert:1f4752db25b01797</id>
+    <updated>2026-12-09T11:46:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in Red Hat OpenStack ausnutzen, um Informationen offenzulegen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] Lenovo Computer (MediaTek WLAN): Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=628d5dd4-fe0d-4392-ac4c-6d44b65a0c98" />
+    <id>urn:allcert:a8862a175d9a7fa1</id>
+    <updated>2026-12-09T11:46:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi per i cittadini" />
+    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. Ein Angreifer kann mehrere Sicherheitslücken in Lenovo Computern mit MediaTek-WLAN ausnutzen, um Abstürze zu verursachen, Schadcode auszuführen oder höhere Berechtigungen zu erhalten.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [mittel] Atlassian Jira: Schwachstelle ermöglicht Cross-Site Scripting</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5149" />
+    <id>urn:allcert:78c73977a73217fe</id>
+    <updated>2026-12-09T11:41:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Atlassian Jira ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [mittel] Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5148" />
+    <id>urn:allcert:6b1e429d347a7a24</id>
+    <updated>2026-12-09T11:41:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Dell integrated Dell Remote Access Controller ausnutzen, um Sicherheitsvorkehrungen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, schädliche Skripte einzuschleusen oder beliebigen Programmcode auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [mittel] Gruntwork Terragrunt: Schwachstelle ermöglicht Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5147" />
+    <id>urn:allcert:2a108d06e2af7c20</id>
+    <updated>2026-12-09T11:41:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Gruntwork Terragrunt ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [mittel] MongoDB Server: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5146" />
+    <id>urn:allcert:f71f6e9969015a39</id>
+    <updated>2026-12-09T11:41:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter,Angreifer kann mehrere Schwachstellen in MongoDB Server ausnutzen, um seine Privilegien zu erhöhen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder zu löschen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090" />
+    <id>urn:allcert:e00ff7517d2aaba1</id>
+    <updated>2026-12-09T11:41:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Netty: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4944" />
+    <id>urn:allcert:58c1975282405250</id>
+    <updated>2026-12-09T11:37:10+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Netty ausnutzen, um Sicherheitsvorkehrungen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand auszulösen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] FasterXML Jackson Dataformat und Core: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4929" />
+    <id>urn:allcert:234ef2862ace58cc</id>
+    <updated>2026-12-09T11:37:10+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in FasterXML Jackson ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Apache Commons Codec: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4431" />
+    <id>urn:allcert:0e7e90536813ed30</id>
+    <updated>2026-12-09T11:36:50+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache Commons Codec ausnutzen, um Sicherheitsvorkehrungen zu umgehen und Daten zu manipulieren.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Red Hat JBoss Enterprise Application Platform: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4715" />
+    <id>urn:allcert:8bf329e1af9d36e0</id>
+    <updated>2026-12-09T11:36:50+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat JBoss Enterprise Application Platform ausnutzen, um Sicherheitsvorkehrungen zu umgehen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um beliebigen Programmcode auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Apache Kafka: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4221" />
+    <id>urn:allcert:cc3a659da7e540e8</id>
+    <updated>2026-12-09T11:36:50+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache Kafka ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] FasterXML Jackson: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4196" />
+    <id>urn:allcert:8afdffcb2a7e0d51</id>
+    <updated>2026-12-09T11:36:50+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in FasterXML Jackson ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (libXi, libXrender, ansible-collection-redhat-leapp) und Red Hat Build of Apache Camel for Quarkus: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4187" />
+    <id>urn:allcert:658c62c8cf449fa6</id>
+    <updated>2026-12-09T11:36:49+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux und Red Hat Build of Apache Camel for Quarkus ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen, beliebigen Code auszuführen sowie Daten offenzulegen oder zu manipulieren.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Eclipse Jetty: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3992" />
+    <id>urn:allcert:b428b568b7e5f1a3</id>
+    <updated>2026-12-09T11:36:49+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Eclipse Jetty ausnutzen, um Dateien zu manipulieren, um Informationen offenzulegen und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Apache Camel: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4006" />
+    <id>urn:allcert:af79f705cf322126</id>
+    <updated>2026-12-09T11:36:49+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache Camel ausnutzen, um beliebigen Programmcode auszuführen, um Informationen offenzulegen, um Dateien zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Apache Camel: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4146" />
+    <id>urn:allcert:ea1e96472e340a6c</id>
+    <updated>2026-12-09T11:36:49+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache Camel ausnutzen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Bouncy Castle für Java: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3726" />
+    <id>urn:allcert:3a1e5df9191fc43e</id>
+    <updated>2026-12-09T11:36:48+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Bouncy Castle für Java ausnutzen, um seine Privilegien zu erhöhen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren und offenzulegen oder einen Denial-of-Service-Zustand auszulösen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Netty: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3477" />
+    <id>urn:allcert:fbbc9f3704be5f32</id>
+    <updated>2026-12-09T11:36:48+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Netty ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren, vertrauliche Informationen offenzulegen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Apache CXF: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3824" />
+    <id>urn:allcert:cb99790b79bc1816</id>
+    <updated>2026-12-09T11:36:48+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache CXF ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren und offenzulegen, Benutzer auf vom Angreifer kontrollierte Websites umzuleiten oder Denial-of-Service-Zustände auszulösen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Eclipse Jetty: Schwachstelle ermöglicht Darstellen falscher Informationen und Offenlegung</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3434" />
+    <id>urn:allcert:63e23b72337e0a66</id>
+    <updated>2026-12-09T11:36:47+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Eclipse Jetty ausnutzen, um falsche Informationen darzustellen und Informationen offenzulegen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] GStreamer: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3222" />
+    <id>urn:allcert:c6f9dd1ef9f677ed</id>
+    <updated>2026-12-09T11:36:27+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in GStreamer ausnutzen, um Denial-of-Service-Zustände herbeizuführen, sensible Informationen offenzulegen, Daten zu manipulieren oder potenziell beliebigen Code auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Red Hat Undertow: Schwachstelle ermöglicht Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3099" />
+    <id>urn:allcert:21ba60bd76880b71</id>
+    <updated>2026-12-09T11:36:27+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Red Hat Undertow ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Bouncy Castle: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2622" />
+    <id>urn:allcert:66339771310a56c6</id>
+    <updated>2026-12-09T11:36:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Bouncy Castle ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren, sensible Informationen offenzulegen oder einen Denial-of-Service-Zustand auszulösen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Apache CXF: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2682" />
+    <id>urn:allcert:76f311659d6d86e6</id>
+    <updated>2026-12-09T11:36:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache CXF ausnutzen, um beliebigen Programmcode auszuführen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen, und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Keycloak: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2915" />
+    <id>urn:allcert:98b20856bcbaa279</id>
+    <updated>2026-12-09T11:36:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Keycloak ausnutzen, um Sicherheitsvorkehrungen zu umgehen und dadurch Benutzerkonten zu übernehmen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] VMware Tanzu Spring Framework: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2955" />
+    <id>urn:allcert:839b91ffbaef4123</id>
+    <updated>2026-12-09T11:36:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in VMware Tanzu Spring Framework ausnutzen, um beliebigen Code auszuführen, Cross-Site-Scripting-Angriffe durchzuführen, Sicherheitsmaßnahmen zu umgehen, sensible Informationen offenzulegen, offene Weiterleitungen durchzuführen, Daten zu manipulieren oder Denial-of-Service-Zustände zu verursachen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Netty: Mehrere Schwachstellen ermöglichen Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2511" />
+    <id>urn:allcert:aa601a1aa401f02f</id>
+    <updated>2026-12-09T11:36:26+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Netty ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Red Hat OpenShift Container Platform: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5145" />
+    <id>urn:allcert:12a5ed7c14e09dab</id>
+    <updated>2026-12-09T11:36:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat OpenShift Container Platform und Red Hat JBoss A-MQ ausnutzen, um Sicherheitsvorkehrungen zu umgehen und in der Folge Daten zu manipulieren oder offenzulegen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Google Chrome: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5144" />
+    <id>urn:allcert:bc08b3f53f45a5cc</id>
+    <updated>2026-12-09T11:36:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Google Chrome ausnutzen, um möglicherweise beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, die Browser-Sandbox zu umgehen, Spoofing-Angriffe durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, einen Denial-of-Service-Zustand zu verursachen oder andere, nicht näher spezifizierte Auswi…</summary>
   </entry>
   <entry>
     <title>[DE] [NEU] [mittel] QT: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5068" />
-    <id>urn:allcert:e338392c0ffc729d</id>
-    <updated>2026-12-08T11:11:26+00:00</updated>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5143" />
+    <id>urn:allcert:8bfda1013f43cc2f</id>
+    <updated>2026-12-09T11:36:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in QT ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in QT ausnutzen, um einen Denial of Service Angriff durchzuführen oder Informationen offenzulegen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] 7-Zip: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5067" />
-    <id>urn:allcert:18ad2fb9e697ccdc</id>
-    <updated>2026-12-08T11:11:26+00:00</updated>
+    <title>[DE] [NEU] [hoch] Adobe ColdFusion: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5142" />
+    <id>urn:allcert:5793b6f1fd6fb8e6</id>
+    <updated>2026-12-09T11:36:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in 7-Zip ausnutzen, um vertrauliche Informationen offenzulegen, einen Denial-of-Service-Zustand zu verursachen oder beliebigen Code auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe ColdFusion ausnutzen, um beliebigen Code auszuführen, seine Berechtigungen zu erweitern, Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen oder Daten zu manipulieren.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] SAP Patch Day Dezember 2026: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5065" />
-    <id>urn:allcert:bb19de7599a77f8e</id>
-    <updated>2026-12-08T11:11:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in SAP Software ausnutzen, um Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, beliebigen Code auszuführen, Cross-Site-Scripting- und Open-Redirect-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] OpenCTI: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5064" />
-    <id>urn:allcert:0c900019bb5a9218</id>
-    <updated>2026-12-08T11:11:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in OpenCTI ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen oder Benutzerrechte bis hin zu Adminrechten zu erhalten.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] CUPS: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5063" />
-    <id>urn:allcert:08b8c79b10d25109</id>
-    <updated>2026-12-08T11:11:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in CUPS ausnutzen, um einen Denial of Service Angriff durchzuführen, möglicherweise beliebigen Code auszuführen oder Sicherheitsmaßnahmen zu umgehen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] Samsung Android: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=f925abf9-676b-43d3-80a3-82cef8e3cc9f" />
-    <id>urn:allcert:c08c365908da054b</id>
-    <updated>2026-12-08T11:11:25+00:00</updated>
+    <title>[DE] Google Chrome: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=8396c55d-07be-4ec4-a8c9-efd868d54c17" />
+    <id>urn:allcert:3cfd9a21ade13601</id>
+    <updated>2026-12-09T11:36:25+00:00</updated>
     <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. Ein Angreifer kann mehrere Schwachstellen in Samsung Android ausnutzen, um Schadprogramme auszuführen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen auszulesen, Daten zu verändern oder unerlaubt Systemfunktionen zu starten.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In verschiedenen Komponenten von Google Chrome bestehen mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um möglicherweise Schadcode auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu modifizieren, den Benutzer zu täuschen oder einen Programmabsturz zu verursachen. Für die erfolgreiche Ausnutzung e…</summary>
   </entry>
   <entry>
-    <title>[DE] 7-Zip: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=73f8561e-ac47-4b2f-9cdb-3eb5445bdb2a" />
-    <id>urn:allcert:78afaffd3eed7ccb</id>
-    <updated>2026-12-08T11:11:25+00:00</updated>
+    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux (crun, xfsprogs, glib-networking): Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4549" />
+    <id>urn:allcert:4fd36e7d3371b47f</id>
+    <updated>2026-12-09T11:31:50+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen, Dateien zu manipulieren, Berechtigungen zu erweitern oder beliebigen Code auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Red Hat Enterprise Linux: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4542" />
+    <id>urn:allcert:2ef1d4b8b89fa9d4</id>
+    <updated>2026-12-09T11:31:49+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um erweiterte Berechtigungen zu erlangen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren und offenzulegen sowie einen Denial-of-Service-Zustand auszulösen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [mittel] Golang Go: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3841" />
+    <id>urn:allcert:27f0347cab855ccc</id>
+    <updated>2026-12-09T11:31:45+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Golang Go ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [hoch] Adobe Creative Cloud Applikationen: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5141" />
+    <id>urn:allcert:349024f5e873de74</id>
+    <updated>2026-12-09T11:31:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe Creative Cloud ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
+  </entry>
+  <entry>
+    <title>[DE] Adobe Creative Cloud Applikationen: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=24e1aabf-6512-4524-b402-17b440280482" />
+    <id>urn:allcert:73775d8e7a23e527</id>
+    <updated>2026-12-09T11:31:25+00:00</updated>
     <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In 7-Zip existieren mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um vertrauliche Informationen offenzulegen, einen Systemabsturz zu verursachen oder Schadcode auszuführen. Für eine erfolgreiche Ausnutzung muss ein Opfer eine schädliche Datei verarbeiten.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In Adobe Creative Cloud Applikationen InCopy, InDesign, Illustrator und Dreamweaver existieren mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um einen Systemabsturz zu verursachen, Schadcode auszuführen, Sicherheitsmaßnahmen zu umgehen sowie vertrauliche Daten offenzulegen oder zu manipulieren. Für die erfolgreiche Ausnutzung einiger dieser Schwachstellen ist Benutzeri…</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (gdm, openscap, cockpit-appstream, pyasn1): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4774" />
-    <id>urn:allcert:cca31d9c5bfe117e</id>
-    <updated>2026-12-08T11:01:30+00:00</updated>
+    <title>[DE] [NEU] [hoch] Adobe Experience Manager Forms: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5140" />
+    <id>urn:allcert:aa4c3b60ac463d19</id>
+    <updated>2026-12-09T11:26:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen, beliebige Dateien mit den Berechtigungen des ausführenden Prozesses zu erstellen oder zu ändern, vertrauliche Informationen offenzulegen oder seine Berechtigungen bis auf Root-Ebene zu erweitern.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe Experience Manager Forms ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting-Angriffe durchzuführen oder vertrauliche Informationen offenzulegen.</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [hoch] xwiki: Schwachstelle ermöglicht Codeausführung</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4999" />
-    <id>urn:allcert:bb72f6cae8d04800</id>
-    <updated>2026-12-08T10:51:27+00:00</updated>
+    <title>[DE] [NEU] [hoch] HCL Commerce: Schwachstelle ermöglicht Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5139" />
+    <id>urn:allcert:93893db58afbcf21</id>
+    <updated>2026-12-09T11:21:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in xwiki ausnutzen, um beliebigen Programmcode auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in HCL Commerce ausnutzen, um einen Denial-of-Service-Zustand herbeizuführen, Informationen offenzulegen oder Sicherheitsmaßnahmen zu umgehen.</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [hoch] N-able N-Central: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4440" />
-    <id>urn:allcert:2f04114031f55916</id>
-    <updated>2026-12-08T10:51:27+00:00</updated>
+    <title>[DE] [NEU] [mittel] Adobe Magento: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5138" />
+    <id>urn:allcert:5b794bdc027c3862</id>
+    <updated>2026-12-09T11:21:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in N-able N-Central ausnutzen, um vertrauliche Informationen offenzulegen, Daten zu manipulieren, Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting-Angriffe durchzuführen, Administratorrechte zu erlangen oder beliebigen Code und Betriebssystembefehle mit Root- oder Nable-Rechten auszuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe Magento ausnutzen, um Informationen offenzulegen und Sicherheitsmaßnahmen zu umgehen.</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [hoch] libvirt: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1724" />
-    <id>urn:allcert:ace3867b4c7430a8</id>
-    <updated>2026-12-08T10:51:27+00:00</updated>
+    <title>[DE] [NEU] [hoch] Froxlor: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5137" />
+    <id>urn:allcert:a21a3b7bc3338b77</id>
+    <updated>2026-12-09T11:21:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in libvirt ausnutzen, um einen Denial of Service Zustand herbeizuführen oder um seine Privilegien zu erhöhen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Froxlor ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen, Dateien zu manipulieren, beliebigen Code auszuführen oder möglicherweise Berechtigungen bis Root-Rechte auszuweiten und beliebigen Code als Root auszuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] JetBrains You Track: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5062" />
-    <id>urn:allcert:55b912dc7f7ad6f5</id>
-    <updated>2026-12-08T10:51:26+00:00</updated>
+    <title>[IT] Kubernetes: aggiornamenti di sicurezza</title>
+    <link href="https://www.acn.gov.it/portale/w/kubernetes-aggiornamenti-di-sicurezza" />
+    <id>urn:allcert:f89a5fe5d95dba29</id>
+    <updated>2026-12-09T11:20:32+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Kubernetes ha rilasciato aggiornamenti di sicurezza per risolvere due vulnerabilità con gravità “alta” in kube-apiserver, kube-controller-manager e client-go. Tali vulnerabilità, qualora sfruttate in presenza di specifiche condizioni, potrebbero consentire ad un attaccante autenticato remoto di eseguire codice arbitrario o di eludere meccanismi di sicurezza al fine di ottenere l'accesso a token p…</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551" />
+    <id>urn:allcert:59f14eb2454dad0e</id>
+    <updated>2026-12-09T11:11:46+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De kwetsbaarheden bevinden zich in verschillende componenten van Fireware OS, waaronder de IKEv1 en IKEv2 daemon (iked), FTP en WebFTP proxy's, SIP/H.323 proxy, kernel modules (zoals FireCluster, Multi-WAN en IP Spoofing), Management Server en CLI interfaces. Aanvallers kunnen deze kwetsbaarheden misbruiken via speciaal vervaardig…</summary>
+  </entry>
+  <entry>
+    <title>[DE] [NEU] [niedrig] DBeaver: Schwachstelle ermöglicht Offenlegung von Informationen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5136" />
+    <id>urn:allcert:68be38eadee059a5</id>
+    <updated>2026-12-09T11:11:26+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter Angreifer kann mehrere Schwachstellen in JetBrains You Track ausnutzen, um Sicherheitsvorkehrungen zu umgehen und seine Berechtigungen bis auf Systemadministratorebene zu erweitern, einen Denial-of-Service-Angriff durchzuführen oder Dateien zu manipulieren.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in DBeaver ausnutzen, um Informationen offenzulegen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] Red Hat Enterprise Linux (open-iscsi): Mehrere Schwachstelle</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5061" />
-    <id>urn:allcert:a40433e20abc12bc</id>
-    <updated>2026-12-08T10:51:26+00:00</updated>
+    <title>[DE] [NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Offenlegung von Informationen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5135" />
+    <id>urn:allcert:8146c92dd3d88cf7</id>
+    <updated>2026-12-09T11:11:26+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer aus einem angrenzenden Netzwerk kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um einen Denial of Service Angriff durchzuführen und Daten zu manipulieren.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in LiteLLM ausnutzen, um Informationen offenzulegen und möglicherweise Benutzerrechte zu erhalten.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [mittel] UV: Schwachstelle ermöglicht Darstellen falscher Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5060" />
-    <id>urn:allcert:67246c4f95c5f391</id>
-    <updated>2026-12-08T10:51:26+00:00</updated>
+    <title>[DE] [NEU] [hoch] Adobe Acrobat, Acrobat Reader und Acrobat 2024: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5134" />
+    <id>urn:allcert:72f226332a3f3aa6</id>
+    <updated>2026-12-09T11:11:26+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in UV ausnutzen, um falsche Informationen darzustellen, Informationen offenzulegen oder Dateien zu manipulieren.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe Acrobat und Adobe Acrobat Reader ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen zu erweitern, vertrauliche Informationen aus dem Speicher offenzulegen, Sicherheitsmaßnahmen zu umgehen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] Google Cloud Service Mesh, BigQuery Studio, Colab Enterprise und Dataform: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5059" />
-    <id>urn:allcert:bda608ae943cccfc</id>
-    <updated>2026-12-08T10:51:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Google Cloud Platform ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren, vertrauliche Informationen offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] HP HPLIP: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5058" />
-    <id>urn:allcert:b81944cfdf7ab487</id>
-    <updated>2026-12-08T10:51:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in HP HPLIP ausnutzen, um seine Privilegien zu erhöhen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [niedrig] Gogs: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5057" />
-    <id>urn:allcert:3b36bf6cae2f39a5</id>
-    <updated>2026-12-08T10:51:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Gogs ausnutzen, um Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] WebKitGTK: Schwachstelle ermöglicht Cross-Site Scripting</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5056" />
-    <id>urn:allcert:b100a4d74879eb29</id>
-    <updated>2026-12-08T10:51:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in WebKitGTK ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Mattermost Server: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5055" />
-    <id>urn:allcert:7a44ef8be94a9aeb</id>
-    <updated>2026-12-08T10:51:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Mattermost Server ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Xwayland und X.Org X Server: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4511" />
-    <id>urn:allcert:441e9105aa171715</id>
-    <updated>2026-12-08T10:31:59+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Xwayland und X.Org X11 ausnutzen, um einen Denial of Service Angriff durchzuführen, möglicherweise vertrauliche Informationen offenzulegen oder den Speicher zu beschädigen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] GNOME: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Benutzerrechten</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5054" />
-    <id>urn:allcert:d60bd64c39e8e547</id>
-    <updated>2026-12-08T10:31:59+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in GNOME ausnutzen, um beliebigen Programmcode mit Benutzerrechten auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] LibreOffice: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4591" />
-    <id>urn:allcert:2645a657650a37d2</id>
-    <updated>2026-12-08T10:31:58+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in LibreOffice ausnutzen, um Informationen offenzulegen, beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Dateien zu manipulieren oder eine Speicherbeschädigung zu verursachen. Für eine erfolgreiche Ausnutzung ist eine Benutzerinteraktion erforderlich.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [niedrig] libarchive: Schwachstelle ermöglicht Codeausführung and DoS</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2279" />
-    <id>urn:allcert:5cca3a93fa85131a</id>
-    <updated>2026-12-08T10:31:58+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in libarchive ausnutzen, um einen Denial-of-Service-Zustand zu verursachen oder möglicherweise beliebigen Code auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [niedrig] GraphicsMagick: Schwachstelle ermöglicht nicht spezifizierten Angriff</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0771" />
-    <id>urn:allcert:b70f5d951c186001</id>
-    <updated>2026-12-08T10:31:57+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in GraphicsMagick ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] X.Org X11: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0113" />
-    <id>urn:allcert:cf61471cdf754a60</id>
-    <updated>2026-12-08T10:31:57+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer oder lokaler Angreifer kann mehrere Schwachstellen in X.Org X11 in libXpm ausnutzen, um einen Denial of Service Angriff durchzuführen oder seine Rechte zu erweitern.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] GraphicsMagick: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5053" />
-    <id>urn:allcert:39dff454854a1481</id>
-    <updated>2026-12-08T10:31:36+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in GraphicsMagick ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] GraphicsMagick: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0766" />
-    <id>urn:allcert:405938cd1e1ca7f9</id>
-    <updated>2026-12-08T10:31:35+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in GraphicsMagick ausnutzen, um einen Denial of Service Angriff durchzuführen, Informationen offenzulegen oder weitere, nicht spezifizierte, Auswirkungen zu erzielen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] GraphicsMagick: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5052" />
-    <id>urn:allcert:fe8a7f969f60fc67</id>
-    <updated>2026-12-08T10:31:34+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GraphicsMagick ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Python: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4189" />
-    <id>urn:allcert:8a8cc687486af139</id>
-    <updated>2026-12-08T10:31:32+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Python ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, Sicherheitsvorkehrungen zu umgehen oder Dateien zu manipulieren.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Python: Schwachstelle ermöglicht Manipulation und Offenlegung von Daten</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3367" />
-    <id>urn:allcert:23bb31e935ed86ef</id>
-    <updated>2026-12-08T10:31:31+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Python ausnutzen, um Daten zu manipulieren oder offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] CPython: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2044" />
-    <id>urn:allcert:42cd6c6f8f52c8fb</id>
-    <updated>2026-12-08T10:31:30+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in CPython ausnutzen, um Dateien zu manipulieren, Sicherheitsmaßnahmen zu umgehen oder vertrauliche Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [niedrig] CPython: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1472" />
-    <id>urn:allcert:299100fd448d8d85</id>
-    <updated>2026-12-08T10:31:29+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in CPython ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] NVIDIA GPU Display Driver: Schwachstelle ermöglicht Privilegieneskalation</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=b717cb77-9a32-470c-93f7-dc21cdedc218" />
-    <id>urn:allcert:e6714989365fe6ac</id>
-    <updated>2026-12-08T10:31:27+00:00</updated>
+    <title>[DE] Adobe Acrobat, Acrobat Reader und Acrobat 2024: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=6952b475-6629-4636-bef1-2d414262b76c" />
+    <id>urn:allcert:63b45ae48f76b028</id>
+    <updated>2026-12-09T11:11:26+00:00</updated>
     <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. Ein lokaler Angreifer kann eine Schwachstelle in Nvidia GPU Display Driver ausnutzen, um Sicherheitsmaßnahmen zu umgehen, zusätzliche Zugriffsrechte zu erhalten, das System zum Absturz zu bringen, beliebige Programmbefehle auszuführen, Dateien zu verändern oder Informationen auszulesen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In Adobe Acrobat, Acrobat Reader und Acrobat 2024 bestehen mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, vertrauliche Informationen offenzulegen, Sicherheitsmaßnahmen zu umgehen oder die Anwendung zum Absturz zu bringen. Einige dieser Schwachstellen erfordern bestimmte Berechtigungen, lokalen Zugriff oder Be…</summary>
   </entry>
   <entry>
-    <title>[DE] [UPDATE] [hoch] PCRE2 (Perl Compatible Regular Expressions): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3334" />
-    <id>urn:allcert:6c0e18988c136dd7</id>
-    <updated>2026-12-08T10:31:26+00:00</updated>
+    <title>[DE] [NEU] [mittel] Hitachi Virtual Storage Platform: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5133" />
+    <id>urn:allcert:11f65b10e14a024f</id>
+    <updated>2026-12-09T11:11:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in PCRE2 (Perl Compatible Regular Expressions) ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Speicher zu beschädigen, Informationen offenzulegen oder Denial-of-Service-Zustände herbeizuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen in Hitachi Virtual Storage Platform ausnutzen, um seine Privilegien zu erhöhen oder Sicherheitsvorkehrungen zu umgehen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] NVIDIA GPU Display Driver: Schwachstelle ermöglicht Privilegieneskalation</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5050" />
-    <id>urn:allcert:a743a3d2b370d6e4</id>
-    <updated>2026-12-08T10:31:26+00:00</updated>
+    <title>[DE] [NEU] [hoch] GitLab: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5132" />
+    <id>urn:allcert:dcc33e2c162b3d42</id>
+    <updated>2026-12-09T11:06:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in NVIDIA GPU Display Driver ausnutzen, um Sicherheitsvorkehrungen zu umgehen und seine Berechtigungen zu erweitern, einen Denial-of-Service-Zustand herbeizuführen, beliebigen Programmcode auszuführen, Dateien zu manipulieren oder Informationen zu erlangen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in GitLab ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen, Daten zu manipulieren, einen Denial-of-Service-Zustand herbeizuführen oder beliebigen Programmcode auszuführen.</summary>
   </entry>
   <entry>
-    <title>[DE] [NEU] [hoch] Android Patchday Dezember 2026: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5049" />
-    <id>urn:allcert:d00bbb0770b08382</id>
-    <updated>2026-12-08T10:31:26+00:00</updated>
+    <title>[DE] [NEU] [mittel] OpenSearch: Schwachstelle ermöglicht Denial of Service</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5131" />
+    <id>urn:allcert:e82d7a0e971976c0</id>
+    <updated>2026-12-09T11:06:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Google Android ausnutzen, um seine Privilegien zu erhöhen, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Auswirkungen auszulösen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] Android Patchday Dezember 2026: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=7cb4ff7d-c1c4-4dab-9a8b-3d391f6ed89a" />
-    <id>urn:allcert:9816c7e5c03034bd</id>
-    <updated>2026-12-08T10:31:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In Google Android bestehen mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um Privilegien zu erweitern, vertrauliche Informationen offenzulegen, und das Telefon zum Absturz zu bringen oder andere, nicht näher spezifizierte Auswirkungen zu verursachen. Für die erfolgreiche Ausnutzung einiger dieser Schwachstellen sind möglicherweise bestimmte Berechtigungen, eine Benutze…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] PCRE2: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0523" />
-    <id>urn:allcert:9f2aec9be541951b</id>
-    <updated>2026-12-08T10:31:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PCRE2 (Perl Compatible Regular Expressions) ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] PCRE (Perl Compatible Regular Expressions): Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0897" />
-    <id>urn:allcert:12c58eaaf78790dd</id>
-    <updated>2026-12-08T10:31:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in PCRE (Perl Compatible Regular Expressions) ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444" />
-    <id>urn:allcert:6d4c5d7ba5e8c590</id>
-    <updated>2026-12-08T10:21:40+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5031" />
-    <id>urn:allcert:33ae91536b37f78b</id>
-    <updated>2026-12-08T10:17:52+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in FreeRDP ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Speicherbeschädigungen zu verursachen, Benutzerauthentifizierungssitzungen zu kompromittieren, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873" />
-    <id>urn:allcert:0a8465d37e9e28ca</id>
-    <updated>2026-12-08T10:17:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Octopus Deploy Server: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5018" />
-    <id>urn:allcert:edbe6d58218b5f9d</id>
-    <updated>2026-12-08T10:17:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Octopus Deploy Server ausnutzen, um Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Django: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4959" />
-    <id>urn:allcert:68937a4d9fa95e2a</id>
-    <updated>2026-12-08T10:17:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Django ausnutzen, um beliebigen Programmcode mit den Rechten des Dienstes auszuführen, Cross-Site-Scripting- und SQL-Injection-Angriffe durchzuführen, einen Denial-of-Service-Zustand zu verursachen sowie Daten zu manipulieren oder offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] expat: Mehrere Schwachstellen ermöglichen Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4915" />
-    <id>urn:allcert:b57f2447e535bb16</id>
-    <updated>2026-12-08T10:17:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in expat ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [niedrig] expat: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4894" />
-    <id>urn:allcert:237741f0761a1fa9</id>
-    <updated>2026-12-08T10:17:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in expat ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in OpenSearch ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
 </feed>
