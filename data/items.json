@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:55:37+00:00",
+ "updated": "2026-12-10T09:34:59+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,98 @@
   }
  },
  "items": [
+  {
+   "id": "85e436aac9bca1bd",
+   "source": "cert-bund",
+   "title": "[NEU] [kritisch] F5 BIG-IP: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5160",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in F5 BIG-IP ausnutzen, um beliebigen Programmcode auszuführen oder Informationen offenzulegen.",
+   "published": "2026-12-10T09:26:25+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "585b476b23ecce40",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0555 [1.00] [M/H] Kwetsbaarheden verholpen in meerdere Fortinet producten",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0555",
+   "summary": "Fortinet heeft kwetsbaarheden verholpen in de producten FortiWeb, FortiMail, FortiNDR, FortiRecorder, FortiVoice, FortiSIEM, FortiOS, FortiAnalyzer, FortiManager en FortiAuthenticator. De kwetsbaarheden betreffen onvoldoende authenticatie- en toegangscontroles en fouten bij de verwerking van invoer en netwerkverkeer in diverse Fortinet-producten. Een kwaadwillende kan deze problemen misbruiken om…",
+   "published": "2026-12-10T09:10:17+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "7ad5ebac94dcb06d",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in prodotti PaperCut",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-papercut",
+   "summary": "Rilasciati aggiornamenti di sicurezza che risolvono 8 vulnerabilità, di cui 3 con gravità \"critica\" e 4 con gravità \"alta\", in PaperCut NG/MF, Print Deploy e Print Provider.",
+   "published": "2026-12-10T08:46:28+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "e7f3c4d04df7b11d",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554",
+   "summary": "Drupal heeft kwetsbaarheden verholpen in de Drupal Webform module en diverse andere modules zoals Persistent Visitor Parameters, BankID, Spambot, Augmentor AI, Keycloak User Sync, Entity Print en Publish Content. Drupal Core is niet getroffen. Van de in totaal 31 kwetsbaarheden heeft Drupal er 12 als kritiek aangemerkt. Van de 31 kwetsbaarheden kunnen er 12 zonder voorafgaande authenticatie worde…",
+   "published": "2026-12-10T08:28:49+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "af03a9e06f707f13",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in MISP",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-misp-3",
+   "summary": "Rilasciati aggiornamenti di sicurezza per sanare molteplici vulnerabilità, di cui 4 con gravità “critica” e 6 con gravità “alta”, in MISP, nota piattaforma collaborativa open source per la condivisione e l'analisi di informazioni sulle minacce informatiche.",
+   "published": "2026-12-10T08:25:06+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "640012b8ddf2421e",
+   "source": "csirt-it",
+   "title": "Aggiornamenti di sicurezza per dispositivi Google Pixel",
+   "link": "https://www.acn.gov.it/portale/w/aggiornamenti-di-sicurezza-per-dispositivi-google-pixel-9",
+   "summary": "Google ha pubblicato aggiornamenti di sicurezza per i dispositivi Pixel nel mese di dicembre, contenenti correzioni per tre vulnerabilità, di cui una con gravità “alta”. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a un utente malintenzionato locale di ottenere privilegi elevati sui dispositivi interessati.",
+   "published": "2026-12-10T07:53:32+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "cc1b22703308ed40",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Microsoft Windows: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5093",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Microsoft Windows Server und Microsoft Windows ausnutzen, um beliebigen Code mit Benutzerrechten oder mit den Rechten des Dienstes auszuführen, seine Rechte bis hin zu SYSTEM-, Kernel- oder Domänenadministratorrechten zu erweitern, Sicherheitsmaßnahmen zu umgehen, Spoofing- und Man-in-the-Middle-Angriffe (MitM) durchzuführen, vertrauliche Informationen…",
+   "published": "2026-12-10T07:51:25+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": []
+  },
+  {
+   "id": "e00ff7517d2aaba1",
+   "source": "cert-bund",
+   "title": "[UPDATE] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.",
+   "published": "2026-12-10T07:46:25+00:00",
+   "first_seen": "2026-12-09T20:55:37+00:00",
+   "cves": []
+  },
+  {
+   "id": "80a890245bc75d0c",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553",
+   "summary": "Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende…",
+   "published": "2026-12-10T07:33:12+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": [
+    "CVE-2026-131530"
+   ]
+  },
   {
    "id": "7d47113abdf3d5e6",
    "source": "cccs-alerts",
@@ -734,6 +826,20 @@
    ]
   },
   {
+   "id": "140a9ddf58b60850",
+   "source": "cisa",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vu…",
+   "published": "2026-12-09T12:00:00+00:00",
+   "first_seen": "2026-12-10T09:34:59+00:00",
+   "cves": [
+    "CVE-2026-131530",
+    "CVE-2026-23871",
+    "CVE-2026-52910"
+   ]
+  },
+  {
    "id": "e60f327c4b925668",
    "source": "cert-bund",
    "title": "[NEU] [hoch] xwiki: Mehrere Schwachstellen",
@@ -859,16 +965,6 @@
    "title": "[NEU] [mittel] MongoDB Server: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5146",
    "summary": "Ein entfernter,Angreifer kann mehrere Schwachstellen in MongoDB Server ausnutzen, um seine Privilegien zu erhöhen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder zu löschen oder einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-09T11:41:25+00:00",
-   "first_seen": "2026-12-09T20:55:37+00:00",
-   "cves": []
-  },
-  {
-   "id": "e00ff7517d2aaba1",
-   "source": "cert-bund",
-   "title": "[NEU] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.",
    "published": "2026-12-09T11:41:25+00:00",
    "first_seen": "2026-12-09T20:55:37+00:00",
    "cves": []

@@ -3,12 +3,84 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-09T20:55:37+00:00</updated>
+  <updated>2026-12-10T09:34:59+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[DE] [NEU] [kritisch] F5 BIG-IP: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5160" />
+    <id>urn:allcert:85e436aac9bca1bd</id>
+    <updated>2026-12-10T09:26:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in F5 BIG-IP ausnutzen, um beliebigen Programmcode auszuführen oder Informationen offenzulegen.</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0555 [1.00] [M/H] Kwetsbaarheden verholpen in meerdere Fortinet producten</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0555" />
+    <id>urn:allcert:585b476b23ecce40</id>
+    <updated>2026-12-10T09:10:17+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. Fortinet heeft kwetsbaarheden verholpen in de producten FortiWeb, FortiMail, FortiNDR, FortiRecorder, FortiVoice, FortiSIEM, FortiOS, FortiAnalyzer, FortiManager en FortiAuthenticator. De kwetsbaarheden betreffen onvoldoende authenticatie- en toegangscontroles en fouten bij de verwerking van invoer en netwerkverkeer in diverse Fortinet-producten. Een kwaadwillende kan deze problemen misbruiken om…</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolte vulnerabilità in prodotti PaperCut</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-papercut" />
+    <id>urn:allcert:7ad5ebac94dcb06d</id>
+    <updated>2026-12-10T08:46:28+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilasciati aggiornamenti di sicurezza che risolvono 8 vulnerabilità, di cui 3 con gravità "critica" e 4 con gravità "alta", in PaperCut NG/MF, Print Deploy e Print Provider.</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554" />
+    <id>urn:allcert:e7f3c4d04df7b11d</id>
+    <updated>2026-12-10T08:28:49+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. Drupal heeft kwetsbaarheden verholpen in de Drupal Webform module en diverse andere modules zoals Persistent Visitor Parameters, BankID, Spambot, Augmentor AI, Keycloak User Sync, Entity Print en Publish Content. Drupal Core is niet getroffen. Van de in totaal 31 kwetsbaarheden heeft Drupal er 12 als kritiek aangemerkt. Van de 31 kwetsbaarheden kunnen er 12 zonder voorafgaande authenticatie worde…</summary>
+  </entry>
+  <entry>
+    <title>[IT] Risolte vulnerabilità in MISP</title>
+    <link href="https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-misp-3" />
+    <id>urn:allcert:af03a9e06f707f13</id>
+    <updated>2026-12-10T08:25:06+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilasciati aggiornamenti di sicurezza per sanare molteplici vulnerabilità, di cui 4 con gravità “critica” e 6 con gravità “alta”, in MISP, nota piattaforma collaborativa open source per la condivisione e l'analisi di informazioni sulle minacce informatiche.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Aggiornamenti di sicurezza per dispositivi Google Pixel</title>
+    <link href="https://www.acn.gov.it/portale/w/aggiornamenti-di-sicurezza-per-dispositivi-google-pixel-9" />
+    <id>urn:allcert:640012b8ddf2421e</id>
+    <updated>2026-12-10T07:53:32+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Google ha pubblicato aggiornamenti di sicurezza per i dispositivi Pixel nel mese di dicembre, contenenti correzioni per tre vulnerabilità, di cui una con gravità “alta”. Tale vulnerabilità, qualora sfruttata, potrebbe consentire a un utente malintenzionato locale di ottenere privilegi elevati sui dispositivi interessati.</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [hoch] Microsoft Windows: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5093" />
+    <id>urn:allcert:cc1b22703308ed40</id>
+    <updated>2026-12-10T07:51:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Microsoft Windows Server und Microsoft Windows ausnutzen, um beliebigen Code mit Benutzerrechten oder mit den Rechten des Dienstes auszuführen, seine Rechte bis hin zu SYSTEM-, Kernel- oder Domänenadministratorrechten zu erweitern, Sicherheitsmaßnahmen zu umgehen, Spoofing- und Man-in-the-Middle-Angriffe (MitM) durchzuführen, vertrauliche Informationen…</summary>
+  </entry>
+  <entry>
+    <title>[DE] [UPDATE] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen</title>
+    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090" />
+    <id>urn:allcert:e00ff7517d2aaba1</id>
+    <updated>2026-12-10T07:46:25+00:00</updated>
+    <category term="CERT-Bund - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.</summary>
+  </entry>
+  <entry>
+    <title>[NL] NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553" />
+    <id>urn:allcert:80a890245bc75d0c</id>
+    <updated>2026-12-10T07:33:12+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders. Een niet-geauthenticeerde kwaadwillende…</summary>
+  </entry>
   <entry>
     <title>[CA] Grafana security advisory (AV26-1252)</title>
     <link href="https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252" />
@@ -346,6 +418,14 @@
     <summary>Fonte: NCSC UK - Notizie. The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</summary>
   </entry>
   <entry>
+    <title>[US] CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" />
+    <id>urn:allcert:140a9ddf58b60850</id>
+    <updated>2026-12-09T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vu…</summary>
+  </entry>
+  <entry>
     <title>[DE] [NEU] [hoch] xwiki: Mehrere Schwachstellen</title>
     <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5120" />
     <id>urn:allcert:e60f327c4b925668</id>
@@ -448,14 +528,6 @@
     <updated>2026-12-09T11:41:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter,Angreifer kann mehrere Schwachstellen in MongoDB Server ausnutzen, um seine Privilegien zu erhöhen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder zu löschen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [kritisch] Microsoft Developer Tools: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5090" />
-    <id>urn:allcert:e00ff7517d2aaba1</id>
-    <updated>2026-12-09T11:41:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.</summary>
   </entry>
   <entry>
     <title>[DE] [UPDATE] [mittel] Netty: Mehrere Schwachstellen</title>
@@ -736,77 +808,5 @@
     <updated>2026-12-09T11:21:25+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Froxlor ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen, Dateien zu manipulieren, beliebigen Code auszuführen oder möglicherweise Berechtigungen bis Root-Rechte auszuweiten und beliebigen Code als Root auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[IT] Kubernetes: aggiornamenti di sicurezza</title>
-    <link href="https://www.acn.gov.it/portale/w/kubernetes-aggiornamenti-di-sicurezza" />
-    <id>urn:allcert:f89a5fe5d95dba29</id>
-    <updated>2026-12-09T11:20:32+00:00</updated>
-    <category term="CSIRT Italia (ACN)" />
-    <summary>Fonte: CSIRT Italia (ACN). Kubernetes ha rilasciato aggiornamenti di sicurezza per risolvere due vulnerabilità con gravità “alta” in kube-apiserver, kube-controller-manager e client-go. Tali vulnerabilità, qualora sfruttate in presenza di specifiche condizioni, potrebbero consentire ad un attaccante autenticato remoto di eseguire codice arbitrario o di eludere meccanismi di sicurezza al fine di ottenere l'accesso a token p…</summary>
-  </entry>
-  <entry>
-    <title>[NL] NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS</title>
-    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551" />
-    <id>urn:allcert:59f14eb2454dad0e</id>
-    <updated>2026-12-09T11:11:46+00:00</updated>
-    <category term="NCSC-NL - Avvisi" />
-    <summary>Fonte: NCSC-NL - Avvisi. WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De kwetsbaarheden bevinden zich in verschillende componenten van Fireware OS, waaronder de IKEv1 en IKEv2 daemon (iked), FTP en WebFTP proxy's, SIP/H.323 proxy, kernel modules (zoals FireCluster, Multi-WAN en IP Spoofing), Management Server en CLI interfaces. Aanvallers kunnen deze kwetsbaarheden misbruiken via speciaal vervaardig…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [niedrig] DBeaver: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5136" />
-    <id>urn:allcert:68be38eadee059a5</id>
-    <updated>2026-12-09T11:11:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in DBeaver ausnutzen, um Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5135" />
-    <id>urn:allcert:8146c92dd3d88cf7</id>
-    <updated>2026-12-09T11:11:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in LiteLLM ausnutzen, um Informationen offenzulegen und möglicherweise Benutzerrechte zu erhalten.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] Adobe Acrobat, Acrobat Reader und Acrobat 2024: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5134" />
-    <id>urn:allcert:72f226332a3f3aa6</id>
-    <updated>2026-12-09T11:11:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Adobe Acrobat und Adobe Acrobat Reader ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen zu erweitern, vertrauliche Informationen aus dem Speicher offenzulegen, Sicherheitsmaßnahmen zu umgehen oder einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] Adobe Acrobat, Acrobat Reader und Acrobat 2024: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=6952b475-6629-4636-bef1-2d414262b76c" />
-    <id>urn:allcert:63b45ae48f76b028</id>
-    <updated>2026-12-09T11:11:26+00:00</updated>
-    <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. In Adobe Acrobat, Acrobat Reader und Acrobat 2024 bestehen mehrere Schwachstellen. Ein Angreifer kann diese Schwachstellen ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, vertrauliche Informationen offenzulegen, Sicherheitsmaßnahmen zu umgehen oder die Anwendung zum Absturz zu bringen. Einige dieser Schwachstellen erfordern bestimmte Berechtigungen, lokalen Zugriff oder Be…</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Hitachi Virtual Storage Platform: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5133" />
-    <id>urn:allcert:11f65b10e14a024f</id>
-    <updated>2026-12-09T11:11:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen in Hitachi Virtual Storage Platform ausnutzen, um seine Privilegien zu erhöhen oder Sicherheitsvorkehrungen zu umgehen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] GitLab: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5132" />
-    <id>urn:allcert:dcc33e2c162b3d42</id>
-    <updated>2026-12-09T11:06:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in GitLab ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen zu erlangen, Daten zu manipulieren, einen Denial-of-Service-Zustand herbeizuführen oder beliebigen Programmcode auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] OpenSearch: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5131" />
-    <id>urn:allcert:e82d7a0e971976c0</id>
-    <updated>2026-12-09T11:06:25+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in OpenSearch ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
 </feed>
