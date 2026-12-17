@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:13:21+00:00",
+ "updated": "2026-12-17T00:03:26+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,68 @@
   }
  },
  "items": [
+  {
+   "id": "4451ebd65260b44c",
+   "source": "cccs-alerts",
+   "title": "Nokia security advisory (AV26-1274)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
+   "summary": "",
+   "published": "2026-12-16T20:04:09+00:00",
+   "first_seen": "2026-12-17T00:03:26+00:00",
+   "cves": []
+  },
+  {
+   "id": "84977fb1cf0ec359",
+   "source": "cccs-alerts",
+   "title": "Cisco security advisory (AV26-1273) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+   "summary": "",
+   "published": "2026-12-16T19:44:26+00:00",
+   "first_seen": "2026-12-17T00:03:26+00:00",
+   "cves": []
+  },
+  {
+   "id": "51b5909f84570905",
+   "source": "cccs-alerts",
+   "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
+   "summary": "",
+   "published": "2026-12-16T19:30:09+00:00",
+   "first_seen": "2026-11-12T17:35:42+00:00",
+   "cves": []
+  },
+  {
+   "id": "dd98b0420fbffe7f",
+   "source": "cccs-alerts",
+   "title": "F5 security advisory (AV26-461) - Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+   "summary": "",
+   "published": "2026-12-16T19:09:15+00:00",
+   "first_seen": "2026-12-17T00:03:26+00:00",
+   "cves": []
+  },
+  {
+   "id": "3f55d5ef0f3a7c08",
+   "source": "cccs-alerts",
+   "title": "Fortinet security advisory (AV26-1256) – Update 2",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+   "summary": "",
+   "published": "2026-12-16T18:28:33+00:00",
+   "first_seen": "2026-12-11T05:52:11+00:00",
+   "cves": []
+  },
+  {
+   "id": "5dcd3f9cec8f968d",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+   "summary": "Cisco heeft een kwetsbaarheid verholpen in de Secure Firewall ASA en FTD VPN webservercomponenten. CVE-2026-131524 is een kritieke kwetsbaarheid in de VPN-webserver van Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheid treft systemen die een kwetsbare softwareversie draaien en waarop SSL VPN of IKEv2 Remote Access VPN met client serv…",
+   "published": "2026-12-16T17:35:08+00:00",
+   "first_seen": "2026-12-17T00:03:26+00:00",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
   {
    "id": "5db1ade2d5b4b0a3",
    "source": "ncsc-nl",
@@ -576,6 +638,21 @@
    "published": "2026-12-16T12:00:46+00:00",
    "first_seen": "2026-12-16T17:13:21+00:00",
    "cves": []
+  },
+  {
+   "id": "92ba339ccb60495b",
+   "source": "cisa",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Inp…",
+   "published": "2026-12-16T12:00:00+00:00",
+   "first_seen": "2026-12-17T00:03:26+00:00",
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793",
+    "CVE-2023-45648"
+   ]
   },
   {
    "id": "98ac84e2de9524c3",
@@ -8689,16 +8766,6 @@
    "link": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
    "summary": "",
    "published": "2026-12-10T19:35:10+00:00",
-   "first_seen": "2026-12-11T05:52:11+00:00",
-   "cves": []
-  },
-  {
-   "id": "3f55d5ef0f3a7c08",
-   "source": "cccs-alerts",
-   "title": "Fortinet security advisory (AV26-1256) – Update 1",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-   "summary": "",
-   "published": "2026-12-10T18:27:30+00:00",
    "first_seen": "2026-12-11T05:52:11+00:00",
    "cves": []
   },
@@ -31795,16 +31862,6 @@
    "summary": "Rilevate alcune vulnerabilità, di cui 6 con gravità “alta”, in diversi prodotti Siemens. Tali vulnerabilità potrebbero consentire a un attaccante, in alcuni casi non autenticato, di eseguire codice arbitrario o di eludere i meccanismi di autenticazione sui sistemi interessati.",
    "published": "2026-11-10T15:32:39+00:00",
    "first_seen": "2026-11-10T17:02:23+00:00",
-   "cves": []
-  },
-  {
-   "id": "51b5909f84570905",
-   "source": "cccs-alerts",
-   "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
-   "summary": "",
-   "published": "2026-11-10T15:31:51+00:00",
-   "first_seen": "2026-11-12T17:35:42+00:00",
    "cves": []
   },
   {
