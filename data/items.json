@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:44:39+00:00",
+ "updated": "2026-12-18T00:33:25+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,36 @@
   }
  },
  "items": [
+  {
+   "id": "c47369dec9938dab",
+   "source": "cccs-alerts",
+   "title": "Tenable security advisory (AV26-1283)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+   "summary": "",
+   "published": "2026-12-17T20:24:07+00:00",
+   "first_seen": "2026-12-18T00:33:25+00:00",
+   "cves": []
+  },
+  {
+   "id": "505a3f84a369e1d4",
+   "source": "cccs-alerts",
+   "title": "Zimbra security advisory (AV26-1282)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+   "summary": "",
+   "published": "2026-12-17T20:14:29+00:00",
+   "first_seen": "2026-12-18T00:33:25+00:00",
+   "cves": []
+  },
+  {
+   "id": "7c4bbd5b8d02a260",
+   "source": "cccs-alerts",
+   "title": "Acronis security advisory (AV26-1281)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+   "summary": "",
+   "published": "2026-12-17T20:09:01+00:00",
+   "first_seen": "2026-12-18T00:33:25+00:00",
+   "cves": []
+  },
   {
    "id": "e60cd93d01282d26",
    "source": "cccs-alerts",
@@ -2811,12 +2841,12 @@
    "source": "cisa",
    "title": "Oxford Instruments Imaris Viewer",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds…",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-boun…",
    "published": "2026-12-17T12:00:00+00:00",
    "first_seen": "2026-12-17T19:44:39+00:00",
    "cves": [
-    "CVE-2026-1234",
-    "CVE-2026-12345"
+    "CVE-2026-155310",
+    "CVE-2026-155311"
    ]
   },
   {
@@ -2829,6 +2859,20 @@
    "first_seen": "2026-12-17T19:44:39+00:00",
    "cves": [
     "CVE-2026-123793"
+   ]
+  },
+  {
+   "id": "28bebd8282968ea9",
+   "source": "cisa",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabil…",
+   "published": "2026-12-17T12:00:00+00:00",
+   "first_seen": "2026-12-18T00:33:25+00:00",
+   "cves": [
+    "CVE-2026-133146",
+    "CVE-2026-151754",
+    "CVE-2026-154269"
    ]
   },
   {
