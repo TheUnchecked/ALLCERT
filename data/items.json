@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:42:44+00:00",
+ "updated": "2026-12-18T21:58:27+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -95,6 +95,56 @@
  },
  "items": [
   {
+   "id": "f11187f2681ac872",
+   "source": "cccs-alerts",
+   "title": "Mitel security advisory (AV26-1227) – Update 2",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+   "summary": "",
+   "published": "2026-12-18T20:34:47+00:00",
+   "first_seen": "2026-12-04T09:40:07+00:00",
+   "cves": []
+  },
+  {
+   "id": "7c4bbd5b8d02a260",
+   "source": "cccs-alerts",
+   "title": "Acronis security advisory (AV26-1281) - Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+   "summary": "",
+   "published": "2026-12-18T20:29:38+00:00",
+   "first_seen": "2026-12-18T00:33:25+00:00",
+   "cves": []
+  },
+  {
+   "id": "fd7b771e670b5eae",
+   "source": "cccs-alerts",
+   "title": "SonicWall security advisory (AV26-1289)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+   "summary": "",
+   "published": "2026-12-18T19:01:14+00:00",
+   "first_seen": "2026-12-18T21:58:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "6c1964ef9c4c77bd",
+   "source": "cccs-alerts",
+   "title": "Spring security advisory (AV26-1288)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+   "summary": "",
+   "published": "2026-12-18T18:53:07+00:00",
+   "first_seen": "2026-12-18T21:58:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "d55c20383c7cc359",
+   "source": "cccs-alerts",
+   "title": "Google security advisory (AV26-1287)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+   "summary": "",
+   "published": "2026-12-18T18:43:28+00:00",
+   "first_seen": "2026-12-18T21:58:27+00:00",
+   "cves": []
+  },
+  {
    "id": "5387b8a709527490",
    "source": "csirt-it",
    "title": "Aggiornamenti di sicurezza per LibreOffice",
@@ -122,16 +172,6 @@
    "summary": "",
    "published": "2026-12-18T13:56:34+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "f11187f2681ac872",
-   "source": "cccs-alerts",
-   "title": "Mitel security advisory (AV26-1227) – Update 1",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-   "summary": "",
-   "published": "2026-12-18T13:51:19+00:00",
-   "first_seen": "2026-12-04T09:40:07+00:00",
    "cves": []
   },
   {
@@ -455,6 +495,21 @@
    "published": "2026-12-18T12:00:46+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
    "cves": []
+  },
+  {
+   "id": "f5a7a4f22a06a177",
+   "source": "cisa",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use…",
+   "published": "2026-12-18T12:00:00+00:00",
+   "first_seen": "2026-12-18T21:58:27+00:00",
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879"
+   ]
   },
   {
    "id": "73987d54bcce210b",
@@ -3386,16 +3441,6 @@
    "link": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
    "summary": "",
    "published": "2026-12-17T20:14:29+00:00",
-   "first_seen": "2026-12-18T00:33:25+00:00",
-   "cves": []
-  },
-  {
-   "id": "7c4bbd5b8d02a260",
-   "source": "cccs-alerts",
-   "title": "Acronis security advisory (AV26-1281)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
-   "summary": "",
-   "published": "2026-12-17T20:09:01+00:00",
    "first_seen": "2026-12-18T00:33:25+00:00",
    "cves": []
   },

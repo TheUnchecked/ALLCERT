@@ -3,12 +3,52 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-18T17:42:44+00:00</updated>
+  <updated>2026-12-18T21:58:27+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[CA] Mitel security advisory (AV26-1227) – Update 2</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227" />
+    <id>urn:allcert:f11187f2681ac872</id>
+    <updated>2026-12-18T20:34:47+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Acronis security advisory (AV26-1281) - Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281" />
+    <id>urn:allcert:7c4bbd5b8d02a260</id>
+    <updated>2026-12-18T20:29:38+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] SonicWall security advisory (AV26-1289)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289" />
+    <id>urn:allcert:fd7b771e670b5eae</id>
+    <updated>2026-12-18T19:01:14+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Spring security advisory (AV26-1288)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288" />
+    <id>urn:allcert:6c1964ef9c4c77bd</id>
+    <updated>2026-12-18T18:53:07+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Google security advisory (AV26-1287)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287" />
+    <id>urn:allcert:d55c20383c7cc359</id>
+    <updated>2026-12-18T18:43:28+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
   <entry>
     <title>[IT] Aggiornamenti di sicurezza per LibreOffice</title>
     <link href="https://www.acn.gov.it/portale/w/aggiornamenti-di-sicurezza-per-libreoffice-4" />
@@ -30,14 +70,6 @@
     <link href="https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286" />
     <id>urn:allcert:e29aced4c1a65fed</id>
     <updated>2026-12-18T13:56:34+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
-    <title>[CA] Mitel security advisory (AV26-1227) – Update 1</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227" />
-    <id>urn:allcert:f11187f2681ac872</id>
-    <updated>2026-12-18T13:51:19+00:00</updated>
     <category term="Cyber Centre Canada - Avvisi" />
     <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
   </entry>
@@ -296,6 +328,14 @@
     <updated>2026-12-18T12:00:46+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter Angreifer kann mehrere Schwachstellen in LiteLLM ausnutzen, um beliebigen Programmcode mit den Rechten des Proxy-Prozesses auszuführen, Informationen auszulesen, Administratorrechte zu erlangen, Daten zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog" />
+    <id>urn:allcert:f5a7a4f22a06a177</id>
+    <updated>2026-12-18T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use…</summary>
   </entry>
   <entry>
     <title>[DE] [NEU] [mittel] OpenBao: Mehrere Schwachstellen</title>
@@ -768,45 +808,5 @@
     <updated>2026-12-18T09:10:03+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Mozilla Firefox, Mozilla Firefox ESR und Mozilla Thunderbird: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094" />
-    <id>urn:allcert:9d7e72e69af4aad7</id>
-    <updated>2026-12-18T09:10:03+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Mozilla Firefox, Mozilla Firefox ESR und Mozilla Thunderbird ausnutzen, um Sicherheitsvorkehrungen zu umgehen, seine Berechtigungen zu erweitern, einen Denial-of-Service-Zustand herbeizuführen, Informationen zu erlangen, Dateien zu manipulieren oder andere, nicht näher beschriebene Angriffe durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (glib2, zstd): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5020" />
-    <id>urn:allcert:b7079bbd8b1250d5</id>
-    <updated>2026-12-18T09:10:03+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen und beliebige Dateien zu erstellen oder zu überschreiben.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (insights-core, dnsmasq, HTTP::Date for Perl, perl-Text-CSV_XS): Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5004" />
-    <id>urn:allcert:924c8084ea0d6af6</id>
-    <updated>2026-12-18T09:10:02+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Informationen offenzulegen oder um einen Denial-of-Service-Zustand zu verursachen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Red Hat Enterprise Linux (libfontenc): Schwachstelle ermöglicht Privilegieneskalation</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4918" />
-    <id>urn:allcert:b0d64509213b9656</id>
-    <updated>2026-12-18T09:10:02+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in Red Hat Enterprise Linux (libfontenc) ausnutzen, um seine Privilegien zu erhöhen, beliebigen Programmcode auszuführen oder einen Denial-of-Service-Zustand herbeizuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956" />
-    <id>urn:allcert:d09785f4ace8596b</id>
-    <updated>2026-12-18T09:10:01+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.</summary>
   </entry>
 </feed>
