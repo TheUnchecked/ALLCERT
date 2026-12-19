@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:03:12+00:00",
+ "updated": "2026-12-19T17:02:53+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,19 @@
   }
  },
  "items": [
+  {
+   "id": "4c234c3f6cd5b3a9",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+   "summary": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinterac…",
+   "published": "2026-12-19T14:56:24+00:00",
+   "first_seen": "2026-12-19T17:02:53+00:00",
+   "cves": [
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+   ]
+  },
   {
    "id": "f11187f2681ac872",
    "source": "cccs-alerts",

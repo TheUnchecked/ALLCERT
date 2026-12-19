@@ -3,12 +3,20 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-19T12:03:12+00:00</updated>
+  <updated>2026-12-19T17:02:53+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[NL] NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab</title>
+    <link href="https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594" />
+    <id>urn:allcert:4c234c3f6cd5b3a9</id>
+    <updated>2026-12-19T14:56:24+00:00</updated>
+    <category term="NCSC-NL - Avvisi" />
+    <summary>Fonte: NCSC-NL - Avvisi. Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinterac…</summary>
+  </entry>
   <entry>
     <title>[CA] Mitel security advisory (AV26-1227) – Update 2</title>
     <link href="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227" />
@@ -800,13 +808,5 @@
     <updated>2026-12-18T09:10:04+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in verschiedenen Microsoft Entwicklerwerkzeugen ausnutzen, Sicherheitsfunktionen zu umgehen, Berechtigungen zu eskalieren, vertrauliche Informationen offenzulegen, Denial-of-Service-Zustände herbeizuführen oder Code auszuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040" />
-    <id>urn:allcert:80a61db3615af4ac</id>
-    <updated>2026-12-18T09:10:03+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.</summary>
   </entry>
 </feed>
