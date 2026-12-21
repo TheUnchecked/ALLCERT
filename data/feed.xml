@@ -3,12 +3,36 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-21T15:16:55+00:00</updated>
+  <updated>2026-12-21T22:39:22+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[EU] 2026-029: Critical Vulnerability in Keycloak</title>
+    <link href="https://cert.europa.eu/publications/security-advisories/2026-029/" />
+    <id>urn:allcert:6e6fa8423e3fdbd1</id>
+    <updated>2026-12-21T16:48:57+00:00</updated>
+    <category term="CERT-EU - Avvisi di sicurezza" />
+    <summary>Fonte: CERT-EU - Avvisi di sicurezza. On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.</summary>
+  </entry>
+  <entry>
+    <title>[CA] ConnectWise security advisory (AV26-1292)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292" />
+    <id>urn:allcert:0fd5fc47771d2bbd</id>
+    <updated>2026-12-21T16:07:23+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[IT] Rilevata vulnerabilità in prodotti CAREL</title>
+    <link href="https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-prodotti-carel" />
+    <id>urn:allcert:8524565f6032b15d</id>
+    <updated>2026-12-21T15:56:04+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Nell’ambito del processo di divulgazione coordinata delle vulnerabilità (Coordinated Vulnerability Disclosure – CVD), si rende nota la vulnerabilità coordinata da questo CSIRT in collaborazione con il vendor interessato, relativa ai prodotti boss, boss one, boss micro e boss mini, dispositivi hardware/software prodotti da CAREL per la supervisione, il monitoraggio e la connettività di impianti HV…</summary>
+  </entry>
   <entry>
     <title>[CA] Canadian Common Criteria Program Instructions</title>
     <link href="https://cyber.gc.ca/en/guidance/canadian-common-criteria-program-instructions" />
@@ -784,29 +808,5 @@
     <updated>2026-12-21T12:40:48+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in JetBrains PyCharm ausnutzen, um beliebigen Programmcode auszuführen oder Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Irfan Skiljan IrfanView: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5429" />
-    <id>urn:allcert:2acd31c1bf0965e8</id>
-    <updated>2026-12-21T12:40:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Irfan Skiljan IrfanView ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [UNGEPATCHT] [mittel] libxml2: Schwachstelle ermöglicht Denial of Service</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5428" />
-    <id>urn:allcert:3f389b4d46975bdf</id>
-    <updated>2026-12-21T12:40:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle in libxml2 ausnutzen, um einen Denial of Service Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] ILIAS: Schwachstellen ermöglichen Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5427" />
-    <id>urn:allcert:4d8f18f9d1404aab</id>
-    <updated>2026-12-21T12:40:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in ILIAS ausnutzen, um Sicherheitsmechanismen zu umgehen und dadurch vertrauliche Informationen offenzulegen</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:16:55+00:00",
+ "updated": "2026-12-21T22:39:22+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,36 @@
   }
  },
  "items": [
+  {
+   "id": "6e6fa8423e3fdbd1",
+   "source": "cert-eu",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
+   "published": "2026-12-21T16:48:57+00:00",
+   "first_seen": "2026-12-17T13:01:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "0fd5fc47771d2bbd",
+   "source": "cccs-alerts",
+   "title": "ConnectWise security advisory (AV26-1292)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+   "summary": "",
+   "published": "2026-12-21T16:07:23+00:00",
+   "first_seen": "2026-12-21T22:39:22+00:00",
+   "cves": []
+  },
+  {
+   "id": "8524565f6032b15d",
+   "source": "csirt-it",
+   "title": "Rilevata vulnerabilità in prodotti CAREL",
+   "link": "https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-prodotti-carel",
+   "summary": "Nell’ambito del processo di divulgazione coordinata delle vulnerabilità (Coordinated Vulnerability Disclosure – CVD), si rende nota la vulnerabilità coordinata da questo CSIRT in collaborazione con il vendor interessato, relativa ai prodotti boss, boss one, boss micro e boss mini, dispositivi hardware/software prodotti da CAREL per la supervisione, il monitoraggio e la connettività di impianti HV…",
+   "published": "2026-12-21T15:56:04+00:00",
+   "first_seen": "2026-12-21T22:39:22+00:00",
+   "cves": []
+  },
   {
    "id": "bc2dd565a3f442cb",
    "source": "cccs-news",
@@ -2757,6 +2787,16 @@
    "summary": "Rilasciati aggiornamenti di sicurezza per risolvere 15 vulnerabilità, di cui 6 con gravità “critica” e 6 con gravità \"alta\", presenti in MiCollab e MiVoice Business Solution Virtual Instance (MiVB SVI). Tra queste, si evidenziano 8 vulnerabilità per le quali Mitel conferma lo sfruttamento attivo in rete.",
    "published": "2026-12-21T09:13:37+00:00",
    "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "a030a84000e57ea3",
+   "source": "cert-fr",
+   "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+   "published": "2026-12-21T00:00:00+00:00",
+   "first_seen": "2026-12-21T22:39:22+00:00",
    "cves": []
   },
   {
@@ -6854,16 +6894,6 @@
     "CVE-2026-151754",
     "CVE-2026-154269"
    ]
-  },
-  {
-   "id": "6e6fa8423e3fdbd1",
-   "source": "cert-eu",
-   "title": "2026-029: Critical Vulnerability in Keycloak",
-   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-   "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
-   "published": "2026-12-17T11:31:50+00:00",
-   "first_seen": "2026-12-17T13:01:23+00:00",
-   "cves": []
   },
   {
    "id": "ab8e214fea35bfa9",
@@ -21607,7 +21637,7 @@
    "source": "cert-fr",
    "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+   "summary": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
    "published": "2026-12-02T00:00:00+00:00",
    "first_seen": "2026-12-03T17:18:02+00:00",
    "cves": []
@@ -39493,6 +39523,16 @@
    "summary": "",
    "published": "2026-10-29T20:14:55+00:00",
    "first_seen": "2026-11-04T07:13:15+00:00",
+   "cves": []
+  },
+  {
+   "id": "96178f0fd7cff634",
+   "source": "cccs-news",
+   "title": "Canadian Common Criteria Program Quality Manual",
+   "link": "https://cyber.gc.ca/en/guidance/quality-manual",
+   "summary": "",
+   "published": "2026-10-29T17:34:19+00:00",
+   "first_seen": "2026-12-21T22:39:22+00:00",
    "cves": []
   },
   {
