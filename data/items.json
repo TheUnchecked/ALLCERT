@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:44:34+00:00",
+ "updated": "2026-12-22T23:04:41+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -95,6 +95,36 @@
  },
  "items": [
   {
+   "id": "5ae7269ff4a85a70",
+   "source": "cccs-alerts",
+   "title": "Webmin security advisory (AV26-1296)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+   "summary": "",
+   "published": "2026-12-22T19:38:44+00:00",
+   "first_seen": "2026-12-22T23:04:41+00:00",
+   "cves": []
+  },
+  {
+   "id": "3c28cf3899cfc8f9",
+   "source": "cccs-alerts",
+   "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+   "summary": "",
+   "published": "2026-12-22T19:30:48+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "afe5905ef7d41674",
+   "source": "cccs-alerts",
+   "title": "Apple security advisory (AV26-1294) - Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+   "summary": "",
+   "published": "2026-12-22T18:40:46+00:00",
+   "first_seen": "2026-12-22T16:44:34+00:00",
+   "cves": []
+  },
+  {
    "id": "6267be1156a7ea8f",
    "source": "cccs-alerts",
    "title": "Samba security advisory (AV26-1295)",
@@ -121,16 +151,6 @@
    "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-teamviewer",
    "summary": "Aggiornamenti di sicurezza sanano 2 vulnerabilità con gravità \"alta\" che interessano diversi client dei prodotti TeamViewer Remote, Tensor e ONE. Tali vulnerabilità, qualora sfruttatate, potrebbero consentire a un attaccante locale di elevare i propri privilegi sui sistemi interessati.",
    "published": "2026-12-22T14:28:14+00:00",
-   "first_seen": "2026-12-22T16:44:34+00:00",
-   "cves": []
-  },
-  {
-   "id": "afe5905ef7d41674",
-   "source": "cccs-alerts",
-   "title": "Apple security advisory (AV26-1294)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-   "summary": "",
-   "published": "2026-12-22T14:23:57+00:00",
    "first_seen": "2026-12-22T16:44:34+00:00",
    "cves": []
   },
@@ -493,6 +513,19 @@
    "published": "2026-12-22T12:00:46+00:00",
    "first_seen": "2026-12-22T16:44:34+00:00",
    "cves": []
+  },
+  {
+   "id": "685701ef231aa63b",
+   "source": "cisa",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federa…",
+   "published": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22T23:04:41+00:00",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ]
   },
   {
    "id": "26dc5407223a34a8",
@@ -4631,16 +4664,6 @@
    "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-servicenow-ai-platform",
    "summary": "Aggiornamenti di sicurezza risolvono tre vulnerabilità, di cui una con gravità \"critica\" e una con gravità \"alta\", in ServiceNow AI Platform, piattaforma di intelligenza artificiale e automazione di ServiceNow.",
    "published": "2026-12-18T13:29:09+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "3c28cf3899cfc8f9",
-   "source": "cccs-alerts",
-   "title": "ServiceNow security advisory (AV26-1285)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-   "summary": "",
-   "published": "2026-12-18T13:21:53+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
    "cves": []
   },

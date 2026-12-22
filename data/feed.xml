@@ -3,12 +3,36 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-22T16:44:34+00:00</updated>
+  <updated>2026-12-22T23:04:41+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[CA] Webmin security advisory (AV26-1296)</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296" />
+    <id>urn:allcert:5ae7269ff4a85a70</id>
+    <updated>2026-12-22T19:38:44+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] ServiceNow security advisory (AV26-1285) – Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285" />
+    <id>urn:allcert:3c28cf3899cfc8f9</id>
+    <updated>2026-12-22T19:30:48+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
+  <entry>
+    <title>[CA] Apple security advisory (AV26-1294) - Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294" />
+    <id>urn:allcert:afe5905ef7d41674</id>
+    <updated>2026-12-22T18:40:46+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
   <entry>
     <title>[CA] Samba security advisory (AV26-1295)</title>
     <link href="https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295" />
@@ -32,14 +56,6 @@
     <updated>2026-12-22T14:28:14+00:00</updated>
     <category term="CSIRT Italia (ACN)" />
     <summary>Fonte: CSIRT Italia (ACN). Aggiornamenti di sicurezza sanano 2 vulnerabilità con gravità "alta" che interessano diversi client dei prodotti TeamViewer Remote, Tensor e ONE. Tali vulnerabilità, qualora sfruttatate, potrebbero consentire a un attaccante locale di elevare i propri privilegi sui sistemi interessati.</summary>
-  </entry>
-  <entry>
-    <title>[CA] Apple security advisory (AV26-1294)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294" />
-    <id>urn:allcert:afe5905ef7d41674</id>
-    <updated>2026-12-22T14:23:57+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
   </entry>
   <entry>
     <title>[CA] Trellix security advisory (AV26-1293)</title>
@@ -184,6 +200,14 @@
     <updated>2026-12-22T12:00:46+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Hallo Welt! BlueSpice ausnutzen, um Sicherheitsvorkehrungen zu umgehen und um Dateien zu manipulieren.</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog" />
+    <id>urn:allcert:685701ef231aa63b</id>
+    <updated>2026-12-22T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federa…</summary>
   </entry>
   <entry>
     <title>[DE] [UPDATE] [hoch] WebKitGTK: Mehrere Schwachstellen</title>
@@ -784,29 +808,5 @@
     <updated>2026-12-22T10:40:49+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in nginx-ui ausnutzen, um Sicherheitsvorkehrungen zu umgehen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] Ubiquiti UniFi Mobile Routers: Mehrere Schwachstellen ermöglichen Privilegieneskalation</title>
-    <link href="https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=f6ce2ec6-7950-4706-acee-26997dd48eed" />
-    <id>urn:allcert:19c0a9e0f6144104</id>
-    <updated>2026-12-22T10:40:49+00:00</updated>
-    <category term="CERT-Bund - Avvisi per i cittadini" />
-    <summary>Fonte: CERT-Bund - Avvisi per i cittadini. Ein Angreifer kann mehrere Schwachstellen in Ubiquiti UniFi Mobile Routers ausnutzen, um Administratorrechte zu erlangen. Zur Ausnutzung benötigt der Angreifer Netzwerkzugriff und Anmeldedaten oder physischen Zugriff auf ein betroffenes Gerät.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [UNGEPATCHT] [mittel] Flowise: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5478" />
-    <id>urn:allcert:05a0cbaa99126165</id>
-    <updated>2026-12-22T10:40:48+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Flowise ausnutzen, um Docker-Container unbefugt zu verwalten, vertrauliche Konfigurationen offenzulegen oder Feedback-Einträge zu manipulieren.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] OWASP ModSecurity: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5477" />
-    <id>urn:allcert:a8f039a00e2ec3f9</id>
-    <updated>2026-12-22T10:40:48+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in OWASP ModSecurity ausnutzen, um Sicherheitsvorkehrungen zu umgehen und um einen Denial of Service Angriff durchzuführen.</summary>
   </entry>
 </feed>
