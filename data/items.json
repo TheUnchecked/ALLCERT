@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:46:23+00:00",
+ "updated": "2026-12-23T20:41:09+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,46 @@
   }
  },
  "items": [
+  {
+   "id": "070f5e68697647da",
+   "source": "cccs-alerts",
+   "title": "MongoDB security advisory (AV26-1301)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+   "summary": "",
+   "published": "2026-12-23T19:33:12+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": []
+  },
+  {
+   "id": "3bbef1fe34af2531",
+   "source": "cccs-alerts",
+   "title": "Adobe security advisory (AV26-1300)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+   "summary": "",
+   "published": "2026-12-23T15:53:14+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": []
+  },
+  {
+   "id": "f71778a6b0c2383d",
+   "source": "cccs-alerts",
+   "title": "PHP Group security advisory (AV26-1299)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+   "summary": "",
+   "published": "2026-12-23T15:40:47+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": []
+  },
+  {
+   "id": "020e2dab63cbd364",
+   "source": "cccs-alerts",
+   "title": "HPE security advisory (AV26-1298)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+   "summary": "",
+   "published": "2026-12-23T15:30:27+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": []
+  },
   {
    "id": "9175a4ef38bb2258",
    "source": "cert-bund",
@@ -356,6 +396,21 @@
    "published": "2026-12-23T12:00:46+00:00",
    "first_seen": "2026-12-23T13:46:23+00:00",
    "cves": []
+  },
+  {
+   "id": "36d0757896a8bf14",
+   "source": "cisa",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442…",
+   "published": "2026-12-23T12:00:00+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ]
   },
   {
    "id": "aa79b629574bc141",
@@ -2187,6 +2242,26 @@
    "summary": "Adobe ha rilasciato aggiornamenti di sicurezza per risolvere 53 vulnerabilità, di cui 3 con gravità “critica” e 4 con gravità “alta” nei prodotti Experience Manager (AEM), Photoshop e AEM Forms. Tali vulnerabilità, qualora sfruttate, potrebbero consentire a un utente malintenzionato, in alcuni casi previa interazione dell'utente, di eseguire codice arbitrario, elevare i propri privilegi o leggere…",
    "published": "2026-12-23T07:11:13+00:00",
    "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "cd91b0edb2e28532",
+   "source": "cert-fr",
+   "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
+   "cves": []
+  },
+  {
+   "id": "0f3d115ee64b3782",
+   "source": "cert-fr",
+   "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T20:41:09+00:00",
    "cves": []
   },
   {
