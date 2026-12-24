@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:20:12+00:00",
+ "updated": "2026-12-24T18:43:49+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,506 @@
   }
  },
  "items": [
+  {
+   "id": "390f39c931fb088f",
+   "source": "cccs-alerts",
+   "title": "Grafana security advisory (AV26-1303)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+   "summary": "",
+   "published": "2026-12-24T15:39:41+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "5a8a547423e21516",
+   "source": "cccs-alerts",
+   "title": "Tanium security advisory (AV26-1302)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302",
+   "summary": "",
+   "published": "2026-12-24T15:29:26+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "e4165c1e1f23f1f8",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0600 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Langflow OSS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0600",
+   "summary": "IBM heeft meerdere kwetsbaarheden verholpen in IBM Langflow OSS versies 1.0.0 tot en met 1.13.1. De kwetsbaarheden in IBM Langflow OSS betreffen onder andere: - Command injection door onvoldoende neutralisatie van speciale tekens in commando's, waardoor aanvallers willekeurige OS-commando's kunnen uitvoeren. - Remote code execution (RCE) door onvoldoende controle over het genereren en uitvoeren v…",
+   "published": "2026-12-24T13:05:16+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "d91ce410f029677f",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0599 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0599",
+   "summary": "Apple heeft kwetsbaarheden verholpen in iOS en iPadOS, specifiek in de MobileBackup feature, certificaatvalidatie en Private Relay functionaliteit. De eerste kwetsbaarheid betreft een SQL-injectie in de MobileBackup feature, waarbij kwaadaardige SQLite databases tijdens back-up processen kunnen leiden tot het uitvoeren van willekeurige code. De tweede kwetsbaarheid betreft een probleem met certif…",
+   "published": "2026-12-24T12:43:11+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "48ad103536f0900e",
+   "source": "ncsc-nl",
+   "title": "NCSC-2026-0598 [1.00] [M/H] Kwetsbaarheden verholpen in Tanium producten",
+   "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0598",
+   "summary": "Tanium heeft meerdere kwetsbaarheden verholpen in verschillende componenten van haar product suite, waaronder Engage, Cloud Workloads, Enforce, Client Management, Tanium Server, Comply, Performance, Investigate, Reveal, Deploy, Provision, Automate en Threat Response. Van de 22 kwetsbaarheden hebben er vijf een CVSS-score van 8.0 tot 8.8. Geen van deze vijf kwetsbaarheden kan zonder authenticatie…",
+   "published": "2026-12-24T12:32:50+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "55ab916ff2f65e72",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] MongoDB Ops Manager, MCP Server und Compass: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5540",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in MongoDB ausnutzen, um seine Berechtigungen bis hin zu vollständigen Administratorrechten zu erweitern, beliebigen Code auszuführen, Daten zu manipulieren und offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+   "published": "2026-12-24T12:30:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "59aef4ce92dc3874",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Amazon Deep Java Library: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5539",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Amazon Deep Java Library ausnutzen, um beliebigen Programmcode auszuführen.",
+   "published": "2026-12-24T12:20:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "26d3b51997402ae4",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] vllm: Schwachstellen ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5538",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in vllm ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
+   "published": "2026-12-24T12:20:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "53e80d7da26efcd0",
+   "source": "cert-bund",
+   "title": "[NEU] [UNGEPATCHT] [mittel] Keycloak: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5537",
+   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Keycloak ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-24T12:15:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "ad7e5d7ebf81d58b",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Webmin: Mehrere Schwachstellen ermöglichen Erlangen von Administratorrechten",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5536",
+   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Webmin ausnutzen, um Administratorrechte zu erlangen.",
+   "published": "2026-12-24T12:15:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "1461ed0fd61edcc2",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-24T12:05:47+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "b6edc19b0c271ba4",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] HAProxy : Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen und um Informationen offenzulegen.",
+   "published": "2026-12-24T12:05:46+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "1223488b1ef2b30d",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] cpio: Schwachstelle ermöglicht Manipulation von Dateien",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5535",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in cpio ausnutzen, um Dateien zu manipulieren.",
+   "published": "2026-12-24T11:50:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "5ba5a794113ba51e",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Citrix Systems UniconOS: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5534",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Citrix Systems UniconOS ausnutzen, um erweiterte Berechtigungen zu erlangen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren und offenzulegen, einen Denial-of-Service-Zustand herbeizuführen oder andere, nicht spezifizierte Angriffe durchzuführen.",
+   "published": "2026-12-24T11:45:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "b685fdfe1ca1c239",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Uptime Kuma: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5533",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Uptime Kuma ausnutzen, um Daten zu manipulieren, beliebigen Code auszuführen und Phishing-Angriffe durchzuführen.",
+   "published": "2026-12-24T11:45:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "10e9b44feb992d37",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] Microsoft Windows und Windows Server: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Manipulation von Daten",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5532",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Microsoft Windows 11, Microsoft Windows Server 2022 und Microsoft Windows Server 2025 ausnutzen, um Sicherheitsvorkehrungen zu umgehen, und um Daten zu manipulieren.",
+   "published": "2026-12-24T11:40:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "1ec810a69b038852",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] DENX U-Boot: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5531",
+   "summary": "Ein Angreifer mit physischem Zugriff kann mehrere Schwachstellen in DENX U-Boot ausnutzen, um einen Denial of Service Angriff durchzuführen und Daten zu manipulieren.",
+   "published": "2026-12-24T11:20:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "df2da0b217cd15da",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] MISP: Schwachstelle ermöglicht Cross-Site Scripting",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5530",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in MISP ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.",
+   "published": "2026-12-24T10:55:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "9d42e0e1c992590d",
+   "source": "cert-bund",
+   "title": "[NEU] [UNGEPATCHT] [mittel] poppler: Mehrere Schwachstellen ermöglichen Cross-Site Scripting",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5529",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in poppler ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen.",
+   "published": "2026-12-24T10:55:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "eee2880ecc1e2fd5",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Red Hat OpenShift External Secrets Operator: Schwachstelle ermöglicht Erlangen von Administratorrechten",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5528",
+   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Red Hat OpenShift External Secrets Operator ausnutzen, um Administratorrechte zu erlangen.",
+   "published": "2026-12-24T10:55:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "9dbec239c18b9c27",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] LiteLLM: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5527",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in LiteLLM ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-24T10:55:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "5353d879cd5d87f6",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] n8n: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5526",
+   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in n8n ausnutzen, um Informationen offenzulegen.",
+   "published": "2026-12-24T10:50:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "03d9e21e975d3b16",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] rsyslog: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5525",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in rsyslog ausnutzen, um einen Denial of Service Angriff durchzuführen und Sicherheitsmaßnahmen zu umgehen, wodurch er Daten manipulieren kann.",
+   "published": "2026-12-24T10:50:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "a89915fd7c615dca",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in prodotti IBM",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-ibm-1",
+   "summary": "IBM ha rilasciato aggiornamenti di sicurezza per sanare numerose vulnerabilità, di cui 8 con gravità \"critica\" e 16 con gravità \"alta\", in Security Verify Access e Verify Identity Access, soluzioni per la gestione delle identità e il controllo degli accessi.",
+   "published": "2026-12-24T10:47:24+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "f093e36edb50d486",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] IBM DB2 und Developer Extension: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5524",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM DB2 ausnutzen, um einen Denial of Service Angriff durchzuführen und Cross-Site-Scripting-Angriffe durchzuführen.",
+   "published": "2026-12-24T10:45:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "319ff111f5a9f1de",
+   "source": "cert-bund",
+   "title": "[UPDATE] [niedrig] PHP: Schwachstelle ermöglicht Manipulation von Dateien",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3116",
+   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in PHP ausnutzen, um Dateien zu manipulieren.",
+   "published": "2026-12-24T10:45:46+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "1fb0af6ba26bc567",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] IBM Business Automation Workflow: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5523",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM Business Automation Workflow ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting- und Spoofing-Angriffe durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-24T10:45:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "5bc3d7dbc84384ce",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] PHP: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in PHP ausnutzen, um beliebigen Programmcode auszuführen, Informationen auszulesen, Daten zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
+   "published": "2026-12-24T10:41:13+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "9b456bbdce9f658b",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] IBM App Connect Enterprise Certified Container: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5522",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM App Connect Enterprise Certified Container ausnutzen, um beliebigen Code auszuführen, Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting-Angriffe und Phishing-Angriffe durchzuführen, vertrauliche Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-24T10:40:47+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "33b0497ce2890ed0",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Dell Data Protection Advisor: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5521",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Dell Data Protection Advisor ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen und um einen SQL-Injection Angriff durchzuführen.",
+   "published": "2026-12-24T10:40:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "b516ce28b1b3b433",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] IBM Security Verify Access: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5520",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM Security Verify Access ausnutzen, um Sicherheitsvorkehrungen zu umgehen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren, um einen Cross-Site Scripting Angriff durchzuführen und um beliebigen Programmcode auszuführen.",
+   "published": "2026-12-24T10:35:46+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "e8dd52e18a80dd81",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen und um Informationen offenzulegen.",
+   "published": "2026-12-24T10:31:32+00:00",
+   "first_seen": "2026-11-30T22:32:30+00:00",
+   "cves": []
+  },
+  {
+   "id": "24ff3070ae3ad974",
+   "source": "cert-bund",
+   "title": "[UPDATE] [niedrig] ffmpeg: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4818",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in ffmpeg ausnutzen, um Informationen offenzulegen.",
+   "published": "2026-12-24T10:31:32+00:00",
+   "first_seen": "2026-11-26T16:53:17+00:00",
+   "cves": []
+  },
+  {
+   "id": "c820d38973aa2763",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Red Hat Satellite (python3.12, openvox-agent: ruby): Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Satellite ausnutzen, um einen Denial of Service Angriff durchzuführen und um beliebigen Programmcode mit den Rechten des Dienstes auszuführen.",
+   "published": "2026-12-24T10:31:31+00:00",
+   "first_seen": "2026-11-26T16:53:17+00:00",
+   "cves": []
+  },
+  {
+   "id": "383f6470adcbd577",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4764",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, Speicherbeschädigungen zu verursachen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+   "published": "2026-12-24T10:31:31+00:00",
+   "first_seen": "2026-11-24T13:41:25+00:00",
+   "cves": []
+  },
+  {
+   "id": "cf4d06cae1902958",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4419",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial-of-Service-Zustand auszulösen, Daten zu manipulieren oder offenzulegen, Sicherheitsmaßnahmen zu umgehen, Speicherbeschädigungen zu verursachen und möglicherweise beliebigen Code auszuführen.",
+   "published": "2026-12-24T10:31:10+00:00",
+   "first_seen": "2026-11-10T17:02:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "093290aca533ef4a",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4282",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um Informationen offenzulegen.",
+   "published": "2026-12-24T10:31:10+00:00",
+   "first_seen": "2026-12-03T17:18:02+00:00",
+   "cves": []
+  },
+  {
+   "id": "19c2c27c3cbcb8a5",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3820",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-24T10:31:10+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "67c3402f44da96aa",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Codeausführung und DoS",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3084",
+   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in ffmpeg ausnutzen, um möglicherweise beliebigen Code auszuführen oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-24T10:31:09+00:00",
+   "first_seen": "2026-11-13T17:12:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "145fbf41cf261a72",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3360",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um Informationen offenzulegen oder um einen Denial of Service herbeizuführen.",
+   "published": "2026-12-24T10:31:09+00:00",
+   "first_seen": "2026-11-13T17:12:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "1d3880fe5651fb2e",
+   "source": "cert-bund",
+   "title": "[UPDATE] [niedrig] ffmpeg: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3331",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-24T10:31:09+00:00",
+   "first_seen": "2026-11-13T17:12:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "732d01580b7db3e9",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3064",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-24T10:30:49+00:00",
+   "first_seen": "2026-11-13T17:12:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "134056ab5db4adb4",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2939",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, um beliebigen Programmcode auszuführen, und um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-24T10:30:48+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "ed24f32d78bf8c7d",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2700",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, Daten zu manipulieren oder vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-24T10:30:48+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "684f56892d385221",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2526",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um eine Speicherbeschädigung herbeizuführen, beliebigen Code auszuführen, einen Denial-of-Service-Zustand auszulösen oder vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-24T10:30:48+00:00",
+   "first_seen": "2026-12-18T09:34:18+00:00",
+   "cves": []
+  },
+  {
+   "id": "f676dafd3a3b3344",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1143",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-24T10:30:47+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "f66537a6c620726c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3759",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren.",
+   "published": "2026-12-24T10:30:47+00:00",
+   "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "f46c37c0975260ae",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3572",
+   "summary": "Ein Angreifer kann eine Schwachstelle in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen und nicht spezifizierte Auswirkungen zu verursachen.",
+   "published": "2026-12-24T10:30:47+00:00",
+   "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "35cd018394cba8d2",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Codeausführung und DoS",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2510",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-24T10:30:47+00:00",
+   "first_seen": "2026-12-18T09:34:18+00:00",
+   "cves": []
+  },
+  {
+   "id": "aa79b629574bc141",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] QEMU: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5512",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in QEMU ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und um einen Denial of Service herbeizuführen.",
+   "published": "2026-12-24T10:30:46+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
   {
    "id": "4a29a317388894bf",
    "source": "cert-bund",
@@ -452,16 +952,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen oder nicht näher beschriebene Auswirkungen zu erzielen.",
    "published": "2026-12-24T09:51:43+00:00",
    "first_seen": "2026-12-24T10:20:12+00:00",
-   "cves": []
-  },
-  {
-   "id": "319ff111f5a9f1de",
-   "source": "cert-bund",
-   "title": "[UPDATE] [niedrig] PHP: Schwachstelle ermöglicht Manipulation von Dateien",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3116",
-   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in PHP ausnutzen, um Dateien zu manipulieren.",
-   "published": "2026-12-24T09:51:42+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
    "cves": []
   },
   {
@@ -850,16 +1340,6 @@
    "title": "[UPDATE] [hoch] Samba: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5387",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Samba ausnutzen, um seine Privilegien zu erhöhen, Informationen zu erlangen oder zu manipulieren oder potenziell einen Denial-of-Service zu verursachen.",
-   "published": "2026-12-24T09:37:26+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "5bc3d7dbc84384ce",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] PHP: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5384",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in PHP ausnutzen, um beliebigen Programmcode auszuführen, Informationen auszulesen, Daten zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
    "published": "2026-12-24T09:37:26+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
    "cves": []
@@ -2625,6 +3105,26 @@
    "cves": []
   },
   {
+   "id": "a939182279f2ea37",
+   "source": "cert-fr",
+   "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "published": "2026-12-24T00:00:00+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
+   "id": "f805b61b509d85a8",
+   "source": "cert-fr",
+   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+   "published": "2026-12-24T00:00:00+00:00",
+   "first_seen": "2026-12-24T18:43:49+00:00",
+   "cves": []
+  },
+  {
    "id": "070f5e68697647da",
    "source": "cccs-alerts",
    "title": "MongoDB security advisory (AV26-1301)",
@@ -2793,32 +3293,12 @@
    ]
   },
   {
-   "id": "aa79b629574bc141",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] QEMU: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5512",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in QEMU ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und um einen Denial of Service herbeizuführen.",
-   "published": "2026-12-23T11:45:47+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
    "id": "fbcce8feb0bbd341",
    "source": "cert-bund",
    "title": "[NEU] [UNGEPATCHT] [hoch] OpenJPEG: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5511",
    "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in OpenJPEG ausnutzen, um einen Denial of Service Zustand herbeizuführen und vertrauliche Informationen offenzulegen.",
    "published": "2026-12-23T11:45:47+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
-   "id": "b6edc19b0c271ba4",
-   "source": "cert-bund",
-   "title": "[NEU] [mittel] HAProxy : Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
-   "published": "2026-12-23T11:45:46+00:00",
    "first_seen": "2026-12-23T13:46:23+00:00",
    "cves": []
   },
@@ -3185,26 +3665,6 @@
    "cves": []
   },
   {
-   "id": "e8dd52e18a80dd81",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4865",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen und um Informationen offenzulegen.",
-   "published": "2026-12-23T08:35:19+00:00",
-   "first_seen": "2026-11-30T22:32:30+00:00",
-   "cves": []
-  },
-  {
-   "id": "c820d38973aa2763",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Red Hat Satellite (python3.12, openvox-agent: ruby): Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Satellite ausnutzen, um einen Denial of Service Angriff durchzuführen und um beliebigen Programmcode mit den Rechten des Dienstes auszuführen.",
-   "published": "2026-12-23T08:35:18+00:00",
-   "first_seen": "2026-11-26T16:53:17+00:00",
-   "cves": []
-  },
-  {
    "id": "e3d129543a4ed3a0",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] FreeRDP: Schwachstelle ermöglicht Denial of Service",
@@ -3222,16 +3682,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Mozilla Firefox, Mozilla Firefox ESR und Mozilla Thunderbird ausnutzen, um seine Privilegien zu erhöhen, um Informationen offenzulegen, um falsche Informationen darzustellen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode.",
    "published": "2026-12-23T08:35:17+00:00",
    "first_seen": "2026-11-25T19:14:52+00:00",
-   "cves": []
-  },
-  {
-   "id": "383f6470adcbd577",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4764",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, Speicherbeschädigungen zu verursachen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
-   "published": "2026-12-23T08:35:17+00:00",
-   "first_seen": "2026-11-24T13:41:25+00:00",
    "cves": []
   },
   {
@@ -3375,16 +3825,6 @@
    "cves": []
   },
   {
-   "id": "cf4d06cae1902958",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4419",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial-of-Service-Zustand auszulösen, Daten zu manipulieren oder offenzulegen, Sicherheitsmaßnahmen zu umgehen, Speicherbeschädigungen zu verursachen und möglicherweise beliebigen Code auszuführen.",
-   "published": "2026-12-23T08:34:47+00:00",
-   "first_seen": "2026-11-10T17:02:23+00:00",
-   "cves": []
-  },
-  {
    "id": "0bb84ff3422d2ef3",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] FRRouting Project FRRouting: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Denial of Service",
@@ -3412,16 +3852,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in FreeRDP ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
    "published": "2026-12-23T08:34:25+00:00",
    "first_seen": "2026-11-23T12:36:46+00:00",
-   "cves": []
-  },
-  {
-   "id": "093290aca533ef4a",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4282",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um Informationen offenzulegen.",
-   "published": "2026-12-23T08:34:24+00:00",
-   "first_seen": "2026-12-03T17:18:02+00:00",
    "cves": []
   },
   {
@@ -3492,16 +3922,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um beliebigen Programmcode mit den Rechten des Dienstes auszuführen, den Speicher zu beschädigen, Cross-Site-Scripting-Angriffe durchzuführen, einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren und vertrauliche Informationen offenzulegen.",
    "published": "2026-12-23T08:33:56+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "19c2c27c3cbcb8a5",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3820",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-12-23T08:33:55+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
    "cves": []
   },
   {
@@ -3615,16 +4035,6 @@
    "cves": []
   },
   {
-   "id": "732d01580b7db3e9",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3064",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-23T08:33:00+00:00",
-   "first_seen": "2026-11-13T17:12:27+00:00",
-   "cves": []
-  },
-  {
    "id": "72301022127f23d2",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] FreeRDP: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
@@ -3652,16 +4062,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um seine Privilegien zu erhöhen, beliebigen Code auszuführen, Daten zu manipulieren oder offenzulegen und einen Denial-of-Service-Zustand auszulösen.",
    "published": "2026-12-23T08:32:58+00:00",
    "first_seen": "2026-11-04T19:44:38+00:00",
-   "cves": []
-  },
-  {
-   "id": "134056ab5db4adb4",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2939",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, um beliebigen Programmcode auszuführen, und um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-23T08:32:57+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
   {
@@ -3845,16 +4245,6 @@
    "cves": []
   },
   {
-   "id": "f676dafd3a3b3344",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1143",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-23T08:31:22+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
    "id": "c14f46628c2f88f9",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] Apache Tomcat und Tomcat Native: Mehrere Schwachstellen",
@@ -3922,16 +4312,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in FreeRDP ausnutzen, um einen Denial of Service zu verursachen oder potentiell beliebigen Programmcode auszuführen.",
    "published": "2026-12-23T08:30:50+00:00",
    "first_seen": "2026-12-07T13:21:53+00:00",
-   "cves": []
-  },
-  {
-   "id": "f66537a6c620726c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3759",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren.",
-   "published": "2026-12-23T08:30:49+00:00",
-   "first_seen": "2026-12-21T15:16:55+00:00",
    "cves": []
   },
   {
@@ -6115,16 +6495,6 @@
    "cves": []
   },
   {
-   "id": "f46c37c0975260ae",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3572",
-   "summary": "Ein Angreifer kann eine Schwachstelle in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen und nicht spezifizierte Auswirkungen zu verursachen.",
-   "published": "2026-12-21T12:43:09+00:00",
-   "first_seen": "2026-12-21T15:16:55+00:00",
-   "cves": []
-  },
-  {
    "id": "00a1d930b0aaead0",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
@@ -7530,16 +7900,6 @@
    "cves": []
   },
   {
-   "id": "1461ed0fd61edcc2",
-   "source": "cert-bund",
-   "title": "[NEU] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-18T12:15:47+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
    "id": "8e4a3ba2dac3227e",
    "source": "cert-bund",
    "title": "[NEU] [hoch] Fleet: Mehrere Schwachstellen",
@@ -8635,16 +8995,6 @@
    "cves": []
   },
   {
-   "id": "67c3402f44da96aa",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Codeausführung und DoS",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3084",
-   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in ffmpeg ausnutzen, um möglicherweise beliebigen Code auszuführen oder einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-18T09:05:46+00:00",
-   "first_seen": "2026-11-13T17:12:27+00:00",
-   "cves": []
-  },
-  {
    "id": "553dd23256e1e053",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (iperf3): Schwachstelle ermöglicht Denial of Service",
@@ -8785,16 +9135,6 @@
    "cves": []
   },
   {
-   "id": "ed24f32d78bf8c7d",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2700",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen, Daten zu manipulieren oder vertrauliche Informationen offenzulegen.",
-   "published": "2026-12-18T09:04:49+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "de0e30912fc248f4",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] expat: Schwachstelle ermöglicht Denial of Service",
@@ -8865,31 +9205,11 @@
    "cves": []
   },
   {
-   "id": "684f56892d385221",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2526",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um eine Speicherbeschädigung herbeizuführen, beliebigen Code auszuführen, einen Denial-of-Service-Zustand auszulösen oder vertrauliche Informationen offenzulegen.",
-   "published": "2026-12-18T09:04:47+00:00",
-   "first_seen": "2026-12-18T09:34:18+00:00",
-   "cves": []
-  },
-  {
    "id": "816f9d500bffbbfd",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] vim: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2513",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in vim ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, und um nicht näher spezifizierte Auswirkungen zu verursachen.",
-   "published": "2026-12-18T09:04:46+00:00",
-   "first_seen": "2026-12-18T09:34:18+00:00",
-   "cves": []
-  },
-  {
-   "id": "35cd018394cba8d2",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen ermöglichen Codeausführung und DoS",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2510",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um beliebigen Programmcode auszuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
    "published": "2026-12-18T09:04:46+00:00",
    "first_seen": "2026-12-18T09:34:18+00:00",
    "cves": []
@@ -25427,26 +25747,6 @@
    "cves": []
   },
   {
-   "id": "145fbf41cf261a72",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ffmpeg: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3360",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um Informationen offenzulegen oder um einen Denial of Service herbeizuführen.",
-   "published": "2026-11-30T11:01:03+00:00",
-   "first_seen": "2026-11-13T17:12:27+00:00",
-   "cves": []
-  },
-  {
-   "id": "1d3880fe5651fb2e",
-   "source": "cert-bund",
-   "title": "[UPDATE] [niedrig] ffmpeg: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3331",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-11-30T11:01:03+00:00",
-   "first_seen": "2026-11-13T17:12:27+00:00",
-   "cves": []
-  },
-  {
    "id": "d9908489faecf7b8",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] ffmpeg: Schwachstelle ermöglicht Denial of Service",
@@ -26580,16 +26880,6 @@
    "title": "[NEU] [mittel] nmap: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4820",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in nmap ausnutzen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen und um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-11-26T12:02:01+00:00",
-   "first_seen": "2026-11-26T16:53:17+00:00",
-   "cves": []
-  },
-  {
-   "id": "24ff3070ae3ad974",
-   "source": "cert-bund",
-   "title": "[NEU] [UNGEPATCHT] [niedrig] ffmpeg: Schwachstelle ermöglicht Offenlegung von Informationen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4818",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in ffmpeg ausnutzen, um Informationen offenzulegen.",
    "published": "2026-11-26T12:02:01+00:00",
    "first_seen": "2026-11-26T16:53:17+00:00",
    "cves": []
