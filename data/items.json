@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:56:26+00:00",
+ "updated": "2026-12-26T17:40:11+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,18 @@
   }
  },
  "items": [
+  {
+   "id": "8e1e61da7308e46e",
+   "source": "csirt-it",
+   "title": "Rilevato sfruttamento attivo in rete della CVE-2026-126983 presente nel protocollo SMB",
+   "link": "https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb",
+   "summary": "Rilevato lo sfruttamento attivo in rete della CVE-2026-126983, che interessa il protocollo Server Message Bloock (SMB), utilizzato per la condivisione di file e risorse di rete e implementato, tra gli altri, nel software Samba e nei sistemi Microsoft Windows. Tale vulnerabilità potrebbe consentire a un attaccante remoto, in grado di intercettare il traffico di rete, di falsificare richieste e ris…",
+   "published": "2026-12-26T15:15:24+00:00",
+   "first_seen": "2026-12-26T17:40:11+00:00",
+   "cves": [
+    "CVE-2026-126983"
+   ]
+  },
   {
    "id": "390f39c931fb088f",
    "source": "cccs-alerts",

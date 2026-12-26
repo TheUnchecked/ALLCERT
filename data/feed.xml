@@ -3,12 +3,20 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-26T09:56:26+00:00</updated>
+  <updated>2026-12-26T17:40:11+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[IT] Rilevato sfruttamento attivo in rete della CVE-2026-126983 presente nel protocollo SMB</title>
+    <link href="https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb" />
+    <id>urn:allcert:8e1e61da7308e46e</id>
+    <updated>2026-12-26T15:15:24+00:00</updated>
+    <category term="CSIRT Italia (ACN)" />
+    <summary>Fonte: CSIRT Italia (ACN). Rilevato lo sfruttamento attivo in rete della CVE-2026-126983, che interessa il protocollo Server Message Bloock (SMB), utilizzato per la condivisione di file e risorse di rete e implementato, tra gli altri, nel software Samba e nei sistemi Microsoft Windows. Tale vulnerabilità potrebbe consentire a un attaccante remoto, in grado di intercettare il traffico di rete, di falsificare richieste e ris…</summary>
+  </entry>
   <entry>
     <title>[CA] Grafana security advisory (AV26-1303)</title>
     <link href="https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303" />
@@ -800,13 +808,5 @@
     <updated>2026-12-24T09:35:59+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] GNU libc: Schwachstelle ermöglicht Denial of Service und Codeausführung</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4269" />
-    <id>urn:allcert:78e9f866dd57b670</id>
-    <updated>2026-12-24T09:35:57+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann eine Schwachstelle in GNU libc ausnutzen, um einen Denial of Service Angriff durchzuführen und um beliebigen Programmcode auszuführen.</summary>
   </entry>
 </feed>
