@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:14:59+00:00",
+ "updated": "2026-12-29T23:36:37+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,16 @@
   }
  },
  "items": [
+  {
+   "id": "06d51c18d1789e0d",
+   "source": "cccs-alerts",
+   "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+   "summary": "",
+   "published": "2026-12-29T18:52:46+00:00",
+   "first_seen": "2026-12-29T23:36:37+00:00",
+   "cves": []
+  },
   {
    "id": "f7382dae6222f95c",
    "source": "cccs-alerts",
@@ -193,6 +203,20 @@
    "published": "2026-12-29T12:15:46+00:00",
    "first_seen": "2026-12-29T17:14:59+00:00",
    "cves": []
+  },
+  {
+   "id": "7821c4698059f48d",
+   "source": "cisa",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerabilit…",
+   "published": "2026-12-29T12:00:00+00:00",
+   "first_seen": "2026-12-29T23:36:37+00:00",
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-149358",
+    "CVE-2026-52728"
+   ]
   },
   {
    "id": "e04e32d0b05df2e9",
