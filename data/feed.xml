@@ -3,12 +3,20 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-30T16:59:35+00:00</updated>
+  <updated>2026-12-30T23:38:02+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[CA] VMware security advisory (AV26-1279) – Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279" />
+    <id>urn:allcert:0d3cb34d654cc5fc</id>
+    <updated>2026-12-30T16:57:36+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
   <entry>
     <title>[CA] Trellix security advisory (AV26-1293) - Update 1</title>
     <link href="https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293" />
@@ -104,6 +112,22 @@
     <updated>2026-12-30T12:10:46+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein lokaler Angreifer kann mehrere Schwachstellen in QEMU ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und um einen Denial of Service herbeizuführen.</summary>
+  </entry>
+  <entry>
+    <title>[GB] NCSC statement on algorithms requiring post-quantum cryptography migration</title>
+    <link href="https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration" />
+    <id>urn:allcert:87ee84b0f4d72474</id>
+    <updated>2026-12-30T12:00:00+00:00</updated>
+    <category term="NCSC UK - Notizie" />
+    <summary>Fonte: NCSC UK - Notizie. NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds Eight Known Exploited Vulnerabilities to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog" />
+    <id>urn:allcert:c6a0ec0ff65de53f</id>
+    <updated>2026-12-30T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Aut…</summary>
   </entry>
   <entry>
     <title>[DE] [NEU] [hoch] xwiki: Mehrere Schwachstellen</title>
@@ -784,29 +808,5 @@
     <updated>2026-12-29T11:35:47+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Fider ausnutzen, um einen Denial of Service Zustand herbeizuführen und falsche Informationen darzustellen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] Xen: Schwachstelle ermöglicht Privilegieneskalation</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5584" />
-    <id>urn:allcert:c17785fb48c7fd5c</id>
-    <updated>2026-12-29T11:35:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann eine Schwachstelle in Xen ausnutzen, um seine Privilegien zu erhöhen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [mittel] nginx-ui: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5582" />
-    <id>urn:allcert:5041c90212f29e3a</id>
-    <updated>2026-12-29T11:35:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in nginx-ui ausnutzen, um vertrauliche Informationen offenzulegen.</summary>
-  </entry>
-  <entry>
-    <title>[DE] [NEU] [hoch] IBM Tivoli Network Manager: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5581" />
-    <id>urn:allcert:8d56862133169617</id>
-    <updated>2026-12-29T11:15:47+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in IBM Tivoli Network Manager ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren, um einen Cross-Site Scripting Angriff durchzuführen und um Sicherheitsvorkehrungen zu umgehen.</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:59:35+00:00",
+ "updated": "2026-12-30T23:38:02+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,16 @@
   }
  },
  "items": [
+  {
+   "id": "0d3cb34d654cc5fc",
+   "source": "cccs-alerts",
+   "title": "VMware security advisory (AV26-1279) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+   "summary": "",
+   "published": "2026-12-30T16:57:36+00:00",
+   "first_seen": "2026-12-17T19:44:39+00:00",
+   "cves": []
+  },
   {
    "id": "6cdc23a4e1e7b8df",
    "source": "cccs-alerts",
@@ -213,6 +223,31 @@
    "published": "2026-12-30T12:10:46+00:00",
    "first_seen": "2026-12-23T13:46:23+00:00",
    "cves": []
+  },
+  {
+   "id": "87ee84b0f4d72474",
+   "source": "ncsc-uk-news",
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+   "published": "2026-12-30T12:00:00+00:00",
+   "first_seen": "2026-12-30T23:38:02+00:00",
+   "cves": []
+  },
+  {
+   "id": "c6a0ec0ff65de53f",
+   "source": "cisa",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Aut…",
+   "published": "2026-12-30T12:00:00+00:00",
+   "first_seen": "2026-12-30T23:38:02+00:00",
+   "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-13403",
+    "CVE-2026-94182"
+   ]
   },
   {
    "id": "9a6d192372e6e0c9",
@@ -11060,16 +11095,6 @@
    "link": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
    "summary": "",
    "published": "2026-12-17T19:27:51+00:00",
-   "first_seen": "2026-12-17T19:44:39+00:00",
-   "cves": []
-  },
-  {
-   "id": "0d3cb34d654cc5fc",
-   "source": "cccs-alerts",
-   "title": "VMware security advisory (AV26-1279)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
-   "summary": "",
-   "published": "2026-12-17T19:22:43+00:00",
    "first_seen": "2026-12-17T19:44:39+00:00",
    "cves": []
   },
