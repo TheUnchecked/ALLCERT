@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:11:08+00:00",
+ "updated": "2026-12-31T23:36:09+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -95,6 +95,16 @@
  },
  "items": [
   {
+   "id": "423706b39e05fda4",
+   "source": "cccs-alerts",
+   "title": "Halo security advisory (AV26-1308) - Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+   "summary": "",
+   "published": "2026-12-31T18:08:10+00:00",
+   "first_seen": "2026-12-30T16:59:35+00:00",
+   "cves": []
+  },
+  {
    "id": "7d1017287c39753c",
    "source": "cert-bund",
    "title": "[NEU] [mittel] QT: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen",
@@ -113,6 +123,18 @@
    "published": "2026-12-31T12:20:13+00:00",
    "first_seen": "2026-12-31T17:11:08+00:00",
    "cves": []
+  },
+  {
+   "id": "12c42860f0030813",
+   "source": "cisa",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Op…",
+   "published": "2026-12-31T12:00:00+00:00",
+   "first_seen": "2026-12-31T23:36:09+00:00",
+   "cves": [
+    "CVE-2026-160777"
+   ]
   },
   {
    "id": "3349433b8dac6a8b",
@@ -1113,16 +1135,6 @@
    "link": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0603",
    "summary": "Ubiquiti heeft kwetsbaarheden verholpen in UniFi OS. Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in verschillende UniFi-producten, waaronder Cloud Keys, Network Video Recorders, Dream Machines, Cloud Gateways, Enterprise Firewalls, Express 7 en UniFi OS Server. De kwetsbaarheden hebben onder andere betrekking op onjuiste verwerking van bestandspaden, ontbrekende a…",
    "published": "2026-12-30T15:51:42+00:00",
-   "first_seen": "2026-12-30T16:59:35+00:00",
-   "cves": []
-  },
-  {
-   "id": "423706b39e05fda4",
-   "source": "cccs-alerts",
-   "title": "Halo security advisory (AV26-1308)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
-   "summary": "",
-   "published": "2026-12-30T12:44:27+00:00",
    "first_seen": "2026-12-30T16:59:35+00:00",
    "cves": []
   },

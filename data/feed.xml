@@ -3,12 +3,20 @@
   <title>ALLCERT - Segnalazioni dei CERT</title>
   <subtitle>Segnalazioni e notizie dei CERT, dei CSIRT e delle agenzie di cybersicurezza</subtitle>
   <id>https://theunchecked.github.io/ALLCERT/</id>
-  <updated>2026-12-31T17:11:08+00:00</updated>
+  <updated>2026-12-31T23:36:09+00:00</updated>
   <link href="https://theunchecked.github.io/ALLCERT/" />
   <link href="https://theunchecked.github.io/ALLCERT/data/feed.xml" rel="self" />
   <author>
     <name>ALLCERT</name>
   </author>
+  <entry>
+    <title>[CA] Halo security advisory (AV26-1308) - Update 1</title>
+    <link href="https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308" />
+    <id>urn:allcert:423706b39e05fda4</id>
+    <updated>2026-12-31T18:08:10+00:00</updated>
+    <category term="Cyber Centre Canada - Avvisi" />
+    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
+  </entry>
   <entry>
     <title>[DE] [NEU] [mittel] QT: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen</title>
     <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5622" />
@@ -24,6 +32,14 @@
     <updated>2026-12-31T12:20:13+00:00</updated>
     <category term="CSIRT Italia (ACN)" />
     <summary>Fonte: CSIRT Italia (ACN). Rilasciati aggiornamenti di sicurezza per risolvere 10 vulnerabilità, di cui 3 con gravità “critica” e 4 con gravità “alta”, in prodotti Ubiquiti. Tali vulnerabilità, potrebbero consentire a un attaccante, in alcuni casi non autenticato, di eludere i meccanismi di autenticazione e di sicurezza, di ottenere privilegi elevati, di accedere a informazioni sensibili e di modificare i dati sul sistema…</summary>
+  </entry>
+  <entry>
+    <title>[US] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog" />
+    <id>urn:allcert:12c42860f0030813</id>
+    <updated>2026-12-31T12:00:00+00:00</updated>
+    <category term="CISA - Avvisi" />
+    <summary>Fonte: CISA - Avvisi. CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Op…</summary>
   </entry>
   <entry>
     <title>[DE] [NEU] [mittel] Siemens Ruggedcom ROS: Mehrere Schwachstellen</title>
@@ -578,14 +594,6 @@
     <summary>Fonte: NCSC-NL - Avvisi. Ubiquiti heeft kwetsbaarheden verholpen in UniFi OS. Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in verschillende UniFi-producten, waaronder Cloud Keys, Network Video Recorders, Dream Machines, Cloud Gateways, Enterprise Firewalls, Express 7 en UniFi OS Server. De kwetsbaarheden hebben onder andere betrekking op onjuiste verwerking van bestandspaden, ontbrekende a…</summary>
   </entry>
   <entry>
-    <title>[CA] Halo security advisory (AV26-1308)</title>
-    <link href="https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308" />
-    <id>urn:allcert:423706b39e05fda4</id>
-    <updated>2026-12-30T12:44:27+00:00</updated>
-    <category term="Cyber Centre Canada - Avvisi" />
-    <summary>Fonte: Cyber Centre Canada - Avvisi.</summary>
-  </entry>
-  <entry>
     <title>[DE] [NEU] [mittel] GNOME Evolution: Mehrere Schwachstellen</title>
     <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5608" />
     <id>urn:allcert:bfb91b8f4c6ad788</id>
@@ -800,13 +808,5 @@
     <updated>2026-12-30T08:33:51+00:00</updated>
     <category term="CERT-Bund - Avvisi di sicurezza" />
     <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Apache Tomcat ausnutzen, um Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder Informationen offenzulegen oder zu manipulieren</summary>
-  </entry>
-  <entry>
-    <title>[DE] [UPDATE] [mittel] Xen: Mehrere Schwachstellen</title>
-    <link href="https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5309" />
-    <id>urn:allcert:d009ecf6784fefbc</id>
-    <updated>2026-12-30T08:33:51+00:00</updated>
-    <category term="CERT-Bund - Avvisi di sicurezza" />
-    <summary>Fonte: CERT-Bund - Avvisi di sicurezza. Ein Angreifer kann mehrere Schwachstellen in Xen ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, Daten zu manipulieren, möglicherweise seine Berechtigungen zu erweitern oder einen Denial-of-Service-Zustand herbeizuführen</summary>
   </entry>
 </feed>
