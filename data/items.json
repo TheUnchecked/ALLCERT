@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:18:30+00:00",
+ "updated": "2026-12-31T17:11:08+00:00",
  "sources": {
   "csirt-it": {
    "name": "CSIRT Italia (ACN)",
@@ -94,6 +94,978 @@
   }
  },
  "items": [
+  {
+   "id": "7d1017287c39753c",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] QT: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5622",
+   "summary": "Ein Angreifer mit physischem Zugriff kann eine Schwachstelle in QT ausnutzen, um Dateien zu manipulieren und vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T12:20:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "6f26b43f23a81690",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in prodotti Ubiquiti",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-ubiquiti-3",
+   "summary": "Rilasciati aggiornamenti di sicurezza per risolvere 10 vulnerabilità, di cui 3 con gravità “critica” e 4 con gravità “alta”, in prodotti Ubiquiti. Tali vulnerabilità, potrebbero consentire a un attaccante, in alcuni casi non autenticato, di eludere i meccanismi di autenticazione e di sicurezza, di ottenere privilegi elevati, di accedere a informazioni sensibili e di modificare i dati sul sistema…",
+   "published": "2026-12-31T12:20:13+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "3349433b8dac6a8b",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] Siemens Ruggedcom ROS: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5627",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Siemens Ruggedcom ROS ausnutzen, um einen Denial of Service Angriff durchzuführen, und um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T11:55:47+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "0236e1e8557ccdb2",
+   "source": "cert-bund-buerger",
+   "title": "DrayTek Vigor AP (805, 905, und 962C): Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/buergercert/details?uuid=769beaa1-07a6-473f-86ab-67893844832d",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in DrayTek Vigor AP (805, 905, und 962C) ausnutzen, um Sicherheitsvorkehrungen zu umgehen und um Schadcode auf betroffenen Geräten auszuführen.",
+   "published": "2026-12-31T11:45:48+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "80e4399786a9fe0d",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] PJSIP: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5626",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen, um einen Denial of Service herbeizuführen, Sicherheitsmechanismen zu umgehen, Informationen offenzulegen oder andere, nicht näher spezifizierte Auswirkungen zu erzielen.",
+   "published": "2026-12-31T11:45:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "954c70557c8efc4c",
+   "source": "cert-bund",
+   "title": "[NEU] [niedrig] Linux Kernel: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5625",
+   "summary": "Ein lokaler Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T11:45:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "de9d73771ce959b8",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] DrayTek Vigor AP (805, 905, und 962C): Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5624",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in DrayTek Vigor AP (805, 905, und 962C) ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode mit Administratorrechten auszuführen.",
+   "published": "2026-12-31T11:40:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "680c24cab771d3f5",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] Webmin: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5623",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Webmin ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen, um seine Privilegien zu erhöhen, um einen Cross-Site Scripting Angriff durchzuführen und um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T11:25:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "5134aed208dc592c",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in Vim",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-vim",
+   "summary": "Risolte 6 nuove vulnerabilità, di cui una con gravità \"alta\", in Vim, noto editor di testo avanzato. Tale vulnerabilità - identificata con CVE-2026-160591 e per la quale risulta disponibile online un Proof of Concept (PoC) - qualora sfruttata, potrebbe consentire a un attaccante di eludere i controlli di sicurezza di Vim relativi alla gestione delle modeline ed eseguire comandi arbitrari del sist…",
+   "published": "2026-12-31T11:18:22+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": [
+    "CVE-2026-160591"
+   ]
+  },
+  {
+   "id": "74aa8d8da01d089d",
+   "source": "cert-bund",
+   "title": "[NEU] [kritisch] HCL BigFix Server Automation: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5621",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HCL BigFix Server Automation ausnutzen, um beliebigen Programmcode auszuführen, um Sicherheitsmechanismen zu umgehen, um Informationen offenzulegen und um einen Denial of Service herbeizuführen.",
+   "published": "2026-12-31T10:55:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "35cbcb65367a517c",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] IBM FlashSystem und SAN Volume Controller: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5620",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM FlashSystem und IBM SAN Volume Controller ausnutzen, um beliebigen Programmcode auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Daten zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T10:50:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "9149d990fc37e53d",
+   "source": "cert-bund",
+   "title": "[NEU] [UNGEPATCHT] [niedrig] Keycloak: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5619",
+   "summary": "Ein entfernter Angreifer kann mehrere Schwachstellen in Keycloak ausnutzen, um Benutzerrechte zu erlangen, Sicherheitsvorkehrungen zu umgehen und vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T10:35:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "2279e1a987fb8d5b",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] MIT Kerberos 5: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5440",
+   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in MIT Kerberos 5 ausnutzen, um einen Denial of Service auszulösen und um nicht näher beschriebene Auswirkungen zu erzielen.",
+   "published": "2026-12-31T10:31:12+00:00",
+   "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "cd783c3dfea70476",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] PostgreSQL ODBC Driver: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5563",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in PostgreSQL ODBC Driver ausnutzen, um SQL-Injection-Angriffe durchzuführen, Daten zu manipulieren, beliebigen Code auszuführen, erweiterte Berechtigungen zu erlangen oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-31T10:30:52+00:00",
+   "first_seen": "2026-12-28T22:26:46+00:00",
+   "cves": []
+  },
+  {
+   "id": "6595ae66bdbff1e8",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] SQLite: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5425",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in SQLite ausnutzen, um einen Denial of Service Angriff durchzuführen, Informationen offenzulegen oder zu manipulieren.",
+   "published": "2026-12-31T10:30:51+00:00",
+   "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "b6edc19b0c271ba4",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] HAProxy : Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen und um Informationen offenzulegen.",
+   "published": "2026-12-31T10:30:51+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "54ce2be424b98ec7",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Samba: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5387",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Samba ausnutzen, um seine Privilegien zu erhöhen, Informationen zu erlangen oder zu manipulieren oder potenziell einen Denial-of-Service zu verursachen.",
+   "published": "2026-12-31T10:30:50+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "2bd79b33119033c8",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] SQLite: Schwachstelle ermöglicht Denial of Service und Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5328",
+   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in SQLite ausnutzen, um einen Denial of Service Angriff durchzuführen, und um Informationen offenzulegen.",
+   "published": "2026-12-31T10:30:50+00:00",
+   "first_seen": "2026-12-16T17:13:21+00:00",
+   "cves": []
+  },
+  {
+   "id": "1461ed0fd61edcc2",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T10:30:50+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "410f7a0dec384763",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] MIT Kerberos: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5284",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in MIT Kerberos ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand herbeizuführen.",
+   "published": "2026-12-31T10:30:49+00:00",
+   "first_seen": "2026-12-16T05:56:16+00:00",
+   "cves": []
+  },
+  {
+   "id": "2f7af774246d4eb9",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] SQLite: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5378",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in SQLite ausnutzen, um beliebigen Programmcode auszuführen, und um Informationen offenzulegen.",
+   "published": "2026-12-31T10:30:48+00:00",
+   "first_seen": "2026-12-17T13:01:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "6ba1f521aefc1bdb",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Grub: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5212",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Grub ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T10:30:48+00:00",
+   "first_seen": "2026-12-11T23:27:58+00:00",
+   "cves": []
+  },
+  {
+   "id": "e4ba7043272a3ad2",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Grub: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5167",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Grub, Red Hat OpenShift und Red Hat Enterprise Linux ausnutzen, um Sicherheitsmaßnahmen zu umgehen und möglicherweise beliebigen Programmcode auszuführen.",
+   "published": "2026-12-31T10:30:47+00:00",
+   "first_seen": "2026-12-11T05:52:11+00:00",
+   "cves": []
+  },
+  {
+   "id": "dc7de84334f2646d",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Valkey: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5128",
+   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Valkey ausnutzen, um Daten offenzulegen oder zu manipulieren, Sicherheitsmaßnahmen zu umgehen, sowie einen Denial of Service zu verursachen.",
+   "published": "2026-12-31T10:30:47+00:00",
+   "first_seen": "2026-12-09T20:55:37+00:00",
+   "cves": []
+  },
+  {
+   "id": "7f05ee671c2114f3",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] GRUB2: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5036",
+   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in GRUB2 ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T10:30:47+00:00",
+   "first_seen": "2026-12-07T13:21:53+00:00",
+   "cves": []
+  },
+  {
+   "id": "7791acc3e8f81489",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] GIMP Plugins: Mehrere Schwachstellen ermöglichen Codeausführung und DoS",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4891",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in GIMP ausnutzen, um beliebigen Programmcode auszuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-31T10:30:47+00:00",
+   "first_seen": "2026-12-01T16:03:19+00:00",
+   "cves": []
+  },
+  {
+   "id": "82a0ef48e74ef3aa",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] GIMP: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4879",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GIMP ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Programmcode auszuführen.",
+   "published": "2026-12-31T10:30:47+00:00",
+   "first_seen": "2026-11-30T22:32:30+00:00",
+   "cves": []
+  },
+  {
+   "id": "3f574768adf20c97",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Valkey: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4798",
+   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Valkey ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Code auszuführen.",
+   "published": "2026-12-31T10:30:46+00:00",
+   "first_seen": "2026-11-25T19:14:52+00:00",
+   "cves": []
+  },
+  {
+   "id": "65b1797be2ed1d74",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] homebrew: Schwachstelle ermöglicht Manipulation von Dateien und Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5618",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in homebrew ausnutzen, um Dateien zu manipulieren und vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T10:25:47+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "274e51c7098abcf0",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] SQLite: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5617",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in SQLite ausnutzen, um Sicherheitsvorkehrungen zu umgehen und einen Denial of Service Zustand herbeizuführen.",
+   "published": "2026-12-31T10:00:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "de24a385c6023b63",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] DENX U-Boot: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5616",
+   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in DENX U-Boot ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T09:55:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "b98921559484ebe4",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] OpenCTI: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5615",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in OpenCTI ausnutzen, um Administratorrechte zu erlangen und vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T09:55:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "aa92a75135e9f3fc",
+   "source": "cert-bund",
+   "title": "[NEU] [UNGEPATCHT] [hoch] Asterisk: Schwachstelle ermöglicht Denial of Service und Manipulation von Daten",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5614",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Asterisk ausnutzen, um Daten zu manipulieren und um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T09:35:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "98a9cd79006019a4",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] CyberPanel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5613",
+   "summary": "Ein entfernter Angreifer kann mehrere Schwachstellen in CyberPanel ausnutzen, um einen Denial of Service Zustand herbeizuführen und vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T09:35:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "2eabd967da44496c",
+   "source": "csirt-it",
+   "title": "Risolte vulnerabilità in prodotti Siemens",
+   "link": "https://www.acn.gov.it/portale/w/risolte-vulnerabilita-in-prodotti-siemens",
+   "summary": "Siemens ha rilasciato aggiornamenti di sicurezza che risolvono tre vulnerabilità, di cui due con gravità \"alta\", in RUGGEDCOM ROS, sistema operativo utilizzato nei dispositivi di rete industriali della famiglia RUGGEDCOM. Tali vulnerabilità, qualora sfruttate, potrebbero consentire a un attaccante remoto non autenticato di compiere attacchi di tipo \"man-in-the-middle\" e compromettere la disponibi…",
+   "published": "2026-12-31T09:35:12+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "c48603234cf7fc01",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] xwiki: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5612",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in xwiki ausnutzen, um Informationen offenzulegen.",
+   "published": "2026-12-31T09:25:47+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "61492c580f36481e",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] HCL BigFix Service Management: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5611",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HCL BigFix Service Management ausnutzen, um Daten offenzulegen, Sitzungen weiterzuverwenden, einen Denial of Service auszulösen oder nicht näher spezifizierte Auswirkungen zu erzielen",
+   "published": "2026-12-31T09:25:46+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "d9621b7792c44afa",
+   "source": "cert-bund",
+   "title": "[NEU] [mittel] hostapd/wpa_supplicant: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5610",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in hostapd und wpa_supplicant ausnutzen, um Sicherheitsvorkehrungen zu umgehen, und um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T09:20:47+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "77df24092c40d471",
+   "source": "cert-bund",
+   "title": "[NEU] [hoch] DNN: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5609",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in DNN ausnutzen, um Administratorrechte zu erlangen, um Sicherheitsmechanismen zu umgehen, um einen Denial of Service herbeizuführen und um Cross-Site Scripting Angriffe durchzuführen.",
+   "published": "2026-12-31T09:20:47+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "f71343375801f7fb",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] rsyslog: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5602",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in rsyslog ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
+   "published": "2026-12-31T09:15:47+00:00",
+   "first_seen": "2026-12-30T16:59:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "ba142c0f53e04ae2",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] wpa_supplicant: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5214",
+   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in wpa_supplicant ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T09:15:47+00:00",
+   "first_seen": "2026-12-11T23:27:58+00:00",
+   "cves": []
+  },
+  {
+   "id": "9e7795255d8b8bcc",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] hostapd: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5473",
+   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann mehrere Schwachstellen in hostapd ausnutzen, um einen Denial of Service Zustand herbeizuführen oder Sicherheitsmechanismen zu umgehen.",
+   "published": "2026-12-31T09:15:47+00:00",
+   "first_seen": "2026-12-22T16:44:34+00:00",
+   "cves": []
+  },
+  {
+   "id": "91a47f700063f006",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] wpa_supplicant: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3343",
+   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in wpa_supplicant ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T09:15:46+00:00",
+   "first_seen": "2026-11-17T15:58:57+00:00",
+   "cves": []
+  },
+  {
+   "id": "4d198f69c0c62e6d",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und einen Denial of Service Zustand herbeizuführen.",
+   "published": "2026-12-31T08:12:51+00:00",
+   "first_seen": "2026-12-30T16:59:35+00:00",
+   "cves": []
+  },
+  {
+   "id": "dd3d2e52264757f8",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Graphviz: Mehrere Schwachstellen ermöglichen Codeausführung",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5426",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Graphviz ausnutzen, um beliebigen Programmcode auszuführen oder einen Denial of Service auszulösen.",
+   "published": "2026-12-31T08:12:51+00:00",
+   "first_seen": "2026-12-21T15:16:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "b0071280e5be5fc4",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+   "published": "2026-12-31T08:12:50+00:00",
+   "first_seen": "2026-12-23T13:46:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "367d32b65b6592d0",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+   "published": "2026-12-31T08:12:50+00:00",
+   "first_seen": "2026-12-17T13:01:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "cbb9ce6e7855b2b3",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] IBM WebSphere Application Server Liberty: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5332",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM WebSphere Application Server Liberty ausnutzen, um Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder Informationen offenzulegen.",
+   "published": "2026-12-31T08:12:49+00:00",
+   "first_seen": "2026-12-16T17:13:21+00:00",
+   "cves": []
+  },
+  {
+   "id": "81a8f352d3ff833c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5114",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um seine Berechtigungen zu erweitern, Sicherheitsvorkehrungen zu umgehen, einen Denial-of-Service-Angriff durchzuführen oder beliebigen Code mit den Berechtigungen des betroffenen Programms auszuführen.",
+   "published": "2026-12-31T08:12:48+00:00",
+   "first_seen": "2026-12-09T20:55:37+00:00",
+   "cves": []
+  },
+  {
+   "id": "9c894ea993495924",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] IBM WebSphere Application Server: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5331",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in IBM WebSphere Application Server ausnutzen, um Sicherheitsvorkehrungen zu umgehen und einen Denial of Service Zustand herbeizuführen.",
+   "published": "2026-12-31T08:12:48+00:00",
+   "first_seen": "2026-12-16T17:13:21+00:00",
+   "cves": []
+  },
+  {
+   "id": "92b127a3116e8496",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Budibase: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5080",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Budibase ausnutzen, um seine Privilegien zu erhöhen, Code auszuführen, um Daten offenzulegen oder zu manipulieren und um einen Denial of Service herbeizuführen.",
+   "published": "2026-12-31T08:12:48+00:00",
+   "first_seen": "2026-12-08T18:22:52+00:00",
+   "cves": []
+  },
+  {
+   "id": "80a61db3615af4ac",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
+   "published": "2026-12-31T08:12:47+00:00",
+   "first_seen": "2026-12-07T13:21:53+00:00",
+   "cves": []
+  },
+  {
+   "id": "d09785f4ace8596b",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
+   "published": "2026-12-31T08:12:27+00:00",
+   "first_seen": "2026-12-03T17:18:02+00:00",
+   "cves": []
+  },
+  {
+   "id": "0a8465d37e9e28ca",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+   "published": "2026-12-31T08:12:26+00:00",
+   "first_seen": "2026-11-30T22:32:30+00:00",
+   "cves": []
+  },
+  {
+   "id": "30a3236d0d937cf9",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4816",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um möglicherweise einen Denial-of-Service-Zustand zu verursachen, Speicherschutzmechanismen zu umgehen, Daten zu manipulieren oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+   "published": "2026-12-31T08:12:25+00:00",
+   "first_seen": "2026-11-26T16:53:17+00:00",
+   "cves": []
+  },
+  {
+   "id": "c890298899859f65",
+   "source": "cert-bund",
+   "title": "[UPDATE] [niedrig] GNU libc: Schwachstelle ermöglicht Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4712",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GNU libc ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T08:12:24+00:00",
+   "first_seen": "2026-11-20T20:17:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "c7ea9f43c5a38806",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4655",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff oder nicht spezifierte Angriffe durchzuführen.",
+   "published": "2026-12-31T08:12:24+00:00",
+   "first_seen": "2026-11-18T20:30:20+00:00",
+   "cves": []
+  },
+  {
+   "id": "011a983d0064a01b",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Code als root auszuführen und um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:12:23+00:00",
+   "first_seen": "2026-11-20T20:17:27+00:00",
+   "cves": []
+  },
+  {
+   "id": "568b16c81397725c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4653",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T08:12:22+00:00",
+   "first_seen": "2026-11-18T20:30:20+00:00",
+   "cves": []
+  },
+  {
+   "id": "9175a4ef38bb2258",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
+   "published": "2026-12-31T08:12:21+00:00",
+   "first_seen": "2026-12-01T16:03:19+00:00",
+   "cves": []
+  },
+  {
+   "id": "34b2d710461ef62f",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ImageMagick: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4596",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um Informationen offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-31T08:12:21+00:00",
+   "first_seen": "2026-11-17T15:58:57+00:00",
+   "cves": []
+  },
+  {
+   "id": "1f8bc34deabfca2c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Oracle Java und GraalVM: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4624",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Oracle Java und GraalVM ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden, sowie um unter bestimmten Bedingungen beliebigen Code auszuführen.",
+   "published": "2026-12-31T08:12:20+00:00",
+   "first_seen": "2026-11-18T11:40:30+00:00",
+   "cves": []
+  },
+  {
+   "id": "2c89e01d900f5405",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T08:12:20+00:00",
+   "first_seen": "2026-11-16T19:36:02+00:00",
+   "cves": []
+  },
+  {
+   "id": "498e9879343d590b",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] rsyslog: Schwachstelle ermöglicht SQL-Injection",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4528",
+   "summary": "Ein Angreifer kann eine Schwachstelle in rsyslog ausnutzen, um SQL-Injection durchzuführen und Dateien zu manipulieren.",
+   "published": "2026-12-31T08:12:19+00:00",
+   "first_seen": "2026-11-12T17:35:42+00:00",
+   "cves": []
+  },
+  {
+   "id": "a138b653678bb309",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4521",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-31T08:12:18+00:00",
+   "first_seen": "2026-11-12T17:35:42+00:00",
+   "cves": []
+  },
+  {
+   "id": "68cb01b4f05231c7",
+   "source": "cert-bund",
+   "title": "[UPDATE] [niedrig] ImageMagick: Schwachstelle ermöglicht Offenlegung von Informationen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4418",
+   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in ImageMagick ausnutzen, um Informationen offenzulegen.",
+   "published": "2026-12-31T08:12:18+00:00",
+   "first_seen": "2026-11-10T17:02:23+00:00",
+   "cves": []
+  },
+  {
+   "id": "f6309a037cc169ef",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] AMD Prozessor und AMD Radeon: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4473",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in AMD Prozessor und AMD Radeon ausnutzen, um seine Privilegien zu erhöhen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
+   "published": "2026-12-31T08:12:17+00:00",
+   "first_seen": "2026-11-11T14:32:10+00:00",
+   "cves": []
+  },
+  {
+   "id": "d003f6243cf34469",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4461",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu verursachen oder nicht näher spezifizierte Auswirkungen auszulösen.",
+   "published": "2026-12-31T08:11:57+00:00",
+   "first_seen": "2026-11-11T14:32:10+00:00",
+   "cves": []
+  },
+  {
+   "id": "5839f7f86fdba3cc",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:11:56+00:00",
+   "first_seen": "2026-11-09T22:20:55+00:00",
+   "cves": []
+  },
+  {
+   "id": "227aefa6fceffe5c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
+   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+   "published": "2026-12-31T08:11:55+00:00",
+   "first_seen": "2026-11-05T19:56:16+00:00",
+   "cves": []
+  },
+  {
+   "id": "a10994ef2a4ff065",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Apache ActiveMQ: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4348",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren oder offenzulegen.",
+   "published": "2026-12-31T08:11:55+00:00",
+   "first_seen": "2026-11-05T19:56:16+00:00",
+   "cves": []
+  },
+  {
+   "id": "3e065568fd8233d6",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] ImageMagick: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4267",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen auszuspähen, einen Denial-of-Service-Zustand zu verursachen oder Daten zu manipulieren.",
+   "published": "2026-12-31T08:11:54+00:00",
+   "first_seen": "2026-11-06T19:24:04+00:00",
+   "cves": []
+  },
+  {
+   "id": "d45f643bda80a3cf",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicherheitsmaßnahmen.",
+   "published": "2026-12-31T08:11:53+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "381c45956aac0ffe",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:11:52+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "c36dc439a65586f7",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] OpenSSH: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3785",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in OpenSSH ausnutzen, um Sicherheitsvorkehrungen zu umgehen, um einen Denial of Service herbeizufürhen oder seine Rechte auszuweiten.",
+   "published": "2026-12-31T08:11:52+00:00",
+   "first_seen": "2026-11-05T10:54:48+00:00",
+   "cves": []
+  },
+  {
+   "id": "b9661f5fd08a7911",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:11:51+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "0852743a9fb0abb8",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:11:50+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "128c3978f39d3789",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Befehle als root auszuführen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
+   "published": "2026-12-31T08:11:50+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "f80aac20b1a734af",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen oder nicht näher spezifizierten Angriff durchzuführen.",
+   "published": "2026-12-31T08:11:48+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "6d4c5d7ba5e8c590",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+   "published": "2026-12-31T08:11:48+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "ddac6e8d97a85d8f",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Ausführung von beliebigem Code, die Ausweitung von Berechtigungen, die Offenlegung von Informationen, die Manipulation von Daten oder Denial-of-Service-Zustände.",
+   "published": "2026-12-31T08:11:47+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "7d0a68ce856a399e",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten oder den Systemzustand zu manipulieren, Denial-of-Service-Zustände herbeizuführen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
+   "published": "2026-12-31T08:11:46+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "39cd41a8629241c0",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3211",
+   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um Speicherfehler und Kernel-Abstürze beziehungsweise Denial-of-Service-Zustände auszulösen, Speicher außerhalb vorgesehener Grenzen auszulesen sowie in einzelnen Fällen weitere Sicherheitsauswirkungen zu verursachen.",
+   "published": "2026-12-31T08:11:25+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "0bbd0414127cadea",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2530",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren.",
+   "published": "2026-12-31T08:11:24+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "b64a90172648b50c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2124",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Cross-Site-Scripting-Angriffe durchzuführen oder einen Denial-of-Service-Zustand zu verursachen.",
+   "published": "2026-12-31T08:11:24+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "65e194a6197d209d",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Apache ActiveMQ: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1741",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen, Informationen offenzulegen, seine Rechte zu erweitern, Daten zu manipulieren und Code auszuführen.",
+   "published": "2026-12-31T08:11:23+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "0bd9f213eab8820e",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1040",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen oder um nicht näher spezifizierte Auswirkungen zu verursachen",
+   "published": "2026-12-31T08:11:22+00:00",
+   "first_seen": "2026-12-04T20:49:48+00:00",
+   "cves": []
+  },
+  {
+   "id": "b347d5a3f213d895",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, vertrauliche Informationen offenlegen oder Root-Rechte erlangen.",
+   "published": "2026-12-31T08:11:21+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "488b140c46d9b013",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Apache ActiveMQ/Artemis: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0591",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ/Artemis ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, und um Sicherheitsvorkehrungen zu umgehen.",
+   "published": "2026-12-31T08:10:56+00:00",
+   "first_seen": "2026-12-11T05:52:11+00:00",
+   "cves": []
+  },
+  {
+   "id": "a68aee5c9cc050d9",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Apache ActiveMQ, Client, Broker und Web: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0991",
+   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um Dateien zu manipulieren oder beliebigen Code auszuführen.",
+   "published": "2026-12-31T08:10:56+00:00",
+   "first_seen": "2026-12-31T17:11:08+00:00",
+   "cves": []
+  },
+  {
+   "id": "864585872dc8883c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
+   "published": "2026-12-31T08:10:55+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "1bab24a6bc2b22f0",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0985",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um unter anderem einen Denial of Service-Angriff auszuführen oder um Sicherheitsmechanismen zu umgehen.",
+   "published": "2026-12-31T08:10:53+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "d93b1e7454af3ef1",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2756",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder weitere, nicht spezifizierte Auswirkungen zu erlangen.",
+   "published": "2026-12-31T08:10:51+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "8dc29d550d5782c3",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] VMware Cloud Foundation: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5390",
+   "summary": "Ein Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen auf SYSTEM-Rechte zu erhöhen, Informationen auszulesen, Dateien zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
+   "published": "2026-12-31T08:10:50+00:00",
+   "first_seen": "2026-12-18T17:42:44+00:00",
+   "cves": []
+  },
+  {
+   "id": "653f0fb9d7330f00",
+   "source": "cert-bund",
+   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2268",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um Daten zu manipulieren oder einen Denial of Service herbeizuführen.",
+   "published": "2026-12-31T08:10:50+00:00",
+   "first_seen": "2026-11-04T19:44:38+00:00",
+   "cves": []
+  },
+  {
+   "id": "4ed26f778bf0354c",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1350",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
+   "published": "2026-12-31T08:10:49+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
+  {
+   "id": "dd9cdc92796d12ec",
+   "source": "cert-bund",
+   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
+   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3762",
+   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen und um nicht näher beschriebene Effekte zu erzielen.",
+   "published": "2026-12-31T08:10:48+00:00",
+   "first_seen": "2026-11-03T20:07:28+00:00",
+   "cves": []
+  },
   {
    "id": "0d3cb34d654cc5fc",
    "source": "cccs-alerts",
@@ -260,32 +1232,12 @@
    "cves": []
   },
   {
-   "id": "f71343375801f7fb",
-   "source": "cert-bund",
-   "title": "[NEU] [mittel] rsyslog: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5602",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in rsyslog ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
-   "published": "2026-12-30T11:30:47+00:00",
-   "first_seen": "2026-12-30T16:59:35+00:00",
-   "cves": []
-  },
-  {
    "id": "b28ca2c72da097f7",
    "source": "cert-bund",
    "title": "[NEU] [hoch] Apache ActiveMQ / Artemis: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5601",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ / Artemis ausnutzen, um seine Privilegien zu erhöhen, um einen Denial of Service Angriff durchzuführen und um Sicherheitsvorkehrungen zu umgehen.",
    "published": "2026-12-30T11:30:47+00:00",
-   "first_seen": "2026-12-30T16:59:35+00:00",
-   "cves": []
-  },
-  {
-   "id": "4d198f69c0c62e6d",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5600",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen und einen Denial of Service Zustand herbeizuführen.",
-   "published": "2026-12-30T11:30:46+00:00",
    "first_seen": "2026-12-30T16:59:35+00:00",
    "cves": []
   },
@@ -420,16 +1372,6 @@
    "cves": []
   },
   {
-   "id": "b0071280e5be5fc4",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
-   "published": "2026-12-30T09:15:46+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
    "id": "9993a4be6c7b89f5",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] LibreNMS: Mehrere Schwachstellen",
@@ -447,26 +1389,6 @@
    "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-30T09:00:50+00:00",
    "first_seen": "2026-11-04T19:44:38+00:00",
-   "cves": []
-  },
-  {
-   "id": "81a8f352d3ff833c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5114",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um seine Berechtigungen zu erweitern, Sicherheitsvorkehrungen zu umgehen, einen Denial-of-Service-Angriff durchzuführen oder beliebigen Code mit den Berechtigungen des betroffenen Programms auszuführen.",
-   "published": "2026-12-30T09:00:49+00:00",
-   "first_seen": "2026-12-09T20:55:37+00:00",
-   "cves": []
-  },
-  {
-   "id": "a138b653678bb309",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4521",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-30T09:00:49+00:00",
-   "first_seen": "2026-11-12T17:35:42+00:00",
    "cves": []
   },
   {
@@ -527,36 +1449,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in PHP ausnutzen, um beliebigen Programmcode auszuführen, Informationen auszulesen, Daten zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
    "published": "2026-12-30T08:33:51+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "54ce2be424b98ec7",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Samba: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5387",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Samba ausnutzen, um seine Privilegien zu erhöhen, Informationen zu erlangen oder zu manipulieren oder potenziell einen Denial-of-Service zu verursachen.",
-   "published": "2026-12-30T08:33:51+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "2f7af774246d4eb9",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] SQLite: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5378",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in SQLite ausnutzen, um beliebigen Programmcode auszuführen, und um Informationen offenzulegen.",
-   "published": "2026-12-30T08:33:51+00:00",
-   "first_seen": "2026-12-17T13:01:23+00:00",
-   "cves": []
-  },
-  {
-   "id": "367d32b65b6592d0",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
-   "published": "2026-12-30T08:33:51+00:00",
-   "first_seen": "2026-12-17T13:01:23+00:00",
    "cves": []
   },
   {
@@ -660,26 +1552,6 @@
    "cves": []
   },
   {
-   "id": "d09785f4ace8596b",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4956",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Verursachen von Speicherbeschädigungen.",
-   "published": "2026-12-30T08:33:29+00:00",
-   "first_seen": "2026-12-03T17:18:02+00:00",
-   "cves": []
-  },
-  {
-   "id": "80a61db3615af4ac",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise das Auslösen eines Denial-of-Service-Zustands, die Umgehung von Sicherheitsmaßnahmen oder das Offenlegen von Informationen.",
-   "published": "2026-12-30T08:33:29+00:00",
-   "first_seen": "2026-12-07T13:21:53+00:00",
-   "cves": []
-  },
-  {
    "id": "be3727d5d3bb6081",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Red Hat Enterprise Linux (perl-Net-DNS, libmodulemd, json-glib, libreswan, idna): Mehrere Schwachstellen",
@@ -697,16 +1569,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in FreeRDP ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-30T08:33:28+00:00",
    "first_seen": "2026-11-27T12:17:15+00:00",
-   "cves": []
-  },
-  {
-   "id": "30a3236d0d937cf9",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4816",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um möglicherweise einen Denial-of-Service-Zustand zu verursachen, Speicherschutzmechanismen zu umgehen, Daten zu manipulieren oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
-   "published": "2026-12-30T08:33:28+00:00",
-   "first_seen": "2026-11-26T16:53:17+00:00",
    "cves": []
   },
   {
@@ -760,16 +1622,6 @@
    "cves": []
   },
   {
-   "id": "011a983d0064a01b",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4695",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Code als root auszuführen und um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:33:26+00:00",
-   "first_seen": "2026-11-20T20:17:27+00:00",
-   "cves": []
-  },
-  {
    "id": "d468538da05c99cc",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] Apache Tomcat: Mehrere Schwachstellen",
@@ -787,26 +1639,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux ausnutzen, um Administratorrechte zu erlangen, beliebigen Code auszuführen oder einen Denial-of-Service-Zustand auszulösen.",
    "published": "2026-12-30T08:33:26+00:00",
    "first_seen": "2026-11-20T20:17:27+00:00",
-   "cves": []
-  },
-  {
-   "id": "1f8bc34deabfca2c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Oracle Java und GraalVM: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4624",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Oracle Java und GraalVM ausnutzen, um die Vertraulichkeit, Integrität und Verfügbarkeit zu gefährden, sowie um unter bestimmten Bedingungen beliebigen Code auszuführen.",
-   "published": "2026-12-30T08:33:25+00:00",
-   "first_seen": "2026-11-18T11:40:30+00:00",
-   "cves": []
-  },
-  {
-   "id": "2c89e01d900f5405",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4573",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-30T08:33:24+00:00",
-   "first_seen": "2026-11-16T19:36:02+00:00",
    "cves": []
   },
   {
@@ -840,52 +1672,12 @@
    "cves": []
   },
   {
-   "id": "9175a4ef38bb2258",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen und um Sicherheitsmechanismen zu umgehen.",
-   "published": "2026-12-30T08:33:00+00:00",
-   "first_seen": "2026-12-01T16:03:19+00:00",
-   "cves": []
-  },
-  {
-   "id": "5839f7f86fdba3cc",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4414",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:32:59+00:00",
-   "first_seen": "2026-11-09T22:20:55+00:00",
-   "cves": []
-  },
-  {
    "id": "0bb84ff3422d2ef3",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] FRRouting Project FRRouting: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Denial of Service",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4356",
    "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in FRRouting Project FRRouting ausnutzen, um Sicherheitsvorkehrungen zu umgehen, und um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-30T08:32:58+00:00",
-   "first_seen": "2026-11-05T19:56:16+00:00",
-   "cves": []
-  },
-  {
-   "id": "d45f643bda80a3cf",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Auslösung eines Denial-of-Service-Angriffs, die Manipulation oder Offenlegung von Daten, die Ausführung von beliebigem Code, die Erlangung erweiterter Berechtigungen oder die Umgehung von Sicherheitsmaßnahmen.",
-   "published": "2026-12-30T08:32:57+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "227aefa6fceffe5c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Schwachstelle ermöglicht nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4342",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
-   "published": "2026-12-30T08:32:57+00:00",
    "first_seen": "2026-11-05T19:56:16+00:00",
    "cves": []
   },
@@ -906,16 +1698,6 @@
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4301",
    "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Red Hat Enterprise Linux (cockpit) ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-30T08:32:56+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "381c45956aac0ffe",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4224",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:32:55+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
@@ -970,32 +1752,12 @@
    "cves": []
   },
   {
-   "id": "b9661f5fd08a7911",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:32:32+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "fbed4a446607de67",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3822",
    "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
    "published": "2026-12-30T08:32:31+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "0852743a9fb0abb8",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:32:30+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
@@ -1010,16 +1772,6 @@
    "cves": []
   },
   {
-   "id": "c36dc439a65586f7",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] OpenSSH: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3785",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in OpenSSH ausnutzen, um Sicherheitsvorkehrungen zu umgehen, um einen Denial of Service herbeizufürhen oder seine Rechte auszuweiten.",
-   "published": "2026-12-30T08:32:29+00:00",
-   "first_seen": "2026-11-05T10:54:48+00:00",
-   "cves": []
-  },
-  {
    "id": "221fd18fa493fa6b",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Grub: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und die Ausführung von Code",
@@ -1027,16 +1779,6 @@
    "summary": "Ein lokaler Angreifer kann eine Schwachstelle in Grub ausnutzen, um Sicherheitsvorkehrungen zu umgehen und so beliebigen Code auszuführen.",
    "published": "2026-12-30T08:32:29+00:00",
    "first_seen": "2026-11-25T19:14:52+00:00",
-   "cves": []
-  },
-  {
-   "id": "128c3978f39d3789",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise einen Denial-of-Service-Angriff auszulösen, Befehle als root auszuführen, Daten zu manipulieren oder offenzulegen oder Sicherheitsmaßnahmen zu umgehen.",
-   "published": "2026-12-30T08:32:28+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
   {
@@ -1080,16 +1822,6 @@
    "cves": []
   },
   {
-   "id": "f80aac20b1a734af",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3579",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial of Service Zustand herbeizuführen oder nicht näher spezifizierten Angriff durchzuführen.",
-   "published": "2026-12-30T08:32:25+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "3757f9122ce07c7a",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
@@ -1110,16 +1842,6 @@
    "cves": []
   },
   {
-   "id": "6d4c5d7ba5e8c590",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel möglicherweise ausnutzen, um Berechtigungen zu erweitern, Sicherheitsmaßnahmen zu umgehen, Daten offenzulegen oder zu manipulieren, den Speicher zu beschädigen, Denial-of-Service-Zustände zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
-   "published": "2026-12-30T08:32:02+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "86d90ff177a7e4fc",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] zlib: Schwachstelle ermöglicht Denial of Service und Integritätsverlust",
@@ -1130,32 +1852,12 @@
    "cves": []
   },
   {
-   "id": "39cd41a8629241c0",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3211",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um Speicherfehler und Kernel-Abstürze beziehungsweise Denial-of-Service-Zustände auszulösen, Speicher außerhalb vorgesehener Grenzen auszulesen sowie in einzelnen Fällen weitere Sicherheitsauswirkungen zu verursachen.",
-   "published": "2026-12-30T08:32:00+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "988d40f875ca170a",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
    "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise Speicherbeschädigungen, die Offenlegung oder Manipulation von Daten sowie Denial-of-Service-Zustände.",
    "published": "2026-12-30T08:31:59+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "7d0a68ce856a399e",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Daten oder den Systemzustand zu manipulieren, Denial-of-Service-Zustände herbeizuführen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
-   "published": "2026-12-30T08:31:58+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
@@ -1297,16 +1999,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in FreeRDP ausnutzen, um beliebigen Programmcode auszuführen, und um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-30T08:31:26+00:00",
    "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
-   "id": "864585872dc8883c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2403",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder vertrauliche Informationen offenzulegen.",
-   "published": "2026-12-30T08:31:25+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
   {
@@ -1838,16 +2530,6 @@
    "cves": []
   },
   {
-   "id": "34b2d710461ef62f",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ImageMagick: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4596",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um Informationen offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-29T08:16:12+00:00",
-   "first_seen": "2026-11-17T15:58:57+00:00",
-   "cves": []
-  },
-  {
    "id": "65dc442c21c017d0",
    "source": "cert-bund",
    "title": "[UPDATE] [kritisch] Ruby: Mehrere Schwachstellen ermöglichen Codeausführung",
@@ -2004,16 +2686,6 @@
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5550",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in vim ausnutzen, um beliebigen Programmcode auszuführen.",
    "published": "2026-12-28T12:25:47+00:00",
-   "first_seen": "2026-12-28T22:26:46+00:00",
-   "cves": []
-  },
-  {
-   "id": "cd783c3dfea70476",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] PostgreSQL ODBC Driver: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5563",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in PostgreSQL ODBC Driver ausnutzen, um SQL-Injection-Angriffe durchzuführen, Daten zu manipulieren, beliebigen Code auszuführen, erweiterte Berechtigungen zu erlangen oder einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-28T12:25:46+00:00",
    "first_seen": "2026-12-28T22:26:46+00:00",
    "cves": []
   },
@@ -2324,26 +2996,6 @@
    "cves": []
   },
   {
-   "id": "2279e1a987fb8d5b",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] MIT Kerberos 5: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5440",
-   "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in MIT Kerberos 5 ausnutzen, um einen Denial of Service auszulösen und um nicht näher beschriebene Auswirkungen zu erzielen.",
-   "published": "2026-12-28T11:00:25+00:00",
-   "first_seen": "2026-12-21T15:16:55+00:00",
-   "cves": []
-  },
-  {
-   "id": "6595ae66bdbff1e8",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] SQLite: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5425",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in SQLite ausnutzen, um einen Denial of Service Angriff durchzuführen, Informationen offenzulegen oder zu manipulieren.",
-   "published": "2026-12-28T11:00:25+00:00",
-   "first_seen": "2026-12-21T15:16:55+00:00",
-   "cves": []
-  },
-  {
    "id": "71c0dbf094197f39",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] Apache SpamAssassin: Mehrere Schwachstellen",
@@ -2384,16 +3036,6 @@
    "cves": []
   },
   {
-   "id": "cbb9ce6e7855b2b3",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] IBM WebSphere Application Server Liberty: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5332",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in IBM WebSphere Application Server Liberty ausnutzen, um Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen oder Informationen offenzulegen.",
-   "published": "2026-12-28T11:00:24+00:00",
-   "first_seen": "2026-12-16T17:13:21+00:00",
-   "cves": []
-  },
-  {
    "id": "c7295060abfaf068",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] expat: Schwachstelle ermöglicht Denial of Service und Manipulation von Daten",
@@ -2414,16 +3056,6 @@
    "cves": []
   },
   {
-   "id": "2bd79b33119033c8",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] SQLite: Schwachstelle ermöglicht Denial of Service und Offenlegung von Informationen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5328",
-   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in SQLite ausnutzen, um einen Denial of Service Angriff durchzuführen, und um Informationen offenzulegen.",
-   "published": "2026-12-28T11:00:02+00:00",
-   "first_seen": "2026-12-16T17:13:21+00:00",
-   "cves": []
-  },
-  {
    "id": "ddefcdc936354db0",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] ImageMagick: Mehrere Schwachstellen",
@@ -2431,16 +3063,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um Sicherheitsmaßnahmen zu umgehen und möglicherweise einen Denial-of-Service-Zustand herbeizuführen.",
    "published": "2026-12-28T11:00:02+00:00",
    "first_seen": "2026-12-14T14:01:52+00:00",
-   "cves": []
-  },
-  {
-   "id": "410f7a0dec384763",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] MIT Kerberos: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5284",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in MIT Kerberos ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand herbeizuführen.",
-   "published": "2026-12-28T11:00:02+00:00",
-   "first_seen": "2026-12-16T05:56:16+00:00",
    "cves": []
   },
   {
@@ -2464,26 +3086,6 @@
    "cves": []
   },
   {
-   "id": "6ba1f521aefc1bdb",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Grub: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5212",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Grub ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-28T11:00:01+00:00",
-   "first_seen": "2026-12-11T23:27:58+00:00",
-   "cves": []
-  },
-  {
-   "id": "ba142c0f53e04ae2",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] wpa_supplicant: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5214",
-   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in wpa_supplicant ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-28T11:00:01+00:00",
-   "first_seen": "2026-12-11T23:27:58+00:00",
-   "cves": []
-  },
-  {
    "id": "45f9afd5fe95d24f",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Argo Workflows: Schwachstelle ermöglicht Denial of Service",
@@ -2491,26 +3093,6 @@
    "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Argo Workflows ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-28T11:00:01+00:00",
    "first_seen": "2026-12-11T05:52:11+00:00",
-   "cves": []
-  },
-  {
-   "id": "e4ba7043272a3ad2",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Grub: Mehrere Schwachstellen ermöglichen Codeausführung",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5167",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Grub, Red Hat OpenShift und Red Hat Enterprise Linux ausnutzen, um Sicherheitsmaßnahmen zu umgehen und möglicherweise beliebigen Programmcode auszuführen.",
-   "published": "2026-12-28T10:59:40+00:00",
-   "first_seen": "2026-12-11T05:52:11+00:00",
-   "cves": []
-  },
-  {
-   "id": "dc7de84334f2646d",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Valkey: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5128",
-   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Valkey ausnutzen, um Daten offenzulegen oder zu manipulieren, Sicherheitsmaßnahmen zu umgehen, sowie einen Denial of Service zu verursachen.",
-   "published": "2026-12-28T10:59:40+00:00",
-   "first_seen": "2026-12-09T20:55:37+00:00",
    "cves": []
   },
   {
@@ -2541,16 +3123,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in Unbound ausnutzen, um möglicherweise beliebigen Programmcode auszuführen, vertrauliche Informationen offenzulegen, einen Denial-of-Service-Zustand zu verursachen oder andere, nicht näher spezifizierte Angriffe durchzuführen.",
    "published": "2026-12-28T10:59:40+00:00",
    "first_seen": "2026-12-09T20:55:37+00:00",
-   "cves": []
-  },
-  {
-   "id": "7f05ee671c2114f3",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] GRUB2: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5036",
-   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in GRUB2 ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-28T10:59:39+00:00",
-   "first_seen": "2026-12-07T13:21:53+00:00",
    "cves": []
   },
   {
@@ -2604,16 +3176,6 @@
    "cves": []
   },
   {
-   "id": "3f574768adf20c97",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Valkey: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4798",
-   "summary": "Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in Valkey ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Code auszuführen.",
-   "published": "2026-12-28T10:59:18+00:00",
-   "first_seen": "2026-11-25T19:14:52+00:00",
-   "cves": []
-  },
-  {
    "id": "e7b731233af89cdc",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] rsyslog: Schwachstelle ermöglicht Offenlegung von Informationen",
@@ -2654,26 +3216,6 @@
    "cves": []
   },
   {
-   "id": "c890298899859f65",
-   "source": "cert-bund",
-   "title": "[UPDATE] [niedrig] GNU libc: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4712",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GNU libc ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-28T10:59:17+00:00",
-   "first_seen": "2026-11-20T20:17:27+00:00",
-   "cves": []
-  },
-  {
-   "id": "568b16c81397725c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] GNU libc: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4653",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in GNU libc ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-28T10:59:17+00:00",
-   "first_seen": "2026-11-18T20:30:20+00:00",
-   "cves": []
-  },
-  {
    "id": "93c637aeb9b90de2",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] VMware Tanzu Spring Framework: Mehrere Schwachstellen",
@@ -2701,16 +3243,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in rsyslog ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen offenzulegen, Daten zu manipulieren oder einen Denial-of-Service-Zustand zu verursachen.",
    "published": "2026-12-28T10:59:16+00:00",
    "first_seen": "2026-11-18T20:30:20+00:00",
-   "cves": []
-  },
-  {
-   "id": "498e9879343d590b",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] rsyslog: Schwachstelle ermöglicht SQL-Injection",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4528",
-   "summary": "Ein Angreifer kann eine Schwachstelle in rsyslog ausnutzen, um SQL-Injection durchzuführen und Dateien zu manipulieren.",
-   "published": "2026-12-28T10:58:55+00:00",
-   "first_seen": "2026-11-12T17:35:42+00:00",
    "cves": []
   },
   {
@@ -2954,32 +3486,12 @@
    "cves": []
   },
   {
-   "id": "ddac6e8d97a85d8f",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, darunter möglicherweise die Ausführung von beliebigem Code, die Ausweitung von Berechtigungen, die Offenlegung von Informationen, die Manipulation von Daten oder Denial-of-Service-Zustände.",
-   "published": "2026-12-28T10:57:27+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "134056ab5db4adb4",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] ffmpeg: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2939",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in ffmpeg ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, um beliebigen Programmcode auszuführen, und um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-28T10:57:26+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "b347d5a3f213d895",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, möglicherweise Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, vertrauliche Informationen offenlegen oder Root-Rechte erlangen.",
-   "published": "2026-12-28T10:57:24+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
@@ -3376,26 +3888,6 @@
    "cves": []
   },
   {
-   "id": "1461ed0fd61edcc2",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] HAProxy: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-24T12:05:47+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "b6edc19b0c271ba4",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] HAProxy : Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen und um Informationen offenzulegen.",
-   "published": "2026-12-24T12:05:46+00:00",
-   "first_seen": "2026-12-23T13:46:23+00:00",
-   "cves": []
-  },
-  {
    "id": "1223488b1ef2b30d",
    "source": "cert-bund",
    "title": "[NEU] [mittel] cpio: Schwachstelle ermöglicht Manipulation von Dateien",
@@ -3626,16 +4118,6 @@
    "cves": []
   },
   {
-   "id": "4ed26f778bf0354c",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1350",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen.",
-   "published": "2026-12-24T09:52:16+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "afa2fc8b1b07c853",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Redis: Schwachstelle ermöglicht Denial of Service",
@@ -3823,16 +4305,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in PHP ausnutzen, um vertrauliche Informationen preiszugeben, beliebigen Code auszuführen, einen Denial-of-Service-Zustand zu erzeugen und einen Spoofing-Angriff durchzuführen.",
    "published": "2026-12-24T09:51:46+00:00",
    "first_seen": "2026-12-24T10:20:12+00:00",
-   "cves": []
-  },
-  {
-   "id": "dd9cdc92796d12ec",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3762",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff durchzuführen und um nicht näher beschriebene Effekte zu erzielen.",
-   "published": "2026-12-24T09:51:45+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
   },
   {
@@ -4346,16 +4818,6 @@
    "cves": []
   },
   {
-   "id": "0a8465d37e9e28ca",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4873",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
-   "published": "2026-12-24T09:36:33+00:00",
-   "first_seen": "2026-11-30T22:32:30+00:00",
-   "cves": []
-  },
-  {
    "id": "22e3efdd2529edb8",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] GPGME: Schwachstelle ermöglicht Codeausführung und Offenlegung von Informationen",
@@ -4363,16 +4825,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in der GPGME Bibliothek und davon abhängigen Produkten wie Gpg4win oder GnuPG VS-Desktop ausnutzen, um vertrauliche Informationen aus betroffenen Anwendungen offenzulegen und möglicherweise beliebigen Code auszuführen.",
    "published": "2026-12-24T09:36:32+00:00",
    "first_seen": "2026-11-23T12:36:46+00:00",
-   "cves": []
-  },
-  {
-   "id": "c7ea9f43c5a38806",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4655",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um einen Denial of Service Angriff oder nicht spezifierte Angriffe durchzuführen.",
-   "published": "2026-12-24T09:36:30+00:00",
-   "first_seen": "2026-11-18T20:30:20+00:00",
    "cves": []
   },
   {
@@ -4412,16 +4864,6 @@
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4462",
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in QT ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-24T09:36:06+00:00",
-   "first_seen": "2026-11-11T14:32:10+00:00",
-   "cves": []
-  },
-  {
-   "id": "d003f6243cf34469",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4461",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu verursachen oder nicht näher spezifizierte Auswirkungen auszulösen.",
-   "published": "2026-12-24T09:36:05+00:00",
    "first_seen": "2026-11-11T14:32:10+00:00",
    "cves": []
   },
@@ -5066,16 +5508,6 @@
    "cves": []
   },
   {
-   "id": "1bab24a6bc2b22f0",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0985",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um unter anderem einen Denial of Service-Angriff auszuführen oder um Sicherheitsmechanismen zu umgehen.",
-   "published": "2026-12-24T09:32:46+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
    "id": "111f91cd591bd036",
    "source": "cert-bund",
    "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
@@ -5211,16 +5643,6 @@
    "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2868",
    "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um nicht näher spezifizierte Angriffe durchzuführen, die möglicherweise zu einer Denial-of-Service- Bedingung führen oder eine Speicherbeschädigung verursachen können.",
-   "published": "2026-12-24T09:32:15+00:00",
-   "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "d93b1e7454af3ef1",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen ermöglichen Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2756",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen im Linux Kernel ausnutzen, um einen Denial-of-Service-Zustand zu erzeugen oder weitere, nicht spezifizierte Auswirkungen zu erlangen.",
    "published": "2026-12-24T09:32:15+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
    "cves": []
@@ -5480,7 +5902,7 @@
    "source": "cert-fr",
    "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-   "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
+   "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause d'incompatibilités dans des bibliothèques tierces...",
    "published": "2026-12-24T00:00:00+00:00",
    "first_seen": "2026-12-24T18:43:49+00:00",
    "cves": []
@@ -7099,16 +7521,6 @@
    "cves": []
   },
   {
-   "id": "9e7795255d8b8bcc",
-   "source": "cert-bund",
-   "title": "[NEU] [mittel] hostapd: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5473",
-   "summary": "Ein Angreifer aus einem angrenzenden Netzwerk kann mehrere Schwachstellen in hostapd ausnutzen, um einen Denial of Service Zustand herbeizuführen oder Sicherheitsmechanismen zu umgehen.",
-   "published": "2026-12-22T10:40:47+00:00",
-   "first_seen": "2026-12-22T16:44:34+00:00",
-   "cves": []
-  },
-  {
    "id": "5adf9ec28e0550f1",
    "source": "cert-bund",
    "title": "[NEU] [mittel] MinIO: Schwachstelle ermöglicht Manipulation von Dateien",
@@ -8686,16 +9098,6 @@
    "cves": []
   },
   {
-   "id": "dd3d2e52264757f8",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] Graphviz: Mehrere Schwachstellen ermöglichen Codeausführung",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5426",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Graphviz ausnutzen, um beliebigen Programmcode auszuführen oder einen Denial of Service auszulösen.",
-   "published": "2026-12-21T12:40:47+00:00",
-   "first_seen": "2026-12-21T15:16:55+00:00",
-   "cves": []
-  },
-  {
    "id": "10050b2b6526e0e3",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] RPM: Schwachstelle ermöglicht Codeausführung",
@@ -8723,16 +9125,6 @@
    "summary": "Ein Angreifer kann mehrere Schwachstellen in OpenSSL ausnutzen, um Informationen auszulesen, Dateien zu manipulieren oder einen Denial-of-Service-Angriff durchzuführen, sowie um nicht näher spezifizierte Auswirkungen zu erzielen.",
    "published": "2026-12-21T12:28:00+00:00",
    "first_seen": "2026-11-10T17:02:23+00:00",
-   "cves": []
-  },
-  {
-   "id": "8dc29d550d5782c3",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] VMware Cloud Foundation: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5390",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in VMware Cloud Foundation ausnutzen, um beliebigen Programmcode auszuführen, Berechtigungen auf SYSTEM-Rechte zu erhöhen, Informationen auszulesen, Dateien zu manipulieren, Sicherheitsvorkehrungen zu umgehen oder einen Denial-of-Service-Angriff durchzuführen.",
-   "published": "2026-12-21T12:27:47+00:00",
-   "first_seen": "2026-12-18T17:42:44+00:00",
    "cves": []
   },
   {
@@ -9113,16 +9505,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Mozilla Firefox ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
    "published": "2026-12-21T12:25:03+00:00",
    "first_seen": "2026-11-04T10:54:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "3e065568fd8233d6",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] ImageMagick: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4267",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in ImageMagick ausnutzen, um Sicherheitsmaßnahmen zu umgehen, Informationen auszuspähen, einen Denial-of-Service-Zustand zu verursachen oder Daten zu manipulieren.",
-   "published": "2026-12-21T12:24:42+00:00",
-   "first_seen": "2026-11-06T19:24:04+00:00",
    "cves": []
   },
   {
@@ -9643,16 +10025,6 @@
    "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Apache Camel ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
    "published": "2026-12-18T11:45:46+00:00",
    "first_seen": "2026-12-18T17:42:44+00:00",
-   "cves": []
-  },
-  {
-   "id": "9c894ea993495924",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] IBM WebSphere Application Server: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5331",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in IBM WebSphere Application Server ausnutzen, um Sicherheitsvorkehrungen zu umgehen und einen Denial of Service Zustand herbeizuführen.",
-   "published": "2026-12-18T11:40:48+00:00",
-   "first_seen": "2026-12-16T17:13:21+00:00",
    "cves": []
   },
   {
@@ -10463,16 +10835,6 @@
    "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in QT ausnutzen, um einen Denial of Service Angriff durchzuführen.",
    "published": "2026-12-18T09:06:17+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "91a47f700063f006",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] wpa_supplicant: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3343",
-   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in wpa_supplicant ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-12-18T09:06:17+00:00",
-   "first_seen": "2026-11-17T15:58:57+00:00",
    "cves": []
   },
   {
@@ -14154,16 +14516,6 @@
    "cves": []
   },
   {
-   "id": "653f0fb9d7330f00",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Linux Kernel: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2268",
-   "summary": "Ein lokaler Angreifer kann mehrere Schwachstellen in Linux Kernel ausnutzen, um Daten zu manipulieren oder einen Denial of Service herbeizuführen.",
-   "published": "2026-12-15T11:51:16+00:00",
-   "first_seen": "2026-11-04T19:44:38+00:00",
-   "cves": []
-  },
-  {
    "id": "abd28641f3cc3454",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] TianoCore EDK2: Schwachstelle ermöglicht Denial of Service",
@@ -16670,16 +17022,6 @@
    "cves": []
   },
   {
-   "id": "68cb01b4f05231c7",
-   "source": "cert-bund",
-   "title": "[UPDATE] [niedrig] ImageMagick: Schwachstelle ermöglicht Offenlegung von Informationen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4418",
-   "summary": "Ein lokaler Angreifer kann eine Schwachstelle in ImageMagick ausnutzen, um Informationen offenzulegen.",
-   "published": "2026-12-11T10:41:33+00:00",
-   "first_seen": "2026-11-10T17:02:23+00:00",
-   "cves": []
-  },
-  {
    "id": "cf7774bd1d241cea",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] Golang Go: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
@@ -17525,16 +17867,6 @@
    "summary": "Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Red Hat OpenShift Container Platform ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
    "published": "2026-12-10T12:11:50+00:00",
    "first_seen": "2026-11-03T20:07:28+00:00",
-   "cves": []
-  },
-  {
-   "id": "488b140c46d9b013",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] Apache ActiveMQ/Artemis: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0591",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ/Artemis ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen, und um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-12-10T12:11:50+00:00",
-   "first_seen": "2026-12-11T05:52:11+00:00",
    "cves": []
   },
   {
@@ -20259,16 +20591,6 @@
    "cves": []
   },
   {
-   "id": "92b127a3116e8496",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] Budibase: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5080",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in Budibase ausnutzen, um seine Privilegien zu erhöhen, Code auszuführen, um Daten offenzulegen oder zu manipulieren und um einen Denial of Service herbeizuführen.",
-   "published": "2026-12-08T12:26:25+00:00",
-   "first_seen": "2026-12-08T18:22:52+00:00",
-   "cves": []
-  },
-  {
    "id": "8440ee39e14fb422",
    "source": "cert-bund",
    "title": "[NEU] [hoch] Siemens SIMATIC und SIMATIC S7: Mehrere Schwachstellen",
@@ -21707,16 +22029,6 @@
    "cves": []
   },
   {
-   "id": "0bd9f213eab8820e",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] Apache ActiveMQ: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1040",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen oder um nicht näher spezifizierte Auswirkungen zu verursachen",
-   "published": "2026-12-07T11:33:21+00:00",
-   "first_seen": "2026-12-04T20:49:48+00:00",
-   "cves": []
-  },
-  {
    "id": "f4d5b2c40c213197",
    "source": "cert-bund",
    "title": "[UPDATE] [mittel] CPython: Mehrere Schwachstellen",
@@ -22588,26 +22900,6 @@
    "summary": "Ein Angreifer mit physischem Zugriff kann mehrere Schwachstellen in dormakaba Access Manager, dormakaba Kompaktleser und dormakaba Remoteleser ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Informationen offenzulegen oder Dateien zu manipulieren.",
    "published": "2026-12-04T10:20:54+00:00",
    "first_seen": "2026-12-02T15:07:33+00:00",
-   "cves": []
-  },
-  {
-   "id": "7791acc3e8f81489",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] GIMP Plugins: Mehrere Schwachstellen ermöglichen Codeausführung und DoS",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4891",
-   "summary": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in GIMP ausnutzen, um beliebigen Programmcode auszuführen oder um einen Denial-of-Service-Zustand zu verursachen.",
-   "published": "2026-12-04T10:20:53+00:00",
-   "first_seen": "2026-12-01T16:03:19+00:00",
-   "cves": []
-  },
-  {
-   "id": "82a0ef48e74ef3aa",
-   "source": "cert-bund",
-   "title": "[UPDATE] [mittel] GIMP: Schwachstelle ermöglicht Denial of Service",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4879",
-   "summary": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in GIMP ausnutzen, um einen Denial of Service Angriff durchzuführen oder beliebigen Programmcode auszuführen.",
-   "published": "2026-12-04T10:20:53+00:00",
-   "first_seen": "2026-11-30T22:32:30+00:00",
    "cves": []
   },
   {
@@ -28315,16 +28607,6 @@
    "summary": "Ein lokaler Angreifer kann eine Schwachstelle in util-linux ausnutzen, um Sicherheitsvorkehrungen zu umgehen.",
    "published": "2026-11-26T10:37:01+00:00",
    "first_seen": "2026-11-23T12:36:46+00:00",
-   "cves": []
-  },
-  {
-   "id": "f6309a037cc169ef",
-   "source": "cert-bund",
-   "title": "[UPDATE] [hoch] AMD Prozessor und AMD Radeon: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4473",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in AMD Prozessor und AMD Radeon ausnutzen, um seine Privilegien zu erhöhen, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand auszulösen.",
-   "published": "2026-11-26T10:22:54+00:00",
-   "first_seen": "2026-11-11T14:32:10+00:00",
    "cves": []
   },
   {
@@ -39919,16 +40201,6 @@
    "title": "[NEU] [hoch] SEPPmail Secure E-Mail Gateway: Mehrere Schwachstellen",
    "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4349",
    "summary": "Ein Angreifer kann mehrere Schwachstellen in SEPPmail Secure E-Mail Gateway ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Dateien zu manipulieren und um Sicherheitsvorkehrungen zu umgehen.",
-   "published": "2026-11-05T11:24:56+00:00",
-   "first_seen": "2026-11-05T19:56:16+00:00",
-   "cves": []
-  },
-  {
-   "id": "a10994ef2a4ff065",
-   "source": "cert-bund",
-   "title": "[NEU] [hoch] Apache ActiveMQ: Mehrere Schwachstellen",
-   "link": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4348",
-   "summary": "Ein Angreifer kann mehrere Schwachstellen in Apache ActiveMQ ausnutzen, um einen Denial of Service Angriff durchzuführen, Sicherheitsmaßnahmen zu umgehen und Daten zu manipulieren oder offenzulegen.",
    "published": "2026-11-05T11:24:56+00:00",
    "first_seen": "2026-11-05T19:56:16+00:00",
    "cves": []
